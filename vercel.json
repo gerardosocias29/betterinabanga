@@ -1,8 +1,15 @@
 {
-  "framework": "nextjs",
-  "buildCommand": "next build",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "installCommand": "npm install",
   "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/((?!assets/|images/|city/|forms/|logos/|news/|officials/|places/|wp-content/|favicon\\.|apple-touch-icon|pwa-|manifest\\.|robots\\.txt|sitemap\\.xml|llms\\.txt|sw\\.js|workbox-).*)",
+      "destination": "/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

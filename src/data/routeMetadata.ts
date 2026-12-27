@@ -18,7 +18,7 @@ export interface RouteMetadata {
   changefreq?: 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'yearly' | 'never'
 }
 
-const DEFAULT_ORIGIN = 'https://betterinabanga.pages.dev'
+const DEFAULT_ORIGIN = 'https://betterinabanga.vercel.app'
 
 function makeBreadcrumbs(items: Array<{ name: string; path: string }>) {
   return {
@@ -72,7 +72,7 @@ const staticRoutes: RouteMetadata[] = [
           streetAddress: 'F.I. Ortega Highway, Barangay I',
           addressLocality: 'Inabanga',
           addressRegion: 'Bohol',
-          postalCode: '6329',
+          postalCode: '6332',
           addressCountry: 'PH',
         },
         geo: {
@@ -424,7 +424,7 @@ const staticRoutes: RouteMetadata[] = [
     path: '/terms',
     title: 'Terms of use',
     description:
-      'Terms for using Better Inabanga, an independent civic guide that is not the official city website.',
+      'Terms for using Better Inabanga, an independent civic guide that is not the official municipal website.',
     priority: 0.5,
     changefreq: 'monthly',
     jsonLd: makeBreadcrumbs([

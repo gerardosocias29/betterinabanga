@@ -8,7 +8,7 @@ import { telHref } from '../lib/utils'
 import { usePageMeta } from '../lib/usePageMeta'
 
 const officialLinks = [
-  { label: 'Official city website', href: city.website, note: 'News, announcements, and city departments' },
+  { label: 'Shine Inabanga Facebook page', href: city.website, note: 'Official announcements and municipal updates' },
   { label: 'Citizens’ Charter', href: city.citizensCharter, note: 'Service requirements, fees, and steps' },
   { label: 'Sangguniang Bayan', href: city.sanggunian, note: 'Ordinances, resolutions, and legislative records' },
   { label: 'Ordinance e-Archives', href: city.archives, note: 'Archived city ordinances' },
@@ -164,7 +164,7 @@ export function ContactPage() {
         </section>
 
         <div className="mt-10">
-          <SourceNote href={city.website} linkLabel={translate('Visit the official city website')}>
+          <SourceNote href={city.website} linkLabel={translate('Visit Shine Inabanga on Facebook')}>
             {translate('City contact details come from its official directory. Check that page for current hours and changes.')}
           </SourceNote>
         </div>

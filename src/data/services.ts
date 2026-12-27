@@ -17,7 +17,7 @@ export const services: Service[] = [
       "/forms/Action-on-Complaints-against-Drivers-and-Operators-of-Public-Utility-Vehicles-and-Motorized-REQUIREMENTS-OPS.pdf",
       "/forms/Action-on-Complaints-against-Drivers-and-Operators-of-Public-Utility-Vehicles-and-Motorized-STEPS-OPS.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -36,7 +36,7 @@ export const services: Service[] = [
       "/forms/Untitled13.pdf",
       "/forms/Untitled14.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -55,7 +55,7 @@ export const services: Service[] = [
       "/forms/Agricultural-and-Aqua-cultural-Machineries-Facilities-and-Utilities-REQUIREMENTS-AGR.pdf",
       "/forms/Agricultural-and-Aqua-cultural-Machineries-Facilities-and-Utilities-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -74,7 +74,7 @@ export const services: Service[] = [
       "/forms/Agricultural-and-Aqua-cultural-Materials-and-other-Inputs-REQUIREMENTS-AGR.pdf",
       "/forms/Agricultural-and-Aqua-cultural-Materials-and-other-Inputs-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -93,7 +93,7 @@ export const services: Service[] = [
       "/forms/Agtutubo-Conference-Room-Reservation-REQUIREMENTS-LYDO.pdf",
       "/forms/Agtutubo-Conference-Room-Reservation-STEPS-LYDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -112,7 +112,7 @@ export const services: Service[] = [
       "/forms/Animal-Dispersal-and-Re-dispersal-REQUIREMENTS-VET.pdf",
       "/forms/Animal-Dispersal-and-Re-dispersal-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -131,7 +131,7 @@ export const services: Service[] = [
       "/forms/AnnotatingCancelling-of-Encumbrances-on-the-Tax-Declaration-REQUIREMENTS-OCA.pdf",
       "/forms/AnnotatingCancelling-of-Encumbrances-on-the-Tax-Declaration-STEPS-OCA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -150,7 +150,7 @@ export const services: Service[] = [
       "/forms/Application-for-Leave-REQUIREMENTS-HRMO.pdf",
       "/forms/Application-for-Leave-STEPS-HRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -169,7 +169,7 @@ export const services: Service[] = [
       "/forms/Application-for-Marriage-License-REQUIREMENTS-REG.pdf",
       "/forms/Application-for-Marriage-License-STEPS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -188,7 +188,7 @@ export const services: Service[] = [
       "/forms/Application-for-Mayors-Clearance-REQUIREMENTS-LEBDO.pdf",
       "/forms/Application-for-Mayors-Clearance-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -207,7 +207,7 @@ export const services: Service[] = [
       "/forms/Application-Systems-Deployment-for-DevelopedOutsourced-Applications-REQUIREMENTS-CICTO.pdf",
       "/forms/Application-Systems-Deployment-for-DevelopedOutsourced-Applications-STEPS-CICTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -226,7 +226,7 @@ export const services: Service[] = [
       "/forms/Application-Systems-Design-and-Development-Outsourcing-REQUIREMENTS-CICTO.pdf",
       "/forms/Application-Systems-Design-and-Development-Outsourcing-STEPS-CICTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -245,7 +245,7 @@ export const services: Service[] = [
       "/forms/Arranging-a-Tour-at-the-Inabanga-Raffia-Weaving-And-Heritage-Museum-LUSCM-REQUIREMENTS-LUSCM.pdf",
       "/forms/Arranging-a-Tour-at-the-Inabanga-Raffia-Weaving-And-Heritage-Museum-LUSCM-STEPS-LUSCM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -264,7 +264,7 @@ export const services: Service[] = [
       "/forms/Artificial-Insemination-of-Livestock-REQUIREMENTS-VET.pdf",
       "/forms/Artificial-Insemination-of-Livestock-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -283,7 +283,7 @@ export const services: Service[] = [
       "/forms/Assessment-of-Real-Property-Back-Tax-Order-of-Payment-REQUIREMENTS-OCA.pdf",
       "/forms/Assessment-of-Real-Property-Back-Tax-Order-of-Payment-STEPS-OCA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -302,7 +302,7 @@ export const services: Service[] = [
       "/forms/Assessment-of-Real-Property-Tax-Order-of-Payment-REQUIREMENTS-OCA.pdf",
       "/forms/Assessment-of-Real-Property-Tax-Order-of-Payment-STEPS-OCA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -321,7 +321,7 @@ export const services: Service[] = [
       "/forms/Assist-in-the-Delivery-of-Neonate-REQUIREMENTS-CHO.pdf",
       "/forms/Assist-in-the-Delivery-of-Neonate-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -340,7 +340,7 @@ export const services: Service[] = [
       "/forms/Assist-in-the-Preparation-and-Review-of-Annual-Barangay-Budgets-REQUIREMENTS-CBO.pdf",
       "/forms/Assist-in-the-Preparation-and-Review-of-Annual-Barangay-Budgets-STEPS-CBO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -359,7 +359,7 @@ export const services: Service[] = [
       "/forms/Assist-in-the-Review-of-Supplemental-Barangay-Budgets-REQUIREMENTS-CBO.pdf",
       "/forms/Assist-in-the-Review-of-Supplemental-Barangay-Budgets-STEPS-CBO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -378,7 +378,7 @@ export const services: Service[] = [
       "/forms/Assistance-to-Referred-Patients-with-Mental-Health-Problem-REQUIREMENTS-CHO.pdf",
       "/forms/Assistance-to-Referred-Patients-with-Mental-Health-Problem-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -397,7 +397,7 @@ export const services: Service[] = [
       "/forms/FEDERATION-OF-SENIOR-CITIZENS-ASSOCIATION-OF-THE-PHILIPPINES-FSCAP-REQUIREMENTS-CSWDO.pdf",
       "/forms/FEDERATION-OF-SENIOR-CITIZENS-ASSOCIATION-OF-THE-PHILIPPINES-FSCAP-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -416,7 +416,7 @@ export const services: Service[] = [
       "/forms/Association-for-Women-Kalipunan-ng-Liping-Pilipina-Inc.-KALIPI-REQUIREMENTS-CSWDO.pdf",
       "/forms/Association-for-Women-Kalipunan-ng-Liping-Pilipina-Inc.-KALIPI-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -435,7 +435,7 @@ export const services: Service[] = [
       "/forms/Availing-of-Garbage-Collection-Subsidy-REQUIREMENTS-CENRO.pdf",
       "/forms/Availing-of-Garbage-Collection-Subsidy-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -454,7 +454,7 @@ export const services: Service[] = [
       "/forms/Availing-of-Public-Customer-Assistance-REQUIREMENTS-OCM.pdf",
       "/forms/Availing-of-Public-Customer-Assistance-STEPS-OCM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -473,7 +473,7 @@ export const services: Service[] = [
       "/forms/Availing-of-Truck-Loan-For-Purchase-of-Garbage-Truck-of-the-Barangays-REQUIREMENTS-CENRO.pdf",
       "/forms/Availing-of-Truck-Loan-For-Purchase-of-Garbage-Truck-of-the-Barangays-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -492,7 +492,7 @@ export const services: Service[] = [
       "/forms/Availment-of-Interment-Area-at-Lingsat-Public-Cemetery-REQUIREMENTS-CHO.pdf",
       "/forms/Availment-of-Interment-Area-at-Lingsat-Public-Cemetery-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -511,7 +511,7 @@ export const services: Service[] = [
       "/forms/Availment-of-RecommendationEndorsement-Letter-REQUIREMENTS-OCVM.pdf",
       "/forms/Availment-of-RecommendationEndorsement-Letter-STEPS-OCVM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -530,7 +530,7 @@ export const services: Service[] = [
       "/forms/Availment-of-the-City-Investment-and-Incentives-REQUIREMENTS-LEBDO.pdf",
       "/forms/Availment-of-the-City-Investment-and-Incentives-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -549,7 +549,7 @@ export const services: Service[] = [
       "/forms/Availment-of-Tuloy-Aral-Walang-Sagabal-TAWAG-REQUIREMENTS-CSWDO.pdf",
       "/forms/Availment-of-Tuloy-Aral-Walang-Sagabal-TAWAG-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -568,7 +568,7 @@ export const services: Service[] = [
       "/forms/Biodiversity-Rescue-Services-Provision-REQUIREMENTS-CENRO.pdf",
       "/forms/Biodiversity-Rescue-Services-Provision-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -587,7 +587,7 @@ export const services: Service[] = [
       "/forms/Borrowing-and-Returning-of-BooksReading-Materials-REQUIREMENTS-LIB.pdf",
       "/forms/Borrowing-and-Returning-of-BooksReading-Materials-STEPS-LIB.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -606,7 +606,7 @@ export const services: Service[] = [
       "/forms/Borrowing-Of-Disaster-Equipment-and-Materials-for-DRRM-Purposes-REQUIREMENTS-CDRRMO.pdf",
       "/forms/Borrowing-Of-Disaster-Equipment-and-Materials-for-DRRM-Purposes-STEPS-CDRRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -625,7 +625,7 @@ export const services: Service[] = [
       "/forms/Branding-of-Cattle-and-Caraba-REQUIREMENTS-VET.pdf",
       "/forms/Branding-of-Cattle-and-Caraba-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -644,7 +644,7 @@ export const services: Service[] = [
       "/forms/Calibration-and-Sealing-of-Weighing-Scales-and-Collection-of-Corresponding-Fees-REQUIREMENTS-CTO.pdf",
       "/forms/Calibration-and-Sealing-of-Weighing-Scales-and-Collection-of-Corresponding-Fees-STEPS-CTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -663,7 +663,7 @@ export const services: Service[] = [
       "/forms/CCTV-Clearance-REQUIREMENTS-OPS.pdf",
       "/forms/CCTV-Clearance-STEPS-OPS.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -682,7 +682,7 @@ export const services: Service[] = [
       "/forms/Centenarian-Cash-Gift-REQUIREMENTS-CSWDO.pdf",
       "/forms/Centenarian-Cash-Gift-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -701,7 +701,7 @@ export const services: Service[] = [
       "/forms/Certification-and-preparation-REQUIREMENTS-ACA.pdf",
       "/forms/Certification-and-preparation-STEPS-ACA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -720,7 +720,7 @@ export const services: Service[] = [
       "/forms/Childs-Custody-Concerns-REQUIREMENTS-CSWDO.pdf",
       "/forms/Childs-Custody-Concerns-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -739,7 +739,7 @@ export const services: Service[] = [
       "/forms/Claim-for-Mortuary-Benefit-REQUIREMENTS-HRMO.pdf",
       "/forms/Claim-for-Mortuary-Benefit-STEPS-HRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -758,7 +758,7 @@ export const services: Service[] = [
       "/forms/Claim-for-Terminal-Leave-Benefit-REQUIREMENTS-HRMO.pdf",
       "/forms/Claim-for-Terminal-Leave-Benefit-STEPS-HRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -778,7 +778,7 @@ export const services: Service[] = [
       "/forms/Collection-of-Market-Stall-Rental-REQUIREMENTS-CTO.pdf",
       "/forms/Collection-of-Market-Stall-Rental-STEPS-CTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -797,7 +797,7 @@ export const services: Service[] = [
       "/forms/Collection-of-Professional-Tax-REQUIREMENTS-CTO.pdf",
       "/forms/Collection-of-Professional-Tax-STEPS-CTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -816,7 +816,7 @@ export const services: Service[] = [
       "/forms/Computation-of-Transfer-Tax-REQUIREMENTS-OCA.pdf",
       "/forms/Computation-of-Transfer-Tax-STEPS-OCA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -835,7 +835,7 @@ export const services: Service[] = [
       "/forms/Conduct-of-Marriage-Solemnization-REQUIREMENTS-OCM.pdf",
       "/forms/Conduct-of-Marriage-Solemnization-STEPS-OCM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -854,7 +854,7 @@ export const services: Service[] = [
       "/forms/Conduct-of-Reach-out-to-Street-Children-REQUIREMENTS-CSWDO.pdf",
       "/forms/Conduct-of-Reach-out-to-Street-Children-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -873,7 +873,7 @@ export const services: Service[] = [
       "/forms/Conduct-of-Rescue-for-Victims-of-Child-Abuse-VAWC-REQUIREMENTS-CSWDO.pdf",
       "/forms/Conduct-of-Rescue-for-Victims-of-Child-Abuse-VAWC-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -892,7 +892,7 @@ export const services: Service[] = [
       "/forms/Conduct-of-Special-Recruitment-Activity-SRA-Overseas-Employment-REQUIREMENTS-PESO.pdf",
       "/forms/Conduct-of-Special-Recruitment-Activity-SRA-Overseas-Employment-STEPS-PESO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -911,7 +911,7 @@ export const services: Service[] = [
       "/forms/Contact-Tracing-and-Case-Interview-REQUIREMENTS-CDRRMO.pdf",
       "/forms/Contact-Tracing-and-Case-Interview-STEPS-CDRRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -930,7 +930,7 @@ export const services: Service[] = [
       "/forms/Correction-of-Clerical-Error-Change-of-First-Name-REQUIREMENTS-REG.pdf",
       "/forms/Correction-of-Clerical-Error-Change-of-First-Name-STEPS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -949,7 +949,7 @@ export const services: Service[] = [
       "/forms/Creation-of-User-Account-for-In-House-Developed-Application-Users-REQUIREMENTS-CICTO.pdf",
       "/forms/Creation-of-User-Account-for-In-House-Developed-Application-Users-STEPS.-CICTOdocx.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -968,7 +968,7 @@ export const services: Service[] = [
       "/forms/Data-Network-and-Telephone-Services-Cable-Installation-Line-Check-REQUIREMENTS-CICTO.pdf",
       "/forms/Data-Network-and-Telephone-Services-Cable-Installation-Line-Check-STEPS-CICTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -987,7 +987,7 @@ export const services: Service[] = [
       "/forms/DEMOFARMFarmers-Field-School-REQUIREMENTS-AGR.pdf",
       "/forms/STEPS-Demofarn-AGR-.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1006,7 +1006,7 @@ export const services: Service[] = [
       "/forms/Drafting-of-Legal-DocumentsInstruments-REQUIREMENTS-CLO.pdf",
       "/forms/Drafting-of-Legal-DocumentsInstruments-STEPS-CLO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1025,7 +1025,7 @@ export const services: Service[] = [
       "/forms/Drafting-of-Legal-Opinion-REQUIREMENTS-CLO.pdf",
       "/forms/Drafting-of-Legal-Opinion-STEPS-CLO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1044,7 +1044,7 @@ export const services: Service[] = [
       "/forms/E-Library-Service-REQUIREMENTS-LIB.pdf",
       "/forms/E-Library-Service-STEPS-LIB.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1063,7 +1063,7 @@ export const services: Service[] = [
       "/forms/Educational-Assistance-Program-REQUIREMENTS-OCVM.pdf",
       "/forms/Educational-Assistance-Program-STEPS-OCVM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1082,7 +1082,7 @@ export const services: Service[] = [
       "/forms/Emergency-Response-REQUIREMENTS-CDRRMO.pdf",
       "/forms/Emergency-Response-STEPS-CDRRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1101,7 +1101,7 @@ export const services: Service[] = [
       "/forms/Emergency-Shelter-Assistance-ESA-REQUIREMENTS-CSWDO.pdf",
       "/forms/Emergency-Shelter-Assistance-ESA-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1120,7 +1120,7 @@ export const services: Service[] = [
       "/forms/Employment-Referral-Service-REQUIREMENTS-PESO.pdf",
       "/forms/Employment-Referral-Service-STEPS-PESO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1139,7 +1139,7 @@ export const services: Service[] = [
       "/forms/Environmental-IssuesPollution-Complaint-REQUIREMENTS-CENRO.pdf",
       "/forms/Environmental-IssuesPollution-Complaint-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1158,7 +1158,7 @@ export const services: Service[] = [
       "/forms/Farmers-Livestock-School-and-Demonstration-Farms-REQUIREMENTS-VET.pdf",
       "/forms/Farmers-Livestock-School-and-Demonstration-Farms-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1176,7 +1176,7 @@ export const services: Service[] = [
     "pdfs": [
       "/forms/Field-Inspection-STEPS-OCA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1195,7 +1195,7 @@ export const services: Service[] = [
       "/forms/Financial-Loan-Assistance-Program-REQUIREMENTS-AGR.pdf",
       "/forms/Financial-Loan-Assistance-Program-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1214,7 +1214,7 @@ export const services: Service[] = [
       "/forms/Fisherfolks-Registration-REQUIREMENTS-AGR.pdf",
       "/forms/Fisherfolks-Registration-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1233,7 +1233,7 @@ export const services: Service[] = [
       "/forms/Forest-Trees-and-Agroforestry-Species-SaplingsSeedlings-Provision-REQUIREMENTS-CENRO.pdf",
       "/forms/Forest-Trees-and-Agroforestry-Species-SaplingsSeedlings-Provision-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1252,7 +1252,7 @@ export const services: Service[] = [
       "/forms/Free-Legal-Counseling-REQUIREMENTS-CLO.pdf",
       "/forms/Free-Legal-Counseling-STEPS-CLO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1271,7 +1271,7 @@ export const services: Service[] = [
       "/forms/Grant-of-Preliminary-ApprovalFinal-Approval-of-Proposed-Subdivisions-REQUIREMENTS-OSSP.pdf",
       "/forms/Grant-of-Preliminary-ApprovalFinal-Approval-of-Proposed-Subdivisions-STEPS-OSSP.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1290,7 +1290,7 @@ export const services: Service[] = [
       "/forms/Collection-and-Remittance-Procedure-REQUIREMENTS-CTO.pdf",
       "/forms/Collection-and-Remittance-Procedure-STEPS-CTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1309,7 +1309,7 @@ export const services: Service[] = [
       "/forms/Granting-and-Liquidating-of-Petty-Cash-Advance-REQUIREMENTS-CTO.pdf",
       "/forms/Granting-and-Liquidating-of-Petty-Cash-Advance-STEPS-CTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1328,7 +1328,7 @@ export const services: Service[] = [
       "/forms/Untitled3.pdf",
       "/forms/Untitled4.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24",
     "dataNote": "The official page heading says “Granting of Business Permits,” but its body describes building permits and the National Building Code. The service details here follow that body; confirm the page heading with the Office of the Municipal Engineer."
   },
@@ -1348,7 +1348,7 @@ export const services: Service[] = [
       "/forms/Untitled5.pdf",
       "/forms/Untitled6.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1367,7 +1367,7 @@ export const services: Service[] = [
       "/forms/Granting-of-Permit-to-Install-REQUIREMENTS-ADM.pdf",
       "/forms/Granting-of-Permit-to-Install-STEPS-ADM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1386,7 +1386,7 @@ export const services: Service[] = [
       "/forms/Granting-of-Permits-for-the-use-of-Governments-REQUIREMENTS-ADM.pdf",
       "/forms/STEPS-Permits-for-the-use-ADM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1405,7 +1405,7 @@ export const services: Service[] = [
       "/forms/Granting-Permit-for-Benefit-REQUIREMENTS-ADM.pdf",
       "/forms/Granting-Permit-for-Benefit-STEPS-ADM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1424,7 +1424,7 @@ export const services: Service[] = [
       "/forms/Granting-Permit-for-Special-Promotional-REQUIREMENTS-ADM.pdf",
       "/forms/Granting-Permit-for-Special-Promotional-STEPS-ADM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1443,7 +1443,7 @@ export const services: Service[] = [
       "/forms/Granting-Permit-to-Conduct-REQUIREMENTS-ADM.pdf",
       "/forms/STEPS-Granting-permit-to-conduct-ADM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1462,7 +1462,7 @@ export const services: Service[] = [
       "/forms/Handling-of-Newly-Hired-and-Promoted-Employees-REQUIREMENTS-HRMO.pdf",
       "/forms/Handling-of-Newly-Hired-and-Promoted-Employees-STEPS-HRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1481,7 +1481,7 @@ export const services: Service[] = [
       "/forms/Impounding-and-Release-of-Impounded-Stray-Animal-REQUIREMENTS-VET.pdf",
       "/forms/Impounding-and-Release-of-Impounded-Stray-Animal-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1500,7 +1500,7 @@ export const services: Service[] = [
       "/forms/Inspection-and-Slaughter-of-Food-Animals-REQUIREMENTS-VET.pdf",
       "/forms/Inspection-and-Slaughter-of-Food-Animals-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1519,7 +1519,7 @@ export const services: Service[] = [
       "/forms/Inspection-of-Frozen-ImportedExternally-Slaughtered-Food-AnimalsMeat-REQUIREMENTS-VET.pdf",
       "/forms/Inspection-of-Frozen-ImportedExternally-Slaughtered-Food-AnimalsMeat-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1538,7 +1538,7 @@ export const services: Service[] = [
       "/forms/Inspection-of-IT-Equipment-and-Peripherals-Delivery-based-on-Purchase-Order-and-Contract-REQUIREMENTS-CICTO.pdf",
       "/forms/Inspection-of-IT-Equipment-and-Peripherals-Delivery-based-on-Purchase-Order-and-Contract-STEPS-CICTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1557,7 +1557,7 @@ export const services: Service[] = [
       "/forms/Inspection-of-Trees-for-Cutting-and-Issuance-of-Certificate-of-No-Objection-REQUIREMENTS-CENRO.pdf",
       "/forms/Inspection-of-Trees-for-Cutting-and-Issuance-of-Certificate-of-No-Objection-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1576,7 +1576,7 @@ export const services: Service[] = [
       "/forms/Internal-Audit-Service-REQUIREMENTS-IAO.pdf",
       "/forms/Internal-Audit-Service-STEPS-IAO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1595,7 +1595,7 @@ export const services: Service[] = [
       "/forms/Internet-Access-Commissioning-STEPS-CICTO.pdf",
       "/forms/Technical-Assistance-and-Support-REQUIREMENTS-CICTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1614,7 +1614,7 @@ export const services: Service[] = [
       "/forms/InterventionDiversion-to-Child-at-Risk-Car-And-Child-in-Conflict-with-The-Law-CICL-REQUIREMENTS-CSWDO.pdf",
       "/forms/InterventionDiversion-to-Child-at-Risk-Car-And-Child-in-Conflict-with-The-Law-CICL-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1633,7 +1633,7 @@ export const services: Service[] = [
       "/forms/Investigation-of-City-Government-Employees-for-Administrative-Neglect-or-Misconduct-in-the-OfficeSTEPS-CLO.pdf",
       "/forms/Investigation-of-City-Government-Employees-for-Administrative-Neglect-or-Misconduct-in-theREQUIREMENTS-CLO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1652,7 +1652,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Burial-Permit-REQUIREMENTS-CHO.pdf",
       "/forms/Issuance-of-Burial-Permit-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1666,12 +1666,12 @@ export const services: Service[] = [
     "whoMayAvail": "Business owners and Citizens in the City and other regions",
     "description": "Any person who shall establish, operate or conduct any business, trade or activity shall first obtain a Mayor’s Permit and pay the corresponding fees.\nFor renewal, Business Permit shall be in effect for one (1) year until January 20. Surcharge and penalties shall be imposed after this period.\nFor new business, Applicants will be accepted from January 21 onwards within the year.\nBusiness taxes for new enterprises shall be based on capitalization while quarterly tax shall be based on the gross receipts of the quarter preceding quarter. For renewal, taxes for succeeding years shall be computed based on gross receipts/sales or graduated fixed tax.",
     "summary": "Any person who shall establish, operate or conduct any business, trade or activity shall first obtain a Mayor’s Permit and pay the corresponding fees.",
-    "fees": "NEW:\nCapitalization x 1/10 of 1% + Regulatory Fees\nRENEWAL :\nOn Manufacturers\nGross Sales/Receipts (By category)\nLess than 10,000.00 to 5,000,000.00 or more but less than 6,500,000.00\n6,500,000.00 or more at a rate not exceeding thirty seven and a half percent (371/2%) of one percent (1%)\nOn Wholesalers, distributors or dealers\nGross Sales/Receipts (By category)\nLess than 10,000 to more than 1,000,000 but less than 2,000,000.00\n2,000,000.00 or more at a rate not exceeding fifty percent (50%) of one percent (1%)\nOn exporters at a rate not exceeding one-half (1/2) of the rates prescribed\nOn retailers Gross sales/Receipts 400,000.00 or less 2% more than 400,000.00 1%\nOn contractors\nGross Sales/Receipts (By category)\nLess than 5,000.00 to 1,000,000.00 or more but less than 2,000,000.00\n2,000,000.00 or more at the rate not exceeding fifty percent (50%) of one percent (1%)\n6. On banks and other financial institutions at a rate not exceeding fifty percent (50%) of one percent (1%) on the gross\nreceipts of the preceding calendar year.",
+    "fees": "NEW BUSINESS\n• Capitalization × 1/10 of 1% + Regulatory Fees\n\nRENEWAL (based on preceding calendar year’s gross sales/receipts)\n• Manufacturers: Graduated rate for gross sales from less than ₱10,000 up to ₱6,500,000; ₱6,500,000 or more at a rate not exceeding 37½% of 1%\n• Wholesalers, distributors, or dealers: Graduated rate from less than ₱10,000 up to ₱2,000,000; ₱2,000,000 or more at a rate not exceeding 50% of 1%\n• Exporters: At a rate not exceeding ½ of the prescribed rates\n• Retailers: ₱400,000 or less at 2%; over ₱400,000 at 1%\n• Contractors: Graduated rate from less than ₱5,000 up to ₱2,000,000; ₱2,000,000 or more at a rate not exceeding 50% of 1%\n• Banks and other financial institutions: Not exceeding 50% of 1% on gross receipts of the preceding calendar year",
     "pdfs": [
       "/forms/Issuance-of-Business-Permits-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Business-Permits-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1685,12 +1685,12 @@ export const services: Service[] = [
     "whoMayAvail": "Business owners and Citizens in the City and other regions",
     "description": "Any person who shall establish, operate or conduct any business, trade or activity shall first obtain a Mayor’s Permit and pay the corresponding fees.\nFor renewal, Business Permit shall be in effect for one (1) year until January 20. Surcharge and penalties shall be imposed after this period.\nFor new business, Applicants will be accepted from January 21 onwards within the year.\nBusiness taxes for new enterprises shall be based on capitalization while quarterly tax shall be based on the gross receipts of the quarter preceding quarter. For renewal, taxes for succeeding years shall be computed based on gross receipts/sales or graduated fixed tax.",
     "summary": "Any person who shall establish, operate or conduct any business, trade or activity shall first obtain a Mayor’s Permit and pay the corresponding fees.",
-    "fees": "NEW:\nCapitalization x 1/10 of 1% + Regulatory Fees\nRENEWAL :\nOn Manufacturers\nGross Sales/Receipts (By category)\nLess than 10,000.00 to 5,000,000.00 or more but less than 6,500,000.00\n6,500,000.00 or more at a rate not exceeding thirty seven and a half percent (371/2%) of one percent (1%)\nOn Wholesalers, distributors or dealers\nGross Sales/Receipts (By category)\nLess than 10,000 to more than 1,000,000 but less than 2,000,000.00\n2,000,000.00 or more at a rate not exceeding fifty percent (50%) of one percent (1%)\nOn exporters at a rate not exceeding one-half (1/2) of the rates prescribed\nOn retailers Gross sales/Receipts 400,000.00 or less 2% more than 400,000.00 1%\nOn contractors\nGross Sales/Receipts (By category)\nLess than 5,000.00 to 1,000,000.00 or more but less than 2,000,000.00\n2,000,000.00 or more at the rate not exceeding fifty percent (50%) of one percent (1%)\n6. On banks and other financial institutions at a rate not exceeding fifty percent (50%) of one percent (1%) on the gross\nreceipts of the preceding calendar year.",
+    "fees": "NEW BUSINESS\n• Capitalization × 1/10 of 1% + Regulatory Fees\n\nRENEWAL (based on preceding calendar year’s gross sales/receipts)\n• Manufacturers: Graduated rate for gross sales from less than ₱10,000 up to ₱6,500,000; ₱6,500,000 or more at a rate not exceeding 37½% of 1%\n• Wholesalers, distributors, or dealers: Graduated rate from less than ₱10,000 up to ₱2,000,000; ₱2,000,000 or more at a rate not exceeding 50% of 1%\n• Exporters: At a rate not exceeding ½ of the prescribed rates\n• Retailers: ₱400,000 or less at 2%; over ₱400,000 at 1%\n• Contractors: Graduated rate from less than ₱5,000 up to ₱2,000,000; ₱2,000,000 or more at a rate not exceeding 50% of 1%\n• Banks and other financial institutions: Not exceeding 50% of 1% on gross receipts of the preceding calendar year",
     "pdfs": [
       "/forms/Issuance-of-Business-Permits-Online-Application-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Business-Permits-Online-Application-STEPS-LEBDO-1.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1709,7 +1709,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Business-Retirement-Certificate-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Business-Retirement-Certificate-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1728,7 +1728,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-CCTV-Compliance-Certificate-REQUIREMENTS-OPS.pdf",
       "/forms/Issuance-of-CCTV-Compliance-Certificate-STEPS-OPS.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1747,7 +1747,7 @@ export const services: Service[] = [
       "/forms/Untitled7.pdf",
       "/forms/Untitled8.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1766,7 +1766,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Tax-REQUIREMENTS-ACA.pdf",
       "/forms/Issuance-of-Tax-STEPS-ACA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24",
     "dataNote": "The specific charter post associated with this title currently displays an Office of the Municipal Engineer electrical-inspection record. The Municipal Accountant’s index lists the service; confirm requirements and fees with the Municipal Accountant."
   },
@@ -1786,7 +1786,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Certificate-of-Unavailability-of-Stock-of-Common-Use-Supplies-REQUIREMENTS-GSO.pdf",
       "/forms/Issuance-of-Certificate-of-Unavailability-of-Stock-of-Common-Use-Supplies-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1805,7 +1805,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Certification-of-Availability-of-Appropriation-and-Processing-of-Obligation-Request-STEPS-CBO.pdf",
       "/forms/Issuance-of-Certification-of-Availability-of-Appropriation-and-Processing-of-Obligation-Requ-REQUIREMENTS-CBO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1824,7 +1824,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Certification-on-Real-Property-Tax-Payments-REQUIREMENTS-CTO.pdf",
       "/forms/Issuance-of-Certification-on-Real-Property-Tax-Payments-STEPS-CTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1843,7 +1843,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Certifications-and-Clearances-REQUIREMENTS-HRMO.pdf",
       "/forms/Issuance-of-Certifications-and-Clearances-STEPS-HRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24"
   },
   {
@@ -1862,7 +1862,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Certified-True-Copy-Photocopy-of-Business-Permit-and-Other-Documents-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Certified-True-Copy-Photocopy-of-Business-Permit-and-Other-Documents-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1881,7 +1881,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Certified-True-Copy-Photocopy-of-Tax-Declaration-and-Other-Documents-such-as-Mode-STEPS-OCA.pdf",
       "/forms/Issuance-of-Certified-True-Copy-Photocopy-of-Tax-Declaration-and-Other-Documents-such-as-ModREQUIREMENTS-OCA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1900,7 +1900,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Certified-True-CopyMachine-Copy-of-Birth-Death-Marriage-Certificate-and-OthREQUIREMENTS-REG.pdf",
       "/forms/Issuance-of-Certified-True-CopyMachine-Copy-of-Birth-Death-Marriage-Certificate-and-OthSTEPS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1919,7 +1919,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Community-Tax-Certificate-CEDULA-REQUIREMENTS-CTO.pdf",
       "/forms/Issuance-of-Community-Tax-Certificate-CEDULA-STEPS-CTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1938,7 +1938,7 @@ export const services: Service[] = [
       "/forms/Untitled10.pdf",
       "/forms/Untitled9.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1957,7 +1957,7 @@ export const services: Service[] = [
       "/forms/Untitled11.pdf",
       "/forms/Untitled12.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1976,7 +1976,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Exhumation-Permit-Conduct-of-Exhumation-REQUIREMENTS-CHO.pdf",
       "/forms/Issuance-of-Exhumation-Permit-Conduct-of-Exhumation-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -1995,7 +1995,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Health-Certificate-Health-Card-for-Food-Handlers-REQUIREMENTS-CHO.pdf",
       "/forms/Issuance-of-Health-Certificate-Health-Card-for-Food-Handlers-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2014,7 +2014,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Health-Certificate-Health-Card-for-Non-Food-Handlers-REQUIREMENTS-CHO.pdf",
       "/forms/Issuance-of-Health-Certificate-Health-Card-for-Non-Food-Handlers-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2033,7 +2033,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Identification-CardBooklets-for-PWDs-REQUIREMENTS-CSWDO.pdf",
       "/forms/Issuance-of-Identification-CardBooklets-for-PWDs-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2052,7 +2052,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Individual-Work-Permit-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Individual-Work-Permit-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2071,7 +2071,7 @@ export const services: Service[] = [
       "/forms/Untitled15.pdf",
       "/forms/Untitled16.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2090,7 +2090,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Library-Card-for-New-Clients-REQUIREMENTS-LIB.pdf",
       "/forms/Issuance-of-Library-Card-for-New-Clients-STEPS-LIB.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2109,7 +2109,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Locational-ClearancesZoning-Compliance-Certificate-for-Buildings-Structures-REQUIREMENTS-CPDO.pdf",
       "/forms/Issuance-of-Locational-ClearancesZoning-Compliance-Certificate-for-Buildings-Structures-STEPS-CPDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2128,7 +2128,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Locational-ClearancesZoning-Compliance-Certificates-for-New-Business-Applicant-REQUIREMENTS-CPDO.pdf",
       "/forms/Issuance-of-Locational-ClearancesZoning-Compliance-Certificates-for-New-Business-Applicant-STEPS-CPDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2147,7 +2147,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Mayors-Clearance-REQUIREMENTS-OCM.pdf",
       "/forms/Issuance-of-Mayors-Clearance-STEPS-OCM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2166,7 +2166,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Mayors-Permit-and-Stickers-of-Motorized-Tricycle-for-Hire-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Mayors-Permit-and-Stickers-of-Motorized-Tricycle-for-Hire-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2185,7 +2185,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Medico-legal-Certificate-REQUIREMENTS-CHO.pdf",
       "/forms/Issuance-of-Medico-legal-Certificate-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2204,7 +2204,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Online-Individual-Work-Permit-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Online-Individual-Work-Permit-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2223,7 +2223,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Peoples-Law-Enforcement-Board-PLEB-Clearance-REQUIREMENTS-CLO.pdf",
       "/forms/Issuance-of-Peoples-Law-Enforcement-Board-PLEB-Clearance-STEPS-CLO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2242,7 +2242,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Service-Record-REQUIREMENTS-HRMO.pdf",
       "/forms/Issuance-of-Service-Record-STEPS-HRMO-1.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24"
   },
   {
@@ -2261,7 +2261,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Smear-Card-Pink-Card-REQUIREMENTS-CHO.pdf",
       "/forms/Issuance-of-Smear-Card-Pink-Card-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2280,7 +2280,7 @@ export const services: Service[] = [
       "/forms/Drug-Treatment-Rehabilitation-Center-Requirement-REQUIREMENTS-CSWDO.pdf",
       "/forms/Drug-Treatment-Rehabilitation-Center-Requirement-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2299,7 +2299,7 @@ export const services: Service[] = [
       "/forms/Referral-for-FinancialMedical-Assistance-REQUIREMENTS-CSWDO.pdf",
       "/forms/Referral-for-FinancialMedical-Assistance-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2318,7 +2318,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Social-Case-Study-Report-for-Abandoned-Minors-DSWD-Minor-Travelling-Abroad-REQUIREMENTS-CSWDO.pdf",
       "/forms/Issuance-of-Social-Case-Study-Report-for-Abandoned-Minors-DSWD-Minor-Travelling-Abroad-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2337,7 +2337,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Solo-Parent-Identification-Card-REQUIREMENTS-CSWDO.pdf",
       "/forms/Issuance-of-Solo-Parent-Identification-Card-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2356,7 +2356,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Special-Permit-for-the-Operation-of-Baratillos-Flea-Market-Nightmarkets-Trade-Fairs-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Special-Permit-for-the-Operation-of-Baratillos-Flea-Market-Nightmarkets-Trade-Fairs-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2375,7 +2375,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Sticker-to-HaulingDelivery-TruckVan-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Sticker-to-HaulingDelivery-TruckVan-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2394,7 +2394,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Stickers-for-PUJPUB-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Stickers-for-PUJPUB-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2413,7 +2413,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Supplemental-Report-REQUIREMENTS-REG.pdf",
       "/forms/Issuance-of-Supplemental-Report-STEPS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2432,7 +2432,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Tax-Declaration-and-Cancelation-of-Assessment-Tax-Declaration-REQUIREMENTS-OCA.pdf",
       "/forms/Issuance-of-Tax-Declaration-and-Cancelation-of-Assessment-Tax-Declaration-STEPS-OCA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2451,7 +2451,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Transfer-Permit-REQUIREMENTS-CHO.pdf",
       "/forms/Issuance-of-Transfer-Permit-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2470,7 +2470,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Tricycle-Franchise-REQUIREMENTS-LEBDO.pdf",
       "/forms/Issuance-of-Tricycle-Franchise-STEPS-LEBDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2489,7 +2489,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Veterinary-Health-Certificate-REQUIREMENTS-VET.pdf",
       "/forms/Issuance-of-Veterinary-Health-Certificate-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2508,7 +2508,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Zoning-Certifications-for-other-purposes-REQUIREMENTS-CPDO.pdf",
       "/forms/Issuance-of-Zoning-Certifications-for-other-purposes-STEPS-CPDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2527,7 +2527,7 @@ export const services: Service[] = [
       "/forms/IT-Equipment-and-Software-Recommendation-REQUIREMENTS-CICTO.pdf",
       "/forms/IT-Equipment-and-Software-Recommendation-STEPS-CICTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2546,7 +2546,7 @@ export const services: Service[] = [
       "/forms/Late-Registration-of-Birth-Death-or-Marriage-or-Any-Other-Civil-Registration-Document-REQUIREMENTS-REG.pdf",
       "/forms/Late-Registration-of-Birth-Death-or-Marriage-or-Any-Other-Civil-Registration-Document-STEPS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2565,7 +2565,7 @@ export const services: Service[] = [
       "/forms/Leprosy-Diagnostic-and-Medication-REQUIREMENTS-CHO.pdf",
       "/forms/Leprosy-Diagnostic-and-Medication-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2584,7 +2584,7 @@ export const services: Service[] = [
       "/forms/Local-Recruitment-Activity-LRA-Local-Employment-REQUIREMENTS-PESO.pdf",
       "/forms/Local-Recruitment-Activity-LRA-Local-Employment-STEPS-PESO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2603,7 +2603,7 @@ export const services: Service[] = [
       "/forms/Local-Youth-Development-Council-Membership-REQUIREMENTS-LYDO.pdf",
       "/forms/Local-Youth-Development-Council-Membership-STEPS-LYDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2622,7 +2622,7 @@ export const services: Service[] = [
       "/forms/Logistical-Support-Services-REQUIREMENTS-GSO.pdf",
       "/forms/Logistical-Support-Services-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2641,7 +2641,7 @@ export const services: Service[] = [
       "/forms/Maintenance-of-IT-Equipment-REQUIREMENTS-CICTO.pdf",
       "/forms/Maintenance-of-IT-Equipment-STEPS-CICTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2660,7 +2660,7 @@ export const services: Service[] = [
       "/forms/Management-of-City-Facilities-REQUIREMENTS-GSO.pdf",
       "/forms/Management-of-City-Facilities-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2679,7 +2679,7 @@ export const services: Service[] = [
       "/forms/Mangrove-Destruction-Inspection-REQUIREMENTS-CENRO.pdf",
       "/forms/Mangrove-Destruction-Inspection-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2698,7 +2698,7 @@ export const services: Service[] = [
       "/forms/Monetization-of-Leave-Credits-REQUIREMENTS-HRMO.pdf",
       "/forms/Monetization-of-Leave-Credits-STEPS-HRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2717,7 +2717,7 @@ export const services: Service[] = [
       "/forms/Association-for-PWD-Association-of-Women-with-Disability-AWWD-REQUIREMENTS-CSWDO.pdf",
       "/forms/Association-for-PWD-Association-of-Women-with-Disability-AWWD-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2736,7 +2736,7 @@ export const services: Service[] = [
       "/forms/Organizational-Services-REQUIREMENTS-AGR.pdf",
       "/forms/Provision-of-Secretariat-Services-STEPS-ADM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2755,7 +2755,7 @@ export const services: Service[] = [
       "/forms/Out-of-Town-ReportingRegistration-of-Birth-Marriage-and-Death-Certificate-REQUIREMENTS-REG.pdf",
       "/forms/Out-of-Town-ReportingRegistration-of-Birth-Marriage-and-Death-Certificate-STEPS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2774,7 +2774,7 @@ export const services: Service[] = [
       "/forms/Pag-Asa-Youth-Association-of-the-Philippines-PYAP-Inc.-Membership-REQUIREMENTS-CSWDO.pdf",
       "/forms/Pag-Asa-Youth-Association-of-the-Philippines-PYAP-Inc.-Membership-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2793,7 +2793,7 @@ export const services: Service[] = [
       "/forms/Parent-Effectiveness-Seminar-PES-REQUIREMENTS-CSWDO.pdf",
       "/forms/Parent-Effectiveness-Seminar-PES-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2812,7 +2812,7 @@ export const services: Service[] = [
       "/forms/Patient-Admission-for-Health-Services-REQUIREMENTS-CHO.pdf",
       "/forms/Patient-Admission-for-Health-Services-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2831,7 +2831,7 @@ export const services: Service[] = [
       "/forms/Payment-of-Tipping-Fee-REQUIREMENTS-CENRO.pdf",
       "/forms/Payment-of-Tipping-Fee-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2850,7 +2850,7 @@ export const services: Service[] = [
       "/forms/Payment-of-Utilities-REQUIREMENTS-GSO.pdf",
       "/forms/Payment-of-Utilities-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2869,7 +2869,7 @@ export const services: Service[] = [
       "/forms/Plantation-Design-and-Management-Project-Plan-REQUIREMENTS-CENRO.pdf",
       "/forms/Plantation-Design-and-Management-Project-Plan-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2888,7 +2888,7 @@ export const services: Service[] = [
       "/forms/Pollution-Inspection-Request-REQUIREMENTS-CENRO.pdf",
       "/forms/Pollution-Inspection-Request-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2907,7 +2907,7 @@ export const services: Service[] = [
       "/forms/Pre-audit-of-payrolls-REQUIREMENTS-ACA.pdf",
       "/forms/Pre-audit-of-payrolls-STEPS-ACA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24"
   },
   {
@@ -2926,7 +2926,7 @@ export const services: Service[] = [
       "/forms/Preparation-and-processing-REQUIREMENTS-ACA.pdf",
       "/forms/Preparation-and-processing-STEPS-ACA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24"
   },
   {
@@ -2945,7 +2945,7 @@ export const services: Service[] = [
       "/forms/Preparation-and-Submission-of-Annual-Budget-REQUIREMENTS-CBO.pdf",
       "/forms/Preparation-and-Submission-of-Annual-Budget-STEPS-CBO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2964,7 +2964,7 @@ export const services: Service[] = [
       "/forms/Assisting-in-the-Authorization-of-AnnualSupplemental-Budgets-REQUIREMENTS-CBO.pdf",
       "/forms/Assisting-in-the-Authorization-of-AnnualSupplemental-Budgets-STEPS-CBO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -2983,7 +2983,7 @@ export const services: Service[] = [
       "/forms/Preparation-and-Submission-of-Supplemental-Budgets-REQUIREMENTS-CBOdocx.pdf",
       "/forms/Preparation-and-Submission-of-Supplemental-Budgets-STEPS-CBO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3002,7 +3002,7 @@ export const services: Service[] = [
       "/forms/Untitled21.pdf",
       "/forms/Untitled22.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3021,7 +3021,7 @@ export const services: Service[] = [
       "/forms/Processing-of-all-documents-REQUIREMENTS-ADM.pdf",
       "/forms/STEPS-Processing-of-all-documents-ADM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3040,7 +3040,7 @@ export const services: Service[] = [
       "/forms/Procurement-of-Goods-and-Services-and-Infrastructure-Projects-thru-Public-Bidding-REQUIREMENTS-BAC.pdf",
       "/forms/Procurement-of-Goods-and-Services-and-Infrastructure-Projects-thru-Public-Bidding-STEPS-BACdocx.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3059,7 +3059,7 @@ export const services: Service[] = [
       "/forms/Procurement-of-Goods-or-Services-and-Infrastructure-for-Small-Value-Procurement-REQUIREMENTS-BAC.pdf",
       "/forms/Procurement-of-Goods-or-Services-and-Infrastructure-for-Small-Value-Procurement-STEPS-BAC.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3078,7 +3078,7 @@ export const services: Service[] = [
       "/forms/Procurement-of-Goods-or-Services-for-Small-Value-Procurement-REQUIREMENTS-BACdocx.pdf",
       "/forms/Procurement-of-Goods-or-Services-for-Small-Value-Procurement-STEPS-BAC.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3097,7 +3097,7 @@ export const services: Service[] = [
       "/forms/Program-On-Children-Enrollment-of-Daycare-Service-REQUIREMENTS-CSWDO.pdf",
       "/forms/Program-On-Children-Enrollment-of-Daycare-Service-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3116,7 +3116,7 @@ export const services: Service[] = [
       "/forms/Program-on-Disaster-Food-and-Non-Food-Relief-Assistance-REQUIREMENTS-CSWDO.pdf",
       "/forms/Program-on-Disaster-Food-and-Non-Food-Relief-Assistance-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3135,7 +3135,7 @@ export const services: Service[] = [
       "/forms/Aid-to-Individual-in-Crisis-Situation-AICS-REQUIREMENTS-CSWDO.pdf",
       "/forms/Aid-to-Individual-in-Crisis-Situation-AICS-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3154,7 +3154,7 @@ export const services: Service[] = [
       "/forms/Program-on-Persons-with-Disabilities-PWD-Provision-of-Assistive-Device-for-PWDs-REQUIREMENTS-CSWDO.pdf",
       "/forms/Program-on-Persons-with-Disabilities-PWD-Provision-of-Assistive-Device-for-PWDs-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3173,7 +3173,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Identification-Card-OSCA-ID-and-Booklets-for-Senior-Citizens-REQUIREMENTS-CSWDO.pdf",
       "/forms/Issuance-of-Identification-Card-OSCA-ID-and-Booklets-for-Senior-Citizens-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3192,7 +3192,7 @@ export const services: Service[] = [
       "/forms/Program-on-Youth-Educational-Assistance-REQUIREMENTS-CSWDO.pdf",
       "/forms/Program-on-Youth-Educational-Assistance-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3211,7 +3211,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Annual-Physical-Examination-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Annual-Physical-Examination-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3230,7 +3230,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Anti-Rabies-Vaccine-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Anti-Rabies-Vaccine-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3249,7 +3249,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Assistance-to-Applicants-REQUIREMENTS-HRMO.pdf",
       "/forms/Provision-of-Assistance-to-Applicants-STEPS-HRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3268,7 +3268,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Children-Immunization-0-11-Months-Old-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Children-Immunization-0-11-Months-Old-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3287,7 +3287,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Copies-of-Official-Documents-REQUIREMENTS-CPDO.pdf",
       "/forms/Provision-of-Copies-of-Official-Documents-STEPS-CPDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3306,7 +3306,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Dental-Health-Care-and-Tooth-Extraction-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Dental-Health-Care-and-Tooth-Extraction-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3325,7 +3325,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Educational-Materials-Print-and-Non-Print-Materials-REQUIREMENTS-LIB.pdf",
       "/forms/Provision-of-Educational-Materials-Print-and-Non-Print-Materials-STEPS-LIB.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3344,7 +3344,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Educational-MaterialsPersonal-Hygiene-Kits-REQUIREMENTS-CSWDO.pdf",
       "/forms/Provision-of-Educational-MaterialsPersonal-Hygiene-Kits-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3363,7 +3363,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Emergency-Medical-Services-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Emergency-Medical-Services-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3382,7 +3382,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Family-Planning-Methods-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Family-Planning-Methods-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3401,7 +3401,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Farmers-and-Fisher-Folks-Registration-and-Identification-REQUIREMENTS-AGR.pdf",
       "/forms/Provision-of-Farmers-and-Fisher-Folks-Registration-and-Identification-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3420,7 +3420,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Fish-Landing-InspectionMarket-Denial-Operations-REQUIREMENTS-AGR.pdf",
       "/forms/Provision-of-Fish-Landing-InspectionMarket-Denial-Operations-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3439,7 +3439,7 @@ export const services: Service[] = [
       "/forms/Provision-of-General-Medical-Consultation-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-General-Medical-Consultation-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3458,7 +3458,7 @@ export const services: Service[] = [
       "/forms/Provision-of-internal-control-REQUIREMENTS-ACA.pdf",
       "/forms/Provision-of-internal-control-STEPS-ACA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3477,7 +3477,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Laboratory-Examinations-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Laboratory-Examinations-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3496,7 +3496,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Legislative-Documents-REQUIREMENTS-OSSP.pdf",
       "/forms/Provision-of-Legislative-Documents-STEPS-OSSP.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3515,7 +3515,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Medical-Certificate-to-Persons-with-Disabilities-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Medical-Certificate-to-Persons-with-Disabilities-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3534,7 +3534,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Medicines-andor-Medical-Supplies-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Medicines-andor-Medical-Supplies-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3553,7 +3553,7 @@ export const services: Service[] = [
       "/forms/Provision-of-PhilHealth-Insurance-REQUIREMENTS-CSWDO.pdf",
       "/forms/Provision-of-PhilHealth-Insurance-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3572,7 +3572,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Pre-Natal-Consultation-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Pre-Natal-Consultation-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3591,7 +3591,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Pregnancy-Test-STEPS-CHO.pdf",
       "/forms/REQUIREMENTS-Pregnancy-test-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3610,7 +3610,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Public-Information-Procedure-REQUIREMENTS-CRO.pdf",
       "/forms/Provision-of-Public-Information-Procedure-STEPS-CRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3629,7 +3629,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Secretariat-Services-REQUIREMENTS-ADM.pdf",
       "/forms/STEPS-Provision-of-Secretariat-ADM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3648,7 +3648,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Technical-Assistance-for-Environmental-Concerns-REQUIREMENTS-CENRO.pdf",
       "/forms/Provision-of-Technical-Assistance-for-Environmental-Concerns-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3667,7 +3667,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Telemedicine-Consultation-STEPS-CHO.pdf",
       "/forms/STEPS-Telemedecine-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3686,7 +3686,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Tuberculosis-TB-Screening-Treatment-and-Management-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Tuberculosis-TB-Screening-Treatment-and-Management-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3705,7 +3705,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Ultrasound-and-X-ray-Services-REQUIREMENTS-CHO.pdf",
       "/forms/Provision-of-Ultrasound-and-X-ray-Services-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3724,7 +3724,7 @@ export const services: Service[] = [
       "/forms/Referral-for-Financial-Assistance-to-Provincial-Government-of-Bohol-and-DepartSTEPS-CSWDO.pdf",
       "/forms/Referral-for-Financial-Assistance-to-Provincial-Government-of-Bohol-andREQUIREMENTS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3743,7 +3743,7 @@ export const services: Service[] = [
       "/forms/Referral-for-Temporary-Shelter-REQUIREMENTS-CSWDO.pdf",
       "/forms/Referral-for-Temporary-Shelter-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3762,7 +3762,7 @@ export const services: Service[] = [
       "/forms/Registration-and-Renewal-of-Fishpond-License-REQUIREMENTS-AGR.pdf",
       "/forms/Registration-and-Renewal-of-Fishpond-License-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3781,7 +3781,7 @@ export const services: Service[] = [
       "/forms/Registration-of-Court-DecreeOrder-AdoptionRecession-of-Adoption-Annulment-of-Marriage-DeclaSTEPS-REG.pdf",
       "/forms/Registration-of-Court-DecreeOrder-AdoptionRecession-of-Adoption-Annulment-of-MarriageREQUIREMENTS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3800,7 +3800,7 @@ export const services: Service[] = [
       "/forms/Registration-of-Foundling-REQUIREMENTS-REG.pdf",
       "/forms/Registration-of-Foundling-STEPS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3819,7 +3819,7 @@ export const services: Service[] = [
       "/forms/Registration-of-Legal-Instruments-REQUIREMENTS-REG.pdf",
       "/forms/Registration-of-Legal-Instruments-STEPS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3838,7 +3838,7 @@ export const services: Service[] = [
       "/forms/Registration-of-Live-Birth-Death-Marriage-and-Fetal-Death-REQUIREMENTS-REG.pdf",
       "/forms/Registration-of-Live-Birth-Death-Marriage-and-Fetal-Death-STEPS-REG.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3857,7 +3857,7 @@ export const services: Service[] = [
       "/forms/Registration-of-New-Fishing-Boat-REQUIREMENTS-AGR.pdf",
       "/forms/Registration-of-New-Fishing-Boat-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3876,7 +3876,7 @@ export const services: Service[] = [
       "/forms/Renewal-of-Fishing-Boat-License-REQUIREMENTS-AGR.pdf",
       "/forms/Renewal-of-Fishing-Boat-License-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3895,7 +3895,7 @@ export const services: Service[] = [
       "/forms/Rental-of-other-City-Equipment-and-Materials-REQUIREMENTS-GSO.pdf",
       "/forms/Rental-of-other-City-Equipment-and-Materials-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3914,7 +3914,7 @@ export const services: Service[] = [
       "/forms/Replacement-of-Identification-Card-REQUIREMENTS-AGR.pdf",
       "/forms/Replacement-of-Identification-Card-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3933,7 +3933,7 @@ export const services: Service[] = [
       "/forms/Reports-Production-and-Management-REQUIREMENTS-OSM.pdf",
       "/forms/Reports-Production-and-Management-STEPS-OSM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3952,7 +3952,7 @@ export const services: Service[] = [
       "/forms/Request-for-Accommodation-of-On-The-Job-Training-and-Work-Immersion-Students-REQUIREMENTS-HRMO.pdf",
       "/forms/Request-for-Accommodation-of-On-The-Job-Training-and-Work-Immersion-Students-STEPS-HRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3971,7 +3971,7 @@ export const services: Service[] = [
       "/forms/Request-For-Closed-Circuit-Television-CCTV-Copy-REQUIREMENTS-CDRRMO.pdf",
       "/forms/Request-For-Closed-Circuit-Television-CCTV-Copy-STEPS-CDRRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -3990,7 +3990,7 @@ export const services: Service[] = [
       "/forms/Request-For-Documents-for-Research-Studies-Reports-REQUIREMENTS-CDRRMO.pdf",
       "/forms/Request-For-Documents-for-Research-Studies-Reports-STEPS-CDRRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4009,7 +4009,7 @@ export const services: Service[] = [
       "/forms/Request-For-DRRM-Related-Training-And-Activities-REQUIREMENTS-CDRRMO.pdf",
       "/forms/Request-For-DRRM-Related-Training-And-Activities-STEPS-CDRRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4028,7 +4028,7 @@ export const services: Service[] = [
       "/forms/Request-for-Manpower-Augmentation-during-Special-Events-CLIENT-STEPS-CDRRMO.pdf",
       "/forms/Request-for-Manpower-Augmentation-during-Special-Events-REQUIREMENTS-CDRRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4047,7 +4047,7 @@ export const services: Service[] = [
       "/forms/Request-for-Personnel-REQUIREMENTS-HRMO.pdf",
       "/forms/Request-for-Personnel-STEPS-HRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4066,7 +4066,7 @@ export const services: Service[] = [
       "/forms/Request-for-Pruning-of-Trees-REQUIREMENTS-CDRRMO.pdf",
       "/forms/Request-for-Pruning-of-Trees-STEPS-CDRRMO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4085,7 +4085,7 @@ export const services: Service[] = [
       "/forms/Requisition-and-Issuance-of-Commonly-Used-Supplies-REQUIREMENTS-GSO.pdf",
       "/forms/Requisition-and-Issuance-of-Commonly-Used-Supplies-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4104,7 +4104,7 @@ export const services: Service[] = [
       "/forms/Requisition-for-Petroleum-Oil-and-Lubricants-POL-REQUIREMENTS-GSO.pdf",
       "/forms/Requisition-for-Petroleum-Oil-and-Lubricants-POL-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4123,7 +4123,7 @@ export const services: Service[] = [
       "/forms/Retrieval-of-Borrowed-Events-Logistics-REQUIREMENTS-GSO.pdf",
       "/forms/Retrieval-of-Borrowed-Events-Logistics-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4142,7 +4142,7 @@ export const services: Service[] = [
       "/forms/Retrieval-of-RentedBorrowed-City-Equipment-and-Materials-REQUIREMENTS-GSO.pdf",
       "/forms/Retrieval-of-RentedBorrowed-City-Equipment-and-Materials-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4161,7 +4161,7 @@ export const services: Service[] = [
       "/forms/Review-of-Barangay-Ordinances-REQUIREMENTS-OSSP.pdf",
       "/forms/Review-of-Barangay-Ordinances-STEPS-OSSP.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4180,7 +4180,7 @@ export const services: Service[] = [
       "/forms/Review-of-Legal-Documents-REQUIREMENTS-CLO.pdf",
       "/forms/Review-of-Legal-Documents-STEPS-CLO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4199,7 +4199,7 @@ export const services: Service[] = [
       "/forms/Samahan-ng-may-Kapansanan-Inabanga-Bohol-SMKCSFLU-REQUIREMENTS-CSWDO.pdf",
       "/forms/Samahan-ng-may-Kapansanan-Inabanga-Bohol-SMKCSFLU-STEPS-CSWDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4218,7 +4218,7 @@ export const services: Service[] = [
       "/forms/Scholarship-Program-REQUIREMENTS-OCVM.pdf",
       "/forms/Scholarship-Program-STEPS-OCVM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4237,7 +4237,7 @@ export const services: Service[] = [
       "/forms/Scholarship-Program-CITY-ORDINANCE-REQUIREMENTS-OCM.pdf",
       "/forms/Scholarship-Program-CITY-ORDINANCE-STEPS-OCM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4256,7 +4256,7 @@ export const services: Service[] = [
       "/forms/Scholarship-Program-SIRIB-and-SIGLAT-REQUIREMENTS-OCM.pdf",
       "/forms/Scholarship-Program-SIRIB-and-SIGLAT-STEPS-OCM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4275,7 +4275,7 @@ export const services: Service[] = [
       "/forms/Screening-of-Human-Immunodeficiency-VirusAcquired-Immune-Deficiency-Syndrome-HIV-AIDS-REQUIREMENTS-CHO.pdf",
       "/forms/Screening-of-Human-Immunodeficiency-VirusAcquired-Immune-Deficiency-Syndrome-HIV-AIDS-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4294,7 +4294,7 @@ export const services: Service[] = [
       "/forms/Seaborne-Patrol-Operation-Through-the-Task-Force-Sagip-Karagatan-REQUIREMENTS-AGR.pdf",
       "/forms/Seaborne-Patrol-Operation-Through-the-Task-Force-Sagip-Karagatan-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4313,7 +4313,7 @@ export const services: Service[] = [
       "/forms/Septic-TankOther-Similar-Facilities-Desludging-Services-Request-REQUIREMENTS-CENRO.pdf",
       "/forms/Septic-TankOther-Similar-Facilities-Desludging-Services-Request-STEPS-CENRO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4332,7 +4332,7 @@ export const services: Service[] = [
       "/forms/Settlement-of-Traffic-Violation-REQUIREMENTS-OPS.pdf",
       "/forms/Settlement-of-Traffic-Violation-STEPS-OPS.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4351,7 +4351,7 @@ export const services: Service[] = [
       "/forms/Settlement-of-Violation-of-other-City-Ordinances-and-Local-Issuances-related-to-Public-Safety-REQUIREMENTS-OPS.pdf",
       "/forms/Settlement-of-Violation-of-other-City-Ordinances-and-Local-Issuances-related-to-Public-Safety-STEPS-OPS.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4370,7 +4370,7 @@ export const services: Service[] = [
       "/forms/Settlement-of-Violations-on-Illegal-Use-of-Streets-and-Sidewalks-in-the-Municipality-of-Inabanga-REQUIREMENTS-OPS.pdf",
       "/forms/Settlement-of-Violations-on-Illegal-Use-of-Streets-and-Sidewalks-in-the-Municipality-of-Inabanga-STEPS-OPS.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4389,7 +4389,7 @@ export const services: Service[] = [
       "/forms/Special-Program-for-the-Employment-of-Students-SPES-REQUIREMENTS-PESO.pdf",
       "/forms/Special-Program-for-the-Employment-of-Students-SPES-STEPS-PESO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4408,7 +4408,7 @@ export const services: Service[] = [
       "/forms/Submission-of-Best-Practices-REQUIREMENTS-OSM.pdf",
       "/forms/Submission-of-Best-Practices-STEPS-OSM.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4427,7 +4427,7 @@ export const services: Service[] = [
       "/forms/Technical-Assistance-and-Support-REQUIREMENTS-CICTO.pdf",
       "/forms/Technical-Assistance-and-Support-STEPS-CICTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4446,7 +4446,7 @@ export const services: Service[] = [
       "/forms/Technical-Consultation-Services-REQUIREMENTS-AGR.pdf",
       "/forms/Technical-Consultation-Services-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4465,7 +4465,7 @@ export const services: Service[] = [
       "/forms/Teen-Center-Services-REQUIREMENTS-LYDO.pdf",
       "/forms/Teen-Center-Services-STEPS-LYDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4484,7 +4484,7 @@ export const services: Service[] = [
       "/forms/Transportation-of-Sea-Products-to-Other-CitiesMunicipalities-REQUIREMENTS-AGR.pdf",
       "/forms/Transportation-of-Sea-Products-to-Other-CitiesMunicipalities-STEPS-AGR.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4503,7 +4503,7 @@ export const services: Service[] = [
       "/forms/Transportation-Services-REQUIREMENTS-GSO.pdf",
       "/forms/Transportation-Services-STEPS-GSO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4522,7 +4522,7 @@ export const services: Service[] = [
       "/forms/Treatment-of-Communicable-andor-Notifiable-Diseases-REQUIREMENTS-CHO.pdf",
       "/forms/Treatment-of-Communicable-andor-Notifiable-Diseases-STEPS-CHO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4541,7 +4541,7 @@ export const services: Service[] = [
       "/forms/Troubleshooting-and-Repair-of-ICT-Hardware-Devices-REQUIREMENTS-CICTO.pdf",
       "/forms/Troubleshooting-and-Repair-of-ICT-Hardware-Devices-STEPS-CICTO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4560,7 +4560,7 @@ export const services: Service[] = [
       "/forms/Veterinary-Consultation-and-Treatment-REQUIREMENTS-VET.pdf",
       "/forms/Veterinary-Consultation-and-Treatment-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4579,7 +4579,7 @@ export const services: Service[] = [
       "/forms/Vitamin-Supplementation-Vaccination-Deworming-and-Castration-Services-REQUIREMENTS-VET.pdf",
       "/forms/Vitamin-Supplementation-Vaccination-Deworming-and-Castration-Services-STEPS-VET.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4598,7 +4598,7 @@ export const services: Service[] = [
       "/forms/Youth-Organization-and-Youth-Serving-Organization-Registration-REQUIREMENTS-LYDO.pdf",
       "/forms/Youth-Organization-and-Youth-Serving-Organization-Registration-STEPS-LYDO.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-21"
   },
   {
@@ -4616,7 +4616,7 @@ export const services: Service[] = [
     "pdfs": [
       "/forms/Provision-of-GAD-related-Data-Requirement.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24",
     "dataNote": "The detail page uses generic GAD text, and its steps attachment is titled for gender-sensitivity training. Only the requirements PDF is linked here; confirm the process with the GAD Office."
   },
@@ -4636,7 +4636,7 @@ export const services: Service[] = [
       "/forms/Provision-of-Gender-Sensitivity-Training-Requirements.pdf",
       "/forms/Provision-of-Gender-Sensitivity-Training-Steps.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24",
     "dataNote": "The detail page does not describe the training itself. Confirm scope and scheduling with the GAD Office before relying on the linked steps."
   },
@@ -4656,7 +4656,7 @@ export const services: Service[] = [
       "/forms/Referral-to-Service-Providers-regarding-Concerns-on-Womens-Rights-Requirements.pdf",
       "/forms/Referral-to-Service-Providers-regarding-Concerns-on-Womens-Rights-Steps.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24",
     "dataNote": "The detail page does not explain the referral pathway. Confirm available providers and eligibility with the GAD Office."
   },
@@ -4676,7 +4676,7 @@ export const services: Service[] = [
       "/forms/Untitled19.pdf",
       "/forms/Untitled20.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24"
   },
   {
@@ -4695,7 +4695,7 @@ export const services: Service[] = [
       "/forms/Untitled17.pdf",
       "/forms/Untitled18.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24"
   },
   {
@@ -4714,7 +4714,7 @@ export const services: Service[] = [
       "/forms/Untitled1.pdf",
       "/forms/Untitled2.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24",
     "dataNote": "The charter page shows building occupancy fees alongside this service. Those fees do not appear to apply to tricycle inspection."
   },
@@ -4734,7 +4734,7 @@ export const services: Service[] = [
       "/forms/Issuance-of-Real-Property-Related-Certifications-REQUIREMENTS-OCA.pdf",
       "/forms/STEPS-Issuance-of-Real-Property-Related-Certifications-OCA.pdf"
     ],
-    "sourceUrl": "https://inabanga.gov.ph/citizens-charter",
+    "sourceUrl": "https://e.gov.ph/",
     "lastVerified": "2026-10-24"
   }
 ];

@@ -13,8 +13,8 @@ import { usePageMeta } from '../lib/usePageMeta'
 
 export function CityProfilePage() {
   usePageMeta(
-    'City profile',
-    'The Municipality of Inabanga, Bohol in numbers: geography, people, economy, agriculture, infrastructure, health, education, and a timeline from 1572 to cityhood.',
+    'Town profile',
+    'The Municipality of Inabanga, Bohol in numbers: geography, people, economy, agriculture, infrastructure, health, education, and a timeline from pre-colonial era to the present.',
   )
 
   return (
@@ -36,7 +36,7 @@ export function CityProfilePage() {
             label="Population (2024)"
             note="PSA Census of Population"
           />
-          <StatCard value="+0.55%" label="Growth rate" note="PSA annual estimate" />
+          <StatCard value="≈ +0.31%" label="Est. growth rate" note="PSA 2020–2024 intercensal estimate" />
           <StatCard value={`${city.barangayCount} barangays`} label="Communities" note="Organized in 8 districts" />
         </div>
       </PageHero>
@@ -61,7 +61,7 @@ export function CityProfilePage() {
                 <h2 className="mt-2 text-xl font-extrabold tracking-tight text-ink-950">
                   <LocalizedText text={"Four pillars of development"} /></h2>
                 <p className="mt-2 text-sm leading-6 text-ink-600">
-                  <LocalizedText text={"The city focuses its inter-sectoral plans on four pillars, with the welfare of residents at the center."} /></p>
+                  <LocalizedText text={"The municipality focuses its inter-sectoral plans on four pillars, with the welfare of residents at the center."} /></p>
                 <ul className="mt-5 space-y-4">
                   {pillars.map((pillar) => (
                     <li key={pillar.title} className="flex gap-3">
@@ -86,8 +86,8 @@ export function CityProfilePage() {
           <Reveal>
             <SectionHeading
               eyebrow="Facts and figures"
-              title="The city in numbers"
-              description="Published figures from the city government, the Philippine Statistics Authority, and partner agencies. Where sources differ, the difference is noted."
+              title="The municipality in numbers"
+              description="Published figures from the municipal government, the Philippine Statistics Authority, and partner agencies. Where sources differ, the difference is noted."
             />
           </Reveal>
 
@@ -122,16 +122,6 @@ export function CityProfilePage() {
               eyebrow="History"
               title="Historical Milestones of Inabanga"
               description="A condensed timeline of the places and events that shaped Inabanga, from 1744 parish founding to modern times."
-              action={
-                <a
-                  href="https://drive.google.com/open?id=1ujckYlGTC0qpOMpxQag7KPmMFZCuCGsK"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 text-sm font-bold text-brand-700 transition hover:text-brand-800"
-                >
-                  <LocalizedText text={"Complete archival history"} /><ExternalLink aria-hidden="true" className="size-4" />
-                </a>
-              }
             />
           </Reveal>
 
@@ -157,7 +147,7 @@ export function CityProfilePage() {
             <SectionHeading
               eyebrow="Maps"
               title="Land use, hazards, and boundaries"
-              description="Published planning maps from the city government open in a new tab."
+              description="Published planning maps from national agencies and the municipal government open in a new tab."
             />
           </Reveal>
 
@@ -190,7 +180,7 @@ export function CityProfilePage() {
           <Reveal>
             <SectionHeading
               eyebrow="Keep exploring"
-              title="Life and business in the city"
+              title="Life and business in Inabanga"
               description="Beyond government services: what to see and do, and why businesses invest in Inabanga."
             />
           </Reveal>
@@ -210,7 +200,7 @@ export function CityProfilePage() {
                 <p className="mt-2 flex-1 text-sm leading-6 text-ink-600">
                   <LocalizedText text={"Beach circuits, heritage sites, festivals, local food, and everything you need to plan a visit."} /></p>
                 <span className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-brand-700">
-                  <LocalizedText text={"Explore the city"} /><ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-0.5" />
+                  <LocalizedText text={"Explore Inabanga"} /><ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-0.5" />
                 </span>
               </Link>
             </Reveal>
@@ -237,7 +227,7 @@ export function CityProfilePage() {
 
           <div className="mt-10">
             <SourceNote
-              href="https://inabanga.gov.ph"
+              href="https://www.facebook.com/profile.php?id=61589181557816"
               linkLabel="Official Inabanga municipal portal"
               links={[
                 {
@@ -254,7 +244,7 @@ export function CityProfilePage() {
                 },
               ]}
             >
-              <LocalizedText text={"City profile, facts, maps, and history are published by the Municipal Government of Inabanga, with figures from the Philippine Statistics Authority and the Bohol Ecological Profile. Core city-profile sources were checked on"} trailingSpace />{formatDate(city.lastVerified)}<LocalizedText text={"; each linked dataset carries its own source date."} /></SourceNote>
+              <LocalizedText text={"Municipal profile, facts, maps, and history are compiled from the Municipal Government of Inabanga, the Philippine Statistics Authority, and the Bohol Ecological Profile. Core municipal-profile sources were checked on"} trailingSpace />{formatDate(city.lastVerified)}<LocalizedText text={"; each linked dataset carries its own source date."} /></SourceNote>
           </div>
         </div>
       </section>

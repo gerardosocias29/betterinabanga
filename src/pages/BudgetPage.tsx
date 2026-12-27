@@ -326,7 +326,7 @@ export function BudgetPage() {
                 </Reveal>
                 <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                   {docs.map((doc) => (
-                    <DocCard key={doc.url} doc={doc} />
+                    <DocCard key={doc.title} doc={doc} />
                   ))}
                 </div>
               </section>
@@ -351,8 +351,8 @@ export function BudgetPage() {
 
         <div className="mt-8">
           <SourceNote
-            href="https://www.inabanga.gov.ph/full-disclosure-policy/"
-            linkLabel="Full Disclosure Policy"
+            href="https://data.bettergov.ph/datasets/9"
+            linkLabel="BetterGov LGU Fiscal Data"
             links={[
               { href: 'https://blgf.gov.ph/lgu-fiscal-data/', label: 'BLGF fiscal data portal' },
               {

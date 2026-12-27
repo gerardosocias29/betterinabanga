@@ -3,17 +3,17 @@ import type { Source } from './types';
 export const sources: Source[] = [
   {
     name: 'Municipal Government of Inabanga, Bohol',
-    url: 'https://www.facebook.com/municipalityofinabanga',
+    url: 'https://www.facebook.com/profile.php?id=61589181557816',
     note: 'Official news, executive orders, announcements, and municipal desk'
   },
   {
     name: "Citizens' Charter",
-    url: 'https://inabanga.gov.ph/citizens-charter',
+    url: 'https://e.gov.ph/',
     note: 'Municipal services with requirements, fees, procedures, and processing times'
   },
   {
     name: 'About Inabanga',
-    url: 'https://inabanga.gov.ph',
+    url: 'https://www.philatlas.com/visayas/r07/bohol/inabanga.html',
     note: 'Municipal profile, facts, figures, barangay maps, and history'
   },
   {
@@ -43,7 +43,7 @@ export const sources: Source[] = [
   },
   {
     name: 'Sangguniang Bayan Records',
-    url: 'https://inabanga.gov.ph/sangguniang-bayan',
+    url: 'https://bohol.gov.ph/',
     note: 'Municipal ordinances, resolutions, and local legislative archive'
   },
   {
@@ -52,23 +52,23 @@ export const sources: Source[] = [
     note: 'Demographic profiles, land area, geographic coordinates, and historical census'
   },
   {
-    name: 'DILG Full Disclosure Policy Portal',
-    url: 'https://fdpp.dilg.gov.ph/',
-    note: 'Local government budget, procurement, and financial transparency documents'
+    name: 'BetterGov LGU Fiscal Data (BLGF)',
+    url: 'https://data.bettergov.ph/datasets/9',
+    note: 'Open-data local government budget and financial disclosures (DILG fdpp.dilg.gov.ph is currently unreachable)'
   },
   {
     name: 'Municipal Offices Directory',
-    url: 'https://bohol.gov.ph/directory/',
+    url: 'https://bohol.gov.ph/',
     note: 'Department heads, office locations, service contacts, and public assistance'
   },
   {
     name: 'Republic Act No. 12326',
-    url: 'https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/103013',
+    url: 'https://lawphil.net/statutes/repacts/ra2026/ra_12326_2026.html',
     note: 'Sets five-year barangay and SK official terms and the next regular elections in November 2028'
   },
   {
     name: 'DILG Barangay Information System',
-    url: 'https://beta.dilg.gov.ph/barangay-officials-directory',
+    url: 'https://bis.dilg.gov.ph/',
     note: 'Directory of elected barangay and SK officials'
   },
   {

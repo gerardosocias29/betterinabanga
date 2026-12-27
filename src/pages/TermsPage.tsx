@@ -24,7 +24,7 @@ const termsHighlights = [
 export function TermsPage() {
   usePageMeta(
     'Terms of use',
-    'Terms for using Better Inabanga, an independent civic guide that is not the official city website.',
+    'Terms for using Better Inabanga, an independent civic guide that is not the official municipal website.',
   )
 
   return (
@@ -32,7 +32,7 @@ export function TermsPage() {
       <PageHero
         eyebrow="Terms of use"
         title="What this guide is — and is not"
-        description="Better Inabanga is an independent civic reference. It is not the official city website and does not provide legal, financial, or professional advice."
+        description="Better Inabanga is an independent civic reference. It is not the official municipal website and does not provide legal, financial, or professional advice."
         crumbs={[{ label: 'Terms' }]}
       />
 
@@ -77,7 +77,7 @@ export function TermsPage() {
           <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-brand-700"><LocalizedText text={"02 · Public information"} /></p>
           <h2 className="mt-2 text-lg font-extrabold tracking-tight text-ink-950"><LocalizedText text={"Accuracy and timeliness"} /></h2>
           <p className="mt-2 text-[15px] leading-7 text-ink-600">
-            <LocalizedText text={"The guide summarizes public records and links to official sources. Requirements, fees, schedules, officials, and documents can change without notice. Information is provided as-is, without a warranty of completeness or accuracy. Always confirm details with the issuing office or the official city website before relying on them."} /></p>
+            <LocalizedText text={"The guide summarizes public records and links to official sources. Requirements, fees, schedules, officials, and documents can change without notice. Information is provided as-is, without a warranty of completeness or accuracy. Always confirm details with the issuing office or the official municipal Facebook page before relying on them."} /></p>
         </section>
 
         <section id="professional-advice" className="scroll-mt-28 rounded-2xl border border-line bg-white p-5 shadow-card sm:p-6">

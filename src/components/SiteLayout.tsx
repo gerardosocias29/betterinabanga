@@ -1,14 +1,17 @@
-import { ExternalLink, ShieldCheck } from 'lucide-react'
-import { Suspense } from 'react'
+import { ShieldCheck } from 'lucide-react'
+import { Suspense, lazy } from 'react'
 import { Outlet } from 'react-router-dom'
 import { CustomSelect } from './CustomSelect'
-import { city } from '../data/city'
 import { languageOptions, useLanguage } from '../i18n/language'
 import { ErrorBoundary } from './ErrorBoundary'
 import { PageFallback } from './PageFallback'
 import { ScrollProgress } from './ScrollProgress'
 import { SiteFooter } from './SiteFooter'
 import { SiteHeader } from './SiteHeader'
+
+const InabangaAssistant = lazy(() =>
+  import('./InabangaAssistant').then((m) => ({ default: m.InabangaAssistant })),
+)
 
 export function SiteLayout() {
   const { language, setLanguage, translate } = useLanguage()
@@ -25,22 +28,11 @@ export function SiteLayout() {
       </a>
       <div className="relative z-[60] bg-ink-950 text-white">
         <div className="container-page flex flex-col gap-y-1 py-1.5 text-[11px] sm:text-xs lg:flex-row lg:items-center lg:justify-between lg:gap-x-6">
-          <p className="inline-flex items-center gap-1.5 text-white/65">
+          <p className="inline-flex items-center gap-1.5 text-white/70">
             <ShieldCheck aria-hidden="true" className="size-3.5 text-accent" />
-            {translate('An independent civic project, not the official city website')}
+            {translate('An independent civic project, not an official municipal website')}
           </p>
           <div className="flex items-center justify-between gap-x-3 lg:justify-end lg:gap-x-4">
-            <a
-              href={city.website}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={translate('Official city website')}
-              className="inline-flex items-center gap-1 text-white/70 transition hover:text-white"
-            >
-              <span className="lg:hidden">{translate('City website')}</span>
-              <span className="hidden lg:inline">{translate('Official city website')}</span>
-              <ExternalLink aria-hidden="true" className="size-3" />
-            </a>
             <a href="tel:911" aria-label={translate('Emergency: 911')} className="font-bold text-accent transition hover:text-white">
               <span aria-hidden="true" className="lg:hidden">911</span>
               <span className="hidden lg:inline">{translate('Emergency: 911')}</span>
@@ -79,6 +71,9 @@ export function SiteLayout() {
       </main>
 
       <SiteFooter />
+      <Suspense fallback={null}>
+        <InabangaAssistant />
+      </Suspense>
     </div>
   )
 }

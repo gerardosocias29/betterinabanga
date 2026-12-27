@@ -28,6 +28,7 @@ const FaqPage = lazy(() => import('./pages/FaqPage').then((module) => ({ default
 const GovernmentPage = lazy(() =>
   import('./pages/GovernmentPage').then((module) => ({ default: module.GovernmentPage })),
 )
+const HomeV2Page = lazy(() => import('./pages/HomeV2Page').then((module) => ({ default: module.HomeV2Page })))
 const HotlinesPage = lazy(() =>
   import('./pages/HotlinesPage').then((module) => ({ default: module.HotlinesPage })),
 )
@@ -84,7 +85,9 @@ export default function App() {
             <ScrollToTop />
             <Routes>
               <Route element={<SiteLayout />}>
-                <Route index element={<HomePage />} />
+                <Route index element={<HomeV2Page />} />
+                <Route path="v1" element={<HomePage />} />
+                <Route path="v2" element={<HomeV2Page />} />
                 <Route path="services" element={<ServicesPage />} />
                 <Route path="services/:category" element={<ServiceCategoryPage />} />
                 <Route path="services/:category/:slug" element={<ServiceDetailPage />} />

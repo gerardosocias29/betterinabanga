@@ -9,7 +9,7 @@ import { StatCard } from '../components/StatCard'
 import { budgetDocs } from '../data/budgetDocs'
 import { city } from '../data/city'
 import { openDataSources } from '../data/openData'
-import { dpwhProjects } from '../data/projects'
+import { inabangaGaaProjects } from '../data/inabangaGaa'
 import { formatPeso } from '../lib/utils'
 import { usePageMeta } from '../lib/usePageMeta'
 
@@ -29,7 +29,7 @@ export function TransparencyPage() {
       <PageHero
         eyebrow="Transparency"
         title="Follow public money"
-        description="City revenue, spending, special funds, audit reports, and procurement documents — linked directly to the city’s Full Disclosure Policy portal."
+        description="Municipal revenue, spending, special funds, audit reports, and procurement documents — linked to open-data fiscal disclosures."
         crumbs={[{ label: 'Transparency' }]}
       />
 
@@ -128,7 +128,7 @@ export function TransparencyPage() {
                     <LocalizedText text={"Contract values, status, contractors, and locations as published in the source records."} /></p>
                 </div>
                 <span className="inline-flex shrink-0 items-center gap-2 text-sm font-bold text-brand-700">
-                  {dpwhProjects.length} <LocalizedText text={"projects"} /><ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-0.5" />
+                  {inabangaGaaProjects.length} <LocalizedText text={"projects"} /><ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-0.5" />
                 </span>
               </Link>
             </Reveal>
@@ -187,7 +187,7 @@ export function TransparencyPage() {
                 <p className="mt-2 text-sm leading-6 text-white/60">
                   <LocalizedText text={"The city publishes budget, procurement, and accountability documents under the national Full Disclosure Policy."} /></p>
                 <a
-                  href="https://www.inabanga.gov.ph/full-disclosure-policy/"
+                  href="https://data.bettergov.ph/datasets/9"
                   target="_blank"
                   rel="noreferrer"
                   className="mt-5 inline-flex items-center gap-2 rounded-xl bg-white/10 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-white/15"
@@ -199,7 +199,7 @@ export function TransparencyPage() {
           </div>
 
           <div className="mt-8">
-            <SourceNote href={city.website} linkLabel="Visit the official city website">
+            <SourceNote href={city.website} linkLabel="Visit Shine Inabanga on Facebook">
               <LocalizedText text={"Figures are dated individually. Budget and procurement links point to documents published by the Municipal Government of Inabanga; use each linked publisher for the latest releases."} /></SourceNote>
           </div>
         </div>

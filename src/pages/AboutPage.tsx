@@ -36,7 +36,7 @@ export function AboutPage() {
                 <SectionHeading
                   eyebrow="What this is"
                   title="Independent, source-linked, and built for clarity"
-                  description="This is not the official city website. It is an independent civic project that organizes public information and links back to the government sources behind every dataset."
+                  description="This is not the official municipal website. It is an independent civic project that organizes public information and links back to the government sources behind every dataset."
                 />
                 <p className="mt-5 text-[15px] leading-7 text-ink-600">
                   <LocalizedText text={"The guide covers municipal services from the Citizens’ Charter, the elected mayor and Sangguniang Bayan, all 50 barangays, and the budget and procurement records published under the Full Disclosure Policy. It does not process transactions, issue permits, or speak for the municipal government."} /></p>
@@ -193,13 +193,13 @@ export function AboutPage() {
           <div className="mt-8">
             <SourceNote
               href={city.website}
-              linkLabel="Visit the official city website"
+              linkLabel="Visit Shine Inabanga on Facebook"
               links={[
                 { href: 'https://psa.gov.ph/system/files/psy/2025%20PSY%20Final_signed.pdf', label: 'PSA Statistical Yearbook: population and land area' },
                 { href: 'https://rsso07.psa.gov.ph', label: 'PSA Region VII: Bohol Census figures' },
                 { href: 'https://data.bettergov.ph', label: 'BetterGov.ph open data catalog' },
                 { href: 'https://www.philatlas.com/visayas/r07/bohol/inabanga.html', label: 'PhilAtlas Inabanga municipal profile' },
-                { href: 'https://www.bohol.gov.ph', label: 'Bohol provincial government portal' },
+                { href: 'https://bohol.gov.ph/', label: 'Bohol provincial government portal' },
               ]}
             >
               <LocalizedText text={"Better Inabanga is an independent project, not affiliated with the Municipal Government of Inabanga. The displayed land area is the PSA/PhilAtlas figure (168.49 km²) covering all 50 barangays. Core municipal profile facts were checked against cited public records on October 24, 2026; each dataset has its own source date. For official transactions, always use the municipality’s own channels."} /></SourceNote>

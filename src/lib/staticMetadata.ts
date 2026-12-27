@@ -1,6 +1,6 @@
 import type { RouteMetadata } from '../data/routeMetadata.ts'
 
-const DEFAULT_ORIGIN = 'https://betterinabanga.pages.dev'
+const DEFAULT_ORIGIN = 'https://betterinabanga.vercel.app'
 
 function escapeHtml(value: string) {
   return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')

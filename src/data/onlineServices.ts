@@ -12,7 +12,7 @@ export const onlineServices: OnlineService[] = [
     name: 'E-Participation & Citizen Feedback',
     shortName: 'ICoNS',
     description: 'Send inquiries, feedback, and service requests directly to the Municipality of Inabanga public information desk.',
-    url: 'https://www.facebook.com/municipalityofinabanga',
+    url: 'https://www.facebook.com/profile.php?id=61589181557816',
     category: 'Feedback'
   },
   {

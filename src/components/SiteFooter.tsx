@@ -49,8 +49,8 @@ export function SiteFooter() {
                 <img
                   src={logoLight}
                   alt="Better Inabanga"
-                  width="960"
-                  height="199"
+                  width="450"
+                  height="200"
                   className="h-10 w-auto"
                 />
                 <p className="mt-2 text-[10px] font-bold uppercase tracking-[0.16em] text-white/60">

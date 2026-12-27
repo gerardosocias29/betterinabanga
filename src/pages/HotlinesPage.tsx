@@ -136,7 +136,7 @@ export function HotlinesPage() {
             links={[
               { href: 'https://bohol.gov.ph/contact-us/', label: 'Provincial Government of Bohol contacts' },
               {
-                href: 'https://www.facebook.com/municipalityofinabanga',
+                href: 'https://www.facebook.com/profile.php?id=61589181557816',
                 label: 'Municipality of Inabanga official communications desk',
               },
             ]}

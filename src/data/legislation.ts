@@ -9,7 +9,7 @@ export interface LegislationItem {
   status: LegislationStatus
   year: number
   summary: string
-  sourceUrl: string
+  sourceUrl: string | null
 }
 
 export interface LegislationSource {
@@ -18,33 +18,33 @@ export interface LegislationSource {
   coverage: string
 }
 
-export const legislationSourceUrl = 'https://inabanga.gov.ph/sangguniang-bayan/'
+export const legislationSourceUrl = 'https://bohol.gov.ph/'
 
 export const legislationSources: LegislationSource[] = [
   {
     label: 'Municipal ordinances',
-    href: 'https://inabanga.gov.ph/sangguniang-bayan/',
+    href: 'https://bohol.gov.ph/',
     coverage: 'Enacted municipal ordinances enacted by the Sangguniang Bayan of Inabanga.',
   },
   {
     label: 'Proposed ordinances',
-    href: 'https://inabanga.gov.ph/sangguniang-bayan/',
+    href: 'https://bohol.gov.ph/',
     coverage: 'Draft legislative measures currently under committee review.',
   },
   {
     label: 'Resolutions',
-    href: 'https://inabanga.gov.ph/sangguniang-bayan/',
+    href: 'https://bohol.gov.ph/',
     coverage: 'Municipal resolutions passed during regular legislative sessions.',
   },
   {
     label: 'Executive orders',
-    href: 'https://inabanga.gov.ph/transparency/',
-    coverage: 'Executive orders issued by the Municipal Mayor of Inabanga, Bohol.',
+    href: 'https://www.facebook.com/profile.php?id=61589181557816',
+    coverage: 'Executive orders and public announcements posted by the Municipal Government of Inabanga, Bohol.',
   },
   {
     label: 'Full disclosure records',
-    href: 'https://inabanga.gov.ph/transparency/',
-    coverage: 'Historical and statutory disclosure archives of the Municipal Government.',
+    href: 'https://data.bettergov.ph/datasets/9',
+    coverage: 'Open-data LGU fiscal disclosures via BetterGov (DILG fdpp.dilg.gov.ph is currently unreachable).',
   },
 ]
 
@@ -58,7 +58,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Institutionalizes municipal support, artisan training, market linkage, and welfare protection for raffia handloom weavers in Inabanga.',
-    sourceUrl: 'https://inabanga.gov.ph/sangguniang-bayan/',
+    sourceUrl: null,
   },
   {
     id: 'ordinance-2026-07',
@@ -69,7 +69,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Regulates river cruise navigation, bank easement protection, and conservation measures along the Inabanga River basin.',
-    sourceUrl: 'https://inabanga.gov.ph/sangguniang-bayan/',
+    sourceUrl: null,
   },
   {
     id: 'ordinance-2026-06',
@@ -80,7 +80,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Strengthens municipal financial assistance and compassionate funeral support for indigent families across all 50 barangays.',
-    sourceUrl: 'https://inabanga.gov.ph/sangguniang-bayan/',
+    sourceUrl: null,
   },
   {
     id: 'proposed-2026-01',
@@ -91,7 +91,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Proposes temporary condonation of penalties, interests, and surcharges on delinquent real property taxes to stimulate local economic recovery.',
-    sourceUrl: 'https://inabanga.gov.ph/sangguniang-bayan/',
+    sourceUrl: null,
   },
   {
     id: 'ordinance-2025-22',
@@ -102,7 +102,7 @@ export const legislation: LegislationItem[] = [
     year: 2025,
     summary:
       'Establishes community-level emergency first-responder auxiliary brigades in every barangay, coordinated with the MDRRMO.',
-    sourceUrl: 'https://inabanga.gov.ph/sangguniang-bayan/',
+    sourceUrl: null,
   },
   {
     id: 'ordinance-2025-21',
@@ -113,7 +113,7 @@ export const legislation: LegislationItem[] = [
     year: 2025,
     summary:
       'Delineates municipal water protection zones, penalizes illegal fishing, and promotes sustainable seaweed cultivation in island barangays.',
-    sourceUrl: 'https://inabanga.gov.ph/sangguniang-bayan/',
+    sourceUrl: null,
   },
   {
     id: 'executive-order-61-2026',
@@ -124,7 +124,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Reconstitutes the Municipal Disaster Risk Reduction and Management Council under Mayor Dexter M. Ancla, defining seasonal flood contingency operations.',
-    sourceUrl: 'https://inabanga.gov.ph/transparency/',
+    sourceUrl: null,
   },
   {
     id: 'executive-order-60-2026',
@@ -135,7 +135,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Convenes a multi-sectoral technical working group to accelerate farm mechanization, irrigation canal repairs, and cold storage access.',
-    sourceUrl: 'https://inabanga.gov.ph/transparency/',
+    sourceUrl: null,
   },
   {
     id: 'executive-order-59-2026',
@@ -146,7 +146,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Coordinates livelihood programs, micro-enterprise seed grants, and training for rural women and artisanal weaving associations.',
-    sourceUrl: 'https://inabanga.gov.ph/transparency/',
+    sourceUrl: null,
   },
   {
     id: 'executive-order-58-2026',
@@ -157,7 +157,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Creates an operational monitoring task force to inspect maritime facilities, passenger boarding safety, and cargo logistics at Port of U-og.',
-    sourceUrl: 'https://inabanga.gov.ph/transparency/',
+    sourceUrl: null,
   },
   {
     id: 'executive-order-57-2026',
@@ -168,7 +168,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Activates the Municipal Incident Management Team for unified typhoon and flash-flood response across low-lying river delta barangays.',
-    sourceUrl: 'https://inabanga.gov.ph/transparency/',
+    sourceUrl: null,
   },
   {
     id: 'executive-order-56-2026',
@@ -179,7 +179,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Directs the Municipal Engineering Office and MDRRMO to conduct joint structural monitoring of river protection dikes and seawalls.',
-    sourceUrl: 'https://inabanga.gov.ph/transparency/',
+    sourceUrl: null,
   },
   {
     id: 'executive-order-54-2026',
@@ -190,7 +190,7 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Expands educational scholarship grants and technical-vocational allowances for deserving college students across Inabanga.',
-    sourceUrl: 'https://inabanga.gov.ph/transparency/',
+    sourceUrl: null,
   },
   {
     id: 'executive-order-53-2026',
@@ -201,6 +201,6 @@ export const legislation: LegislationItem[] = [
     year: 2026,
     summary:
       'Reconstitutes the Program on Awards and Incentives for Service Excellence to recognize exemplary municipal employees and barangay leaders.',
-    sourceUrl: 'https://inabanga.gov.ph/transparency/',
+    sourceUrl: null,
   },
 ]

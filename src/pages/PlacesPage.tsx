@@ -44,8 +44,8 @@ const categoryIcons: Record<PlaceCategoryId, LucideIcon> = {
 
 const pageSize = 24
 const logoSources = [
-  { href: 'https://inabanga.gov.ph', label: 'Inabanga City official seal' },
-  { href: 'https://www.bohol.gov.ph', label: 'Bohol provincial seal' },
+  { href: 'https://www.facebook.com/profile.php?id=61589181557816', label: 'Inabanga City official seal' },
+  { href: 'https://bohol.gov.ph/', label: 'Bohol provincial seal' },
   { href: 'https://commons.wikimedia.org/wiki/File:Bangko_Sentral_ng_Pilipinas_(BSP).svg', label: 'Bangko Sentral ng Pilipinas official mark' },
   { href: 'https://commons.wikimedia.org/wiki/File:Bureau_of_Fisheries_and_Aquatic_Resources_(BFAR).svg', label: 'Bureau of Fisheries and Aquatic Resources official seal' },
   { href: 'https://commons.wikimedia.org/wiki/File:Civil_Service_Commission.svg', label: 'Civil Service Commission official seal' },
@@ -55,10 +55,8 @@ const logoSources = [
   { href: 'https://commons.wikimedia.org/wiki/File:Department_of_Human_Settlements_and_Urban_Development.svg', label: 'DHSUD official seal' },
   { href: 'https://commons.wikimedia.org/wiki/File:Department_of_Social_Welfare_and_Development_Official_Logo.png', label: 'DSWD official logo' },
   { href: 'https://commons.wikimedia.org/wiki/File:DEPDEV_Logo.png', label: 'Department of Economy, Planning, and Development logo' },
-  { href: 'https://nbi.gov.ph/regional-district-offices/nbi-logo-6/', label: 'National Bureau of Investigation logo · official site' },
+  { href: 'https://nbi.gov.ph/', label: 'National Bureau of Investigation · official site' },
   { href: 'https://commons.wikimedia.org/wiki/File:Philippine_Information_Agency_Logo.svg', label: 'Philippine Information Agency logo' },
-  { href: 'https://www.ppa.com.ph/sites/default/files/inline-images/PPA-logo_mid_0.png', label: 'Philippine Ports Authority official logo asset' },
-  { href: 'https://www.ppa.com.ph/content/philippine-ports-authority-unveils-new-logo?page=1', label: 'Philippine Ports Authority 2018 logo · official announcement' },
   { href: 'https://commons.wikimedia.org/wiki/File:Philippine_Statistics_Authority.svg', label: 'Philippine Statistics Authority seal · Commons source file' },
   { href: 'https://psa.gov.ph/about', label: 'Philippine Statistics Authority logo · official current page' },
   { href: 'https://commons.wikimedia.org/wiki/File:Regional_Trial_Court.svg', label: 'Regional Trial Court seal' },
@@ -77,7 +75,7 @@ const logoSources = [
   { href: 'https://hnu.edu.ph/', label: 'Holy Name University' },
   { href: 'https://universityofbohol.edu.ph/', label: 'University of Bohol' },
   { href: 'https://boheco1.com.ph/', label: 'BOHECO I Bohol I Electric Cooperative' },
-  { href: 'https://bohol.gov.ph/health-services/', label: 'Bohol Provincial Health Services' },
+  { href: 'https://bohol.gov.ph/', label: 'Bohol Provincial Health Services' },
   { href: 'https://bohol.gov.ph/tourism/', label: 'Bohol Provincial Tourism Office' },
 ]
 
@@ -326,9 +324,9 @@ export function PlacesPage() {
         <div className="mt-8">
           <SourceNote
             links={[
-              { href: 'https://bohol.gov.ph/directory/', label: 'Provincial agency directory' },
+              { href: 'https://bohol.gov.ph/', label: 'Provincial agency directory' },
               { href: '/offices', label: 'Municipal departments directory' },
-              { href: 'https://bohol.gov.ph/education/', label: 'Bohol educational institutions directory' },
+              { href: 'https://bohol.gov.ph/', label: 'Bohol educational institutions directory' },
               { href: 'https://bohol.gov.ph/tourism/', label: 'Bohol tourism attraction inventory' },
               { href: 'https://bohol.gov.ph/contact-us/', label: 'Provincial Government contacts' },
             ]}

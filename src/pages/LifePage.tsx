@@ -23,78 +23,78 @@ import type { PlaceImage } from '../data/places'
 import { useLanguage } from '../i18n/language'
 import { usePageMeta } from '../lib/usePageMeta'
 
-const cityTourismUrl = 'https://inabanga.gov.ph/tourism/'
-const provincialTourismPhoto = (src: string, alt: string): PlaceImage => ({
-  src: `/places/${src}`,
+const cityTourismUrl = 'https://bohol.gov.ph/tourism/'
+const inabangaPhoto = (src: string, alt: string, credit = 'Wikimedia Commons · Inabanga, Bohol'): PlaceImage => ({
+  src,
   alt,
-  credit: 'Municipality of Inabanga, Bohol',
-  creditUrl: 'https://inabanga.gov.ph',
+  credit,
+  creditUrl: 'https://commons.wikimedia.org/wiki/Category:Inabanga',
 })
 
 const experiencePhotos = {
-  beaches: provincialTourismPhoto('inabanga-beach-coast.webp', 'Danajon Bank and Inabanga coastal waters.'),
-  heritage: provincialTourismPhoto('inabanga-municipal-hall.webp', 'Historic heritage landmarks of Inabanga.'),
-  food: provincialTourismPhoto('people-park-fountain.jpg', 'Local Boholano culinary and town dining.'),
-  nature: provincialTourismPhoto('carrile-tower.webp', 'Inabanga River Nature Park and verdant watershed.'),
-  outdoors: provincialTourismPhoto('bacsil-ridge-monument.webp', 'Mt. Ilihan and Macaban Cave historical trails.'),
+  river: inabangaPhoto('/images/hero/inabanga-river.jpg', 'The Inabanga River, the largest river system in Bohol.'),
+  heritage: inabangaPhoto('/images/hero/inabanga-municipal-hall.jpg', 'Inabanga Municipal Hall and Jose Rizal monument in Poblacion.'),
+  food: inabangaPhoto('/images/life/inabanga-bohol-3.jpg', 'Inabanga Public Market, where fresh river catches, seafood, and local goods are traded.', 'Wikimedia Commons · Inabanga, Bohol'),
+  town: inabangaPhoto('/images/life/north-bohol-fault.jpg', 'North Bohol Fault rupture geosite in Inabanga, Bohol.', 'Wikimedia Commons · Inabanga, Bohol'),
+  coast: inabangaPhoto('/images/life/danajon-pangapasan-island.jpg', 'Pangapasan Island in the Danajon Bank double-barrier reef off northern Bohol.', 'Wikimedia Commons · Danajon Bank, Bohol'),
 }
 
 const experiences = [
   {
     title: 'Inabanga River & Danajon Bank waters',
-    summary: 'River nature cruises, mangrove eco-walks, and coral reef island-hopping.',
+    summary: 'River cruises, mangrove boardwalks, and island-hopping off northern Bohol.',
     icon: Waves,
-    photo: experiencePhotos.beaches,
+    photo: experiencePhotos.river,
     items: [
-      'River cruising and boating along the Inabanga River, the largest and longest river system in Bohol.',
+      'Boating and scenic views along the Inabanga River — the largest river system in Bohol.',
       'Island-hopping across the Danajon Bank double-barrier reef to Cuaming and Hambongan islands.',
-      'Mangrove boardwalks and birdwatching along the coastal river delta in Lawis, Bugang, and Ondol.',
-      'Firefly watching and sunset views along the calm riverfront and Port of U-og.',
+      'Napo–Cawayan Hanging Bridge spanning roughly 155 meters across the emerald Inabanga River.',
+      'Mangrove boardwalks and sunset views near the river delta and Port of U-og.',
     ],
   },
   {
     title: 'Heritage, faith, and Dagohoy history',
-    summary: 'Historic stone churches, revolutionary caves, and local shrines.',
+    summary: 'Historic parish church, 2013 earthquake rupture geosite, and caves.',
     icon: Landmark,
     photo: experiencePhotos.heritage,
     items: [
-      'Saint Paul the Apostle Parish Church, established by Jesuit missionaries in 1744 with historic coral stone architecture.',
-      'Macaban Cave, the historic mountain cavern and hideout utilized during the 85-year Francisco Dagohoy Rebellion.',
-      'Mt. Ilihan scenic viewpoint and religious pilgrimage grotto overlooking north-western Bohol.',
-      'Historic river mouth marker and Port of U-og maritime heritage.',
+      'Saint Paul the Apostle Parish Church in Poblacion, established by Jesuit missionaries in 1744.',
+      'Inabanga Rupture Site — an official geosite of the Bohol Island UNESCO Global Geopark from the 2013 earthquake.',
+      'Macaban Cave along the Inabanga River, remembered in folklore and local Dagohoy Rebellion history.',
+      'Inabanga Cultural and Creative Park, a family-friendly community space featuring local murals and arts.',
     ],
   },
   {
-    title: 'Raffia craft and Boholano gastronomy',
-    summary: 'World-famous handloom raffia weaving and fresh seafood catches.',
+    title: 'Raffia weaving & Boholano food',
+    summary: 'Handloom saguran and raffia weaving plus fresh river and sea harvests.',
     icon: Utensils,
     photo: experiencePhotos.food,
     items: [
-      'Visits to community loomweaving workshops where artisans hand-craft natural buri palm raffia fabrics, bags, and mats.',
-      'Fresh mud crabs (alimasag), milkfish (bangus), and succulent Danajon seaweeds (guso) at local coastal eateries.',
-      'Traditional Boholano sweets including freshly cooked calamay, native torta, and bibingka.',
+      'Community loomweaving workshops where women artisans craft raffia, saguran, mats, bags, and hats.',
+      'Fresh seafood and river catches prepared as kinilaw and tinola at local eateries.',
+      'Boholano favorites such as Humba Boholana, Pancit Bam-i, puto maya ug sikwate, and native kakanin.',
     ],
   },
   {
-    title: 'Nature trails and riverside relaxation',
-    summary: 'Lush riverbank vegetation, cold springs, and agro-tourism farms.',
+    title: 'Highland views, waterfalls, and eco-parks',
+    summary: 'Rolling hills, dragon fruit farms, and refreshing inland waterfalls.',
     icon: Flower2,
-    photo: experiencePhotos.nature,
+    photo: experiencePhotos.town,
     items: [
-      'Inabanga River Nature Park picnic grounds, bamboo hanging bridges, and open-air river pavilions.',
-      'Cold springs and natural swimming spots in upland Lonoy Cainsican and Canlinte.',
-      'Agro-forestry and organic demo farms along the scenic Luyo–Cagawasan agricultural corridor.',
+      'Sua Peak Agri-Tourism Park offering 360-degree views of Inabanga’s rolling terrain and a dragon fruit farm.',
+      'Ilihan Falls, a natural waterfall destination in Barangay Ilihan.',
+      'Scenic agricultural drives connecting inland and riverfront barangays across northern Bohol.',
     ],
   },
   {
     title: 'Island life and coastal exploration',
-    summary: 'Densely populated coral reef islands and community marine sanctuaries.',
+    summary: 'Vibrant island fishing communities and protected marine waters.',
     icon: Camera,
-    photo: experiencePhotos.outdoors,
+    photo: experiencePhotos.coast,
     items: [
-      'Experiencing the vibrant island fishing culture of Cuaming, one of Bohol’s most unique island barangays.',
-      'Snorkeling over protected coral reefs and giant clams within municipal marine protected areas (MPAs).',
-      'Panoramic photography of fishermen’s bancas, tidal sandbars, and the Cebu Strait skyline at sunset.',
+      'Experiencing the island fishing culture of Cuaming and Hambongan.',
+      'Exploring marine sanctuaries and community coastal management zones in the Camotes Sea.',
+      'Golden-hour photography of wooden bancas along the Port of U-og and riverbanks.',
     ],
   },
 ]
@@ -111,65 +111,67 @@ type FestivalCard = {
 const festivals: FestivalCard[] = [
   {
     title: 'Feast of Saint Paul the Apostle (Town Fiesta)',
-    image: '/places/inabanga-municipal-hall.webp',
-    imageAlt: 'Saint Paul the Apostle Parish in Poblacion, Inabanga, Bohol.',
-    photoCredit: 'Parish of Saint Paul · Municipality of Inabanga',
-    sourceUrl: 'https://inabanga.gov.ph',
-    imageNote: 'Celebrated every June 30 with solemn novenas, cultural programs, and grand community hospitality.',
+    image: '/images/hero/inabanga-municipal-hall.jpg',
+    imageAlt: 'Poblacion center in Inabanga, Bohol during town celebrations.',
+    photoCredit: 'Wikimedia Commons · Inabanga, Bohol',
+    sourceUrl: 'https://www.facebook.com/profile.php?id=61589181557816',
+    imageNote: 'Celebrated every June 29–30 in honor of Inabanga’s patron saint, Saint Paul the Apostle.',
   },
   {
-    title: 'Raffia Festival & Handloom Showcase',
-    image: '/city/festivals/cityhood-parade.webp',
-    imageAlt: 'Performers in handwoven raffia costumes celebrating Inabanga’s loomweaving heritage.',
-    photoCredit: 'Raffia Festival Showcase · LGU Inabanga',
-    sourceUrl: 'https://inabanga.gov.ph',
-    imageNote: 'Celebrates Inabanga’s status as the Raffia Capital of Bohol through colorful street dancing and artisanal trade fairs.',
+    title: 'Raffia & Weaving Heritage Showcase',
+    image: '/images/hero/inabanga-bohol-2.jpg',
+    imageAlt: 'Inabanga town center where woven raffia and saguran crafts are traded.',
+    photoCredit: 'Wikimedia Commons · Inabanga, Bohol',
+    sourceUrl: 'https://bohol.gov.ph/tourism/',
+    imageNote: 'Honors Inabanga’s renowned women weavers specializing in raffia, saguran, mats, and baskets.',
   },
   {
-    title: 'Rano Festival (River Heritage Day)',
-    image: '/city/festivals/rano-river-festival.webp',
-    imageAlt: 'Cultural river celebration honoring the ecology and life of the Inabanga River.',
-    photoCredit: 'Rano Festival · Municipality of Inabanga',
-    sourceUrl: 'https://inabanga.gov.ph',
+    title: 'Inabanga River Eco-Tourism',
+    image: '/images/hero/inabanga-river.jpg',
+    imageAlt: 'Scenic waters of the Inabanga River surrounded by lush palm groves.',
+    photoCredit: 'Wikimedia Commons · Inabanga, Bohol',
+    sourceUrl: 'https://bohol.gov.ph/tourism/',
+    imageNote: 'Highlights conservation and community ecotourism along Bohol’s longest river.',
   },
   {
-    title: 'Agri-Aqua and Coastal Tourism Fair',
-    image: '/city/festivals/agri-tourism-fair.webp',
-    imageAlt: 'Fresh local agricultural harvests and seafood displayed during the annual municipal fair.',
-    photoCredit: 'Municipal Agriculture Office · LGU Inabanga',
-    sourceUrl: 'https://inabanga.gov.ph',
+    title: 'Ubi Festival (Provincial Showcase)',
+    image: '/images/life/inabanga-bohol-3.jpg',
+    imageAlt: 'Inabanga Public Market where local Boholano agricultural produce and delicacies are sold.',
+    photoCredit: 'Wikimedia Commons · Inabanga, Bohol',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/Category:Inabanga',
+    imageNote: 'Inabanga farmers participate annually in Bohol’s January Ubi Festival celebrating purple yam.',
   },
 ]
 
 const visitorLinks = [
   {
-    label: 'Bohol tourism plan',
-    url: 'https://www.bohol.gov.ph',
+    label: 'Bohol Provincial Tourism',
+    url: 'https://bohol.gov.ph/tourism/',
   },
   {
-    label: 'Accredited establishments',
-    url: 'https://drive.google.com/open?id=1M99J4Y-eS0uPHIoJXyERrZLkquxlnbv1',
+    label: 'PSA Inabanga Profile',
+    url: 'https://www.philatlas.com/visayas/r07/bohol/inabanga.html',
   },
 ]
 
-const adventureMapUrl = 'https://drive.google.com/file/d/13MAdp7BVYczEM16xBTzd_UQsHQ3YyA58/view?usp=sharing'
-const adventureMapPreviewUrl = '/city/city-adventour-map.webp'
+const adventureMapUrl = 'https://www.openstreetmap.org/?mlat=10.0314&mlon=124.0722#map=12/10.0314/124.0722'
+const adventureMapPreviewUrl = '/images/hero/inabanga-river.jpg'
 
 const tourismPhotos = [
   {
-    src: '/places/people-park-fountain.jpg',
-    alt: 'City Fountain and People’s Park illuminated at night.',
-    label: 'City Plaza',
+    src: '/images/hero/inabanga-municipal-hall.jpg',
+    alt: 'Inabanga Municipal Hall and Jose Rizal monument in Poblacion.',
+    label: 'Municipal Hall',
   },
   {
-    src: '/city/heritage.webp',
-    alt: 'Stone arches and greenery at a local heritage site.',
-    label: 'Heritage',
+    src: '/images/hero/inabanga-river.jpg',
+    alt: 'Calm waters and palm-lined banks of the Inabanga River.',
+    label: 'Inabanga River',
   },
   {
-    src: '/city/food.webp',
-    alt: 'Local dishes and desserts served on banana leaves.',
-    label: 'Local flavors',
+    src: '/images/hero/inabanga-bohol-2.jpg',
+    alt: 'Daily life along the main street of Poblacion, Inabanga.',
+    label: 'Town Center',
   },
 ]
 
@@ -178,26 +180,27 @@ const gettingHere = [
     title: 'By land',
     icon: Car,
     lines: [
-      'About 270 km from Manila, or 4.5 to 6 hours via NLEX–SCTEX–TPLEX.',
-      'Daily direct bus trips with Partas, Dominion, Viron, and Fariñas.',
-      'Vans and car rentals are widely available.',
+      'About 69 km north of Tagbilaran City, roughly 1.5 to 2 hours via Tagbilaran North Road.',
+      'Daily Ceres Liner buses and V-hire vans run between Tagbilaran, Tubigon, Inabanga, and northern Bohol.',
+      'Local tricycles and habal-habal connect Poblacion to coastal and upland barangays.',
     ],
   },
   {
     title: 'By air',
     icon: Plane,
     lines: [
-      'Inabanga Airport, between Barangay Canaoay and Barangay San Francisco, serves private and chartered flights.',
-      'Clark International Airport is about 170 km away, or 3.5 to 4 hours by land.',
-      'Laoag International Airport is about 200 km away, or 4.5 to 5 hours by land.',
+      'Bohol–Panglao International Airport (TAG) is the main gateway for domestic flights from Manila, Cebu, and Davao.',
+      'From the airport, travel about 2 hours north by van, bus, or private vehicle via Tagbilaran City.',
+      'Mactan–Cebu International Airport (CEB) is also reachable via fastcraft from Cebu City to Tubigon Port.',
     ],
   },
   {
     title: 'By sea',
     icon: Ship,
     lines: [
-      'The Inabanga International Seaport is primarily a cargo port.',
-      'It accommodates private vessels and yachts as an entry point for sea travelers.',
+      'Tubigon Port (about 20 minutes west of Inabanga) serves frequent daily fastcraft and RORO trips from Cebu City.',
+      'Tagbilaran Port connects Bohol to Cebu, Dumaguete, Cagayan de Oro, and other Visayas/Mindanao ports.',
+      'The Port of U-og in Inabanga serves local fisherfolk and inter-island boats to Cuaming and Hambongan.',
     ],
   },
 ]
@@ -226,7 +229,7 @@ export function LifePage() {
 
   usePageMeta(
     'Life and tourism',
-    'Things to do in Inabanga, Bohol: beach circuits, surfing, marine sanctuaries, heritage sites, festivals, local food, and how to get here.',
+    'Things to do in Inabanga, Bohol: Inabanga River, Napo Hanging Bridge, Sua Peak, Ilihan Falls, heritage sites, raffia weaving, festivals, and how to get here.',
   )
 
   return (
@@ -259,22 +262,22 @@ export function LifePage() {
 
           <figure className="group relative min-h-64 overflow-hidden rounded-3xl border border-line bg-ink-950 shadow-float sm:min-h-80 lg:min-h-[360px]">
             <img
-              src="/city/coast.webp"
-              alt="Rocky coastline and the sea along Inabanga."
+              src="/images/life/danajon-pangapasan-island.jpg"
+              alt="Pangapasan Island across the Danajon Bank waters off northern Bohol."
               fetchPriority="high"
               decoding="async"
               className="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-[1.03]"
             />
             <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-ink-950/5 to-transparent" />
             <figcaption className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 p-4 sm:p-5">
-              <span className="text-lg font-extrabold text-white sm:text-xl"><LocalizedText text={"Along the Inabanga coast"} /></span>
+              <span className="text-lg font-extrabold text-white sm:text-xl"><LocalizedText text={"Danajon Bank waters, northern Bohol"} /></span>
               <a
-                href={cityTourismUrl}
+                href="https://commons.wikimedia.org/wiki/File:Pangapasan_Island.jpg"
                 target="_blank"
                 rel="noreferrer"
                 className="rounded-full bg-ink-950/55 px-3 py-1.5 text-[11px] font-semibold text-white underline decoration-white/50 underline-offset-2 backdrop-blur-sm hover:bg-ink-950/75"
               >
-                <LocalizedText text={"Photo: Municipal Government"} /></a>
+                <LocalizedText text={"Photo: Wikimedia Commons (CC BY-SA 4.0)"} /></a>
             </figcaption>
           </figure>
         </div>
@@ -500,7 +503,7 @@ export function LifePage() {
 
           <div className="mt-10">
             <SourceNote
-              href="https://inabanga.gov.ph"
+              href="https://www.facebook.com/profile.php?id=61589181557816"
               linkLabel="Tourism and culture on the municipal portal"
             >
               <LocalizedText text={"Tourism information and civic highlights are published by the Municipal Government of Inabanga. The provincial tourism plan covers Inabanga and wider Bohol circuits. Confirm current schedules and access with the municipal tourism office; source pages publish their own update dates."} /></SourceNote>

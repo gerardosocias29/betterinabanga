@@ -1,22 +1,24 @@
-# Better San Fernando, La Union
+# Better Inabanga, Bohol
 
-> An independent civic guide to the City of San Fernando, La Union. It helps residents find city services, government contacts, barangay information, public records, and local places. It is not the official city government website.
+> An independent civic guide to the Municipality of Inabanga, Bohol. It helps residents find municipal services, government contacts, barangay information, public records, and local places. It is not the official municipal government website.
 
-Information comes from published city and government sources. Source dates vary by dataset; follow the linked source and verify time-sensitive details directly before acting.
+Information comes from published municipal, provincial, and national government sources. Source dates vary by dataset; follow the linked source and verify time-sensitive details directly before acting.
 
 ## Main sections
 
-- [City services](/services): Requirements, fees, and official forms from the Citizens’ Charter.
-- [City offices](/government/offices): Departments, contacts, and the services they handle.
-- [City officials](/government/officials): Elected city officials and election history.
-- [Barangays](/government/barangays): All 59 barangays, population data, and an interactive map.
-- [Emergency hotlines](/government/hotlines): Published emergency and public-service contacts.
-- [Ordinances and executive orders](/government/legislation): Recent city legislation with links to source documents.
+- [Municipal services](/services): Requirements, fees, and downloadable forms from the Citizens' Charter.
+- [Municipal offices](/government/offices): Departments, contacts, and the services they handle.
+- [Elected officials](/government/officials): Mayor, Vice Mayor, Sangguniang Bayan members, and election history.
+- [Barangays](/government/barangays): All 50 mainland, riverfront, and island barangays, population data, and an interactive map.
+- [Emergency hotlines](/government/hotlines): Published emergency and public-service contacts (including 911 and Bohol TaRSIER 117).
+- [Ordinances and resolutions](/government/legislation): Recent Sangguniang Bayan legislation and executive orders.
 - [Transparency](/transparency): Budgets, audit reports, procurement records, and open datasets.
-- [Projects and public spending](/transparency/projects): Published city projects and related records.
+- [Projects and public spending](/transparency/projects): Published DPWH infrastructure projects and PhilGEPS records.
 - [News and updates](/news): Recent local updates and announcements.
-- [Places directory](/city/places): Public services, health facilities, schools, businesses, and visitor destinations.
+- [Places directory](/city/places): Public offices, health facilities, schools, businesses, and visitor destinations.
 
-## Official source
+## Official sources
 
-- [City of San Fernando official website](https://www.sanfernandocity.gov.ph/): Verify government announcements, services, and source records.
+- [Municipality of Inabanga official Facebook page](https://www.facebook.com/profile.php?id=61589181557816): Official public announcements, advisories, and local news updates (note: `inabanga.gov.ph` is currently unclaimed).
+- [Provincial Government of Bohol](https://bohol.gov.ph/): Provincial directory, tourism, and public records.
+- [BetterGov.ph LGU Directory Initiative](https://lgu.bettergov.ph/GUIDE): Civic tech initiative guidelines and open-source directory.

@@ -120,7 +120,7 @@ export function OnlineServicesPage() {
 
           <div className="mt-8">
             <SourceNote
-              href="https://www.inabanga.gov.ph/online-services/"
+              href="https://e.gov.ph/"
               linkLabel="Online Services on the city website"
             >
               <LocalizedText text={"The city publishes and operates these systems. Accounts, payments, and data are handled by the Municipal Government of Inabanga, not by this guide. Check the official service page before submitting information or making payments."} /></SourceNote>

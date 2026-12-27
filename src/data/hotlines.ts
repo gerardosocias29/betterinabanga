@@ -4,41 +4,42 @@ export const hotlines: Hotline[] = [
   {
     "label": "MDRRMO Inabanga Emergency Response",
     "numbers": [
-      "(038) 510-8164",
-      "0917-814-4117",
-      "0920-945-8164"
+      "0938-194-6083"
     ],
     "email": "mdrrmo@inabanga.gov.ph",
-    "note": "24/7 Municipal Disaster Risk Reduction & Management Council emergency rescue, flood monitoring, and ambulance dispatch.",
+    "note": "Official hotline posted by Shine Inabanga — 24/7 disaster risk reduction, rescue, and flood monitoring.",
     "primary": true
   },
   {
     "label": "Inabanga Municipal Police Station (PNP)",
     "numbers": [
-      "(038) 512-9039",
-      "0998-598-6395"
+      "0998-598-6423",
+      "(038) 412-2267"
     ],
     "email": "inabangamps@yahoo.com",
-    "note": "24/7 Law enforcement, public safety, and immediate emergency response.",
+    "note": "Official hotline posted by Shine Inabanga — 24/7 law enforcement and emergency response.",
     "primary": true
   },
   {
     "label": "Bureau of Fire Protection (BFP Inabanga)",
     "numbers": [
       "0927-528-1232",
-      "(038) 510-8111"
+      "0955-670-1162"
     ],
-    "note": "24/7 Fire suppression, vehicular accident extrication, and rescue operations.",
+    "note": "Official hotline posted by Shine Inabanga — 24/7 fire suppression, rescue, and emergency response.",
     "primary": true
   },
   {
-    "label": "Bohol TaRSIER 117 (Provincial Emergency)",
+    "label": "Bohol TaRSIER 117 (Inabanga & Provincial)",
     "numbers": [
+      "0939-923-6423",
       "117",
-      "(038) 411-0117",
-      "0949-795-5530"
+      "0917-510-1490",
+      "0949-795-5530",
+      "(038) 501-8115",
+      "(038) 412-0960"
     ],
-    "note": "Bohol Provincial Telephone and Radio System Integrated Emergency Response 24/7 dispatch."
+    "note": "TaRSIER Inabanga (0939-923-6423) and Bohol Provincial TaRSIER 117 24/7 emergency dispatch."
   },
   {
     "label": "Inabanga Rural Health Unit (RHU / MHO)",
@@ -66,12 +67,12 @@ export const hotlines: Hotline[] = [
     "note": "Maritime safety, coastal fisheries enforcement, Port of U-og and island route advisories."
   },
   {
-    "label": "BOHECO I Electric Cooperative (Inabanga Sub-Office)",
+    "label": "BOHECO I Electric Cooperative (Tubigon)",
     "numbers": [
-      "(038) 503-9005",
-      "0917-720-0014"
+      "0917-714-7493",
+      "0919-995-0240"
     ],
-    "note": "Power outages, fallen lines, and electrical distribution emergencies."
+    "note": "Official hotline posted by Shine Inabanga — power outages, fallen lines, and electrical emergencies."
   },
   {
     "label": "Inabanga Municipal Waterworks System",

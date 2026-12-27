@@ -14,18 +14,20 @@ export function NewsCard({ item, compact = false }: NewsCardProps) {
   const href = `/news/${item.slug}`
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-card">
-      <Link to={href} viewTransition aria-label={`${translate('Read the story')}: ${item.title}`} className="relative block overflow-hidden">
-        <img
-          src={item.image}
-          alt=""
-          loading="lazy"
-          className={`w-full object-cover transition duration-500 group-hover:scale-[1.025] ${compact ? 'aspect-[16/9]' : 'aspect-[16/10]'}`}
-        />
-        <span className="absolute right-3 top-3 inline-flex size-8 items-center justify-center rounded-full bg-white/95 text-ink-800 shadow-sm">
-          <ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-0.5" />
-        </span>
-      </Link>
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-card transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-float">
+      {!item.image.startsWith('/news/') ? (
+        <Link to={href} viewTransition aria-label={`${translate('Read the story')}: ${item.title}`} className="relative block overflow-hidden">
+          <img
+            src={item.image}
+            alt=""
+            loading="lazy"
+            className={`w-full object-cover transition duration-500 group-hover:scale-[1.025] ${compact ? 'aspect-[16/9]' : 'aspect-[16/10]'}`}
+          />
+          <span className="absolute right-3 top-3 inline-flex size-8 items-center justify-center rounded-full bg-white/95 text-ink-800 shadow-sm">
+            <ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-0.5" />
+          </span>
+        </Link>
+      ) : null}
       <div className="flex flex-1 flex-col p-5">
         <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-ink-400">
           <CalendarDays aria-hidden="true" className="size-3" />

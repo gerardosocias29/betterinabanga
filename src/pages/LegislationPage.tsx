@@ -40,15 +40,25 @@ function LegislationCard({ item }: { item: LegislationItem }) {
       <p className="mt-4 text-xs font-bold uppercase tracking-[0.12em] text-brand-700">{item.number}</p>
       <h3 className="mt-1 text-lg font-extrabold leading-snug tracking-tight text-ink-950">{item.title}</h3>
       <p className="mt-2 flex-1 text-sm leading-6 text-ink-600"><LocalizedText text={item.summary} /></p>
-      <a
-        href={item.sourceUrl}
-        target="_blank"
-        rel="noreferrer"
-        className="mt-5 inline-flex items-center gap-2 border-t border-line pt-4 text-sm font-bold text-brand-700 transition hover:text-brand-800"
-      >
-        {translate(item.status === 'Proposed' ? 'Read the proposal' : 'Open the official copy')}
-        <ExternalLink aria-hidden="true" className="size-4" />
-      </a>
+      {item.sourceUrl ? (
+        <a
+          href={item.sourceUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-5 inline-flex items-center gap-2 border-t border-line pt-4 text-sm font-bold text-brand-700 transition hover:text-brand-800"
+        >
+          {translate(item.status === 'Proposed' ? 'Read the proposal' : 'Open the official copy')}
+          <ExternalLink aria-hidden="true" className="size-4" />
+        </a>
+      ) : (
+        <p className="mt-5 border-t border-line pt-4 text-xs font-medium text-ink-500">
+          {translate(
+            item.kind === 'Executive Order'
+              ? 'No public PDF linked · Request at Office of the Mayor'
+              : 'No public PDF linked · Request at Sangguniang Bayan Secretariat',
+          )}
+        </p>
+      )}
     </article>
   )
 }
@@ -90,7 +100,7 @@ export function LegislationPage() {
       <PageHero
         eyebrow="Government"
         title="Ordinances and executive orders"
-        description="The most recent municipal laws, proposals, and mayoral orders we could verify, linked to the Sangguniang Bayan and the municipal government."
+        description="A sample of municipal laws, proposals, and mayoral orders tracked for reference. Direct official PDF copies are not yet publicly hosted online."
         crumbs={[
           { label: 'Government', href: '/government' },
           { label: 'Legislation' },
@@ -119,7 +129,7 @@ export function LegislationPage() {
           <Reveal>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               <StatCard value={formatNumber(legislation.length)} label="Recent records" note="2025–2026 sample · executive orders checked Oct 24, 2026" />
-              <StatCard value={formatNumber(enacted)} label="Enacted ordinances" note="Official copies linked" />
+              <StatCard value={formatNumber(enacted)} label="Enacted ordinances" note="Direct copy URLs pending" />
               <StatCard value={formatNumber(issued)} label="Executive orders" note="Issued by the Municipal Mayor" />
               <StatCard value={formatNumber(proposed)} label="Proposed ordinance" note="Still before the SB" />
             </div>
@@ -201,7 +211,7 @@ export function LegislationPage() {
             <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {legislationSources.map((source) => (
                 <a
-                  key={source.href}
+                  key={source.label}
                   href={source.href}
                   target="_blank"
                   rel="noreferrer"
@@ -224,7 +234,7 @@ export function LegislationPage() {
             <SourceNote href={legislationSourceUrl} linkLabel="Sangguniang Bayan ordinances">
               <LocalizedText text={"This page lists recent records with official copies where available. It is not a substitute for the official ordinance archive or the published minutes of the Sangguniang Bayan."} /></SourceNote>
             <div className="rounded-2xl border border-line bg-surface p-5">
-              <h2 className="text-sm font-bold text-ink-950"><LocalizedText text={"How laws move through the city"} /></h2>
+              <h2 className="text-sm font-bold text-ink-950"><LocalizedText text={"How laws move through the municipality"} /></h2>
               <p className="mt-2 text-sm leading-6 text-ink-600">
                 <LocalizedText text={"Municipal ordinances are enacted by the Sangguniang Bayan, reviewed under national law, and published by the municipality. Executive orders are issued by the Municipal Mayor. Proposed ordinances remain drafts until the council acts."} /></p>
               <Link to="/contact" viewTransition className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-brand-700 hover:text-brand-800">

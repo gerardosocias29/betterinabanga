@@ -88,7 +88,7 @@ export function PrivacyPage() {
           <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-brand-700"><LocalizedText text={"03 · Off-site services"} /></p>
           <h2 className="mt-2 text-lg font-extrabold tracking-tight text-ink-950"><LocalizedText text={"Third-party services and links"} /></h2>
           <p className="mt-2 text-[15px] leading-7 text-ink-600">
-            <LocalizedText text={"The site loads the Figtree typeface from Google Fonts, which may receive your IP address when the font is requested. Links to the official city website, Google Drive, and other public records take you to services with their own privacy policies. This guide does not control those services."} /></p>
+            <LocalizedText text={"The site loads the Figtree typeface from Google Fonts, which may receive your IP address when the font is requested. Links to the official municipal Facebook page and other public records take you to services with their own privacy policies. This guide does not control those services."} /></p>
         </section>
 
         <section id="your-choices" className="scroll-mt-28 rounded-2xl border border-line bg-white p-5 shadow-card sm:p-6">

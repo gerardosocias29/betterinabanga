@@ -86,7 +86,7 @@ export interface NewsItem {
 
 export interface BudgetDoc {
   title: string;
-  url: string;
+  url: string | null;
   category: string;
   description: string;
 }

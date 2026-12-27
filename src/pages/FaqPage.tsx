@@ -117,7 +117,7 @@ export function FaqPage() {
         </div>
 
         <div className="mt-10">
-          <SourceNote href={city.website} linkLabel="Visit the official city website">
+          <SourceNote href={city.website} linkLabel="Visit Shine Inabanga on Facebook">
             <LocalizedText text={"Answers are summaries, not official rulings. Requirements and fees can change. Follow the source link and confirm with the issuing office before your visit."} /></SourceNote>
         </div>
       </div>

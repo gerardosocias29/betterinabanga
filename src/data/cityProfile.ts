@@ -30,7 +30,7 @@ export const factGroups: FactGroup[] = [
       },
       {
         "label": "Population density",
-        "value": "About 288 people per km²",
+        "value": "About 292 people per km²",
         "note": "PSA 2024 (higher density in island barangays like Cuaming and coastal town center)"
       },
       {
@@ -59,18 +59,18 @@ export const factGroups: FactGroup[] = [
     "facts": [
       {
         "label": "Population (2024)",
-        "value": "48,536",
-        "note": "PSA Census of Population"
+        "value": "49,133",
+        "note": "PSA 2024 POPCEN — matches the exact sum of all 50 barangays"
       },
       {
         "label": "Population (2020)",
-        "value": "48,536",
+        "value": "48,534",
         "note": "PSA 2020 Census of Population"
       },
       {
         "label": "Growth rate",
-        "value": "+0.55%",
-        "note": "PSA intercensal estimate"
+        "value": "≈ +0.31% / yr",
+        "note": "Annualized rate from PSA 2020 (48,534) to PSA 2024 (49,133)"
       },
       {
         "label": "Households (2024)",
@@ -94,7 +94,7 @@ export const factGroups: FactGroup[] = [
     "facts": [
       {
         "label": "Classification",
-        "value": "3rd class municipality",
+        "value": "1st class municipality",
         "note": "Province of Bohol, 2nd Congressional District"
       },
       {

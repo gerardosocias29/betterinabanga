@@ -6,11 +6,10 @@ import { PageHero } from '../components/PageHero'
 import { Reveal } from '../components/Reveal'
 import { SectionHeading } from '../components/SectionHeading'
 import { SourceNote } from '../components/SourceNote'
-import { bidBulletins, bidResults } from '../data/bidDocs'
 import { budgetDocs } from '../data/budgetDocs'
 import { dpwhSanFernando, dpwhSourceUrl, philgepsSanFernando, philgepsSourceUrl } from '../data/contracts'
 import { city } from '../data/city'
-import { formatDate, formatNumber, formatPeso } from '../lib/utils'
+import { formatNumber, formatPeso } from '../lib/utils'
 import { usePageMeta } from '../lib/usePageMeta'
 
 export function ProcurementPage() {
@@ -32,7 +31,7 @@ export function ProcurementPage() {
       <PageHero
         eyebrow="Transparency"
         title="Procurement and bids"
-        description="What the city plans to buy, who wins the contracts, and how infrastructure projects are progressing. Links open official city documents or the city’s linked files."
+        description="Public bidding portals, open PhilGEPS data, and national infrastructure records relevant to Inabanga, Bohol."
         crumbs={[{ label: 'Transparency', href: '/transparency' }, { label: 'Procurement' }]}
       />
 
@@ -41,98 +40,49 @@ export function ProcurementPage() {
           <SectionHeading
             eyebrow={`${docs.length} documents`}
             title="Bids, contracts, and projects"
-            description="The official city index includes 2026 invitations and notices; the latest posted bid-result records found are for 2025."
+            description="No municipal bid PDFs are currently hosted directly on this portal. Use the national procurement portals below."
           />
         </Reveal>
 
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {docs.map((doc) => (
-            <DocCard key={doc.url} doc={doc} />
+            <DocCard key={doc.title} doc={doc} />
           ))}
         </div>
 
         <section className="mt-14 border-t border-line pt-10">
           <Reveal>
             <SectionHeading
-              eyebrow={`${bidResults.length} recent results`}
-              title="Latest bid results (2025)"
-              description="Award results published by the city. Rows without a project title link to the official result file."
-              action={
-                <a
-                  href="https://www.inabanga.gov.ph/bid-docs-2025/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 text-sm font-bold text-brand-700 transition hover:text-brand-800"
-                >
-                  <LocalizedText text={"Older results and files"} /><ExternalLink aria-hidden="true" className="size-4" />
-                </a>
-              }
+              eyebrow="Coming soon"
+              title="Municipal bid results"
+              description="Verified Inabanga, Bohol bid results and notices of award are not yet published directly on this portal. Legacy placeholder rows from another LGU have been removed."
             />
           </Reveal>
 
-          <p className="mb-2 text-xs text-ink-600 sm:hidden"><LocalizedText text={"Swipe the table horizontally to view all columns."} /></p>
-          <div
-            role="region"
-            aria-label="City bid results"
-            tabIndex={0}
-            className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white shadow-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
-          >
-            <table className="min-w-[720px] w-full text-left text-sm">
-              <caption className="sr-only"><LocalizedText text={"Recent 2025 bid results published by the Municipal Government of Inabanga"} /></caption>
-              <thead className="bg-surface text-[11px] font-bold uppercase tracking-[0.1em] text-ink-500">
-                <tr>
-                  <th scope="col" className="px-4 py-3">
-                    <LocalizedText text={"Date"} /></th>
-                  <th scope="col" className="px-4 py-3">
-                    <LocalizedText text={"Reference"} /></th>
-                  <th scope="col" className="px-4 py-3">
-                    <LocalizedText text={"Project"} /></th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-line">
-                {bidResults.map((result) => (
-                  <tr key={result.url} className="transition hover:bg-surface">
-                    <td className="whitespace-nowrap px-4 py-3 tabular-nums text-ink-600">
-                      {formatDate(result.date)}
-                    </td>
-                    <td className="whitespace-nowrap px-4 py-3 font-bold text-ink-950">{result.reference}</td>
-                    <td className="px-4 py-3">
-                      <a
-                        href={result.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-flex items-start gap-2 font-semibold leading-6 text-brand-700 hover:text-brand-800"
-                      >
-                        {result.title}
-                        <ExternalLink aria-hidden="true" className="mt-1 size-3.5 shrink-0" />
-                      </a>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-
-          <div className="mt-10">
-            <h3 className="text-lg font-extrabold tracking-tight text-ink-950"><LocalizedText text={"Bid bulletins and supplements"} /></h3>
-            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-              {bidBulletins.map((bulletin) => (
-                <li key={bulletin.url}>
-                  <a
-                    href={bulletin.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="group flex items-center justify-between gap-3 rounded-2xl border border-line bg-white p-4 text-sm font-semibold text-ink-800 shadow-card transition hover:-translate-y-0.5 hover:border-brand-200 hover:text-brand-700 hover:shadow-float"
-                  >
-                    {bulletin.label}
-                    <ExternalLink
-                      aria-hidden="true"
-                      className="size-3.5 shrink-0 text-ink-400 transition group-hover:text-brand-700"
-                    />
-                  </a>
-                </li>
-              ))}
-            </ul>
+          <div className="mt-6 rounded-2xl border border-line bg-white p-6 shadow-card sm:p-8">
+            <p className="text-sm leading-6 text-ink-600">
+              <LocalizedText text="For official bidding opportunities, notices of award, and historical contract records, search Inabanga directly on PhilGEPS or BetterGov’s open-data mirror (no registration needed to browse)." />
+            </p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <a
+                href="https://data.bettergov.ph/datasets/5"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-brand-800"
+              >
+                <LocalizedText text="BetterGov Open PhilGEPS" />
+                <ExternalLink aria-hidden="true" className="size-4" />
+              </a>
+              <a
+                href="https://www.philgeps.gov.ph/"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-bold text-ink-800 transition hover:border-brand-200 hover:text-brand-700"
+              >
+                <LocalizedText text="Open PhilGEPS portal" />
+                <ExternalLink aria-hidden="true" className="size-4" />
+              </a>
+            </div>
           </div>
         </section>
 
@@ -321,7 +271,7 @@ export function ProcurementPage() {
             <p className="mt-2 text-sm leading-6 text-white/60">
               <LocalizedText text={"More budget, procurement, and accountability documents are published on the city’s Full Disclosure Policy page."} /></p>
             <a
-              href="https://www.inabanga.gov.ph/full-disclosure-policy/"
+              href="https://data.bettergov.ph/datasets/9"
               target="_blank"
               rel="noreferrer"
               className="mt-4 inline-flex items-center gap-2 rounded-xl bg-white/10 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-white/15"
@@ -332,7 +282,7 @@ export function ProcurementPage() {
         </div>
 
         <div className="mt-8">
-          <SourceNote href={city.website} linkLabel="Visit the official city website">
+          <SourceNote href={city.website} linkLabel="Visit Shine Inabanga on Facebook">
               <LocalizedText text={"The city currently lists 2026 invitations and notices. The local bid-results table contains the latest result records we found, from 2025; the DPWH and PhilGEPS snapshots cover 2016–2025. Source pages and dataset dates are linked above."} /></SourceNote>
         </div>
       </div>

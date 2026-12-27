@@ -355,8 +355,8 @@ export function SiteHeader() {
             <img
               src={logo}
               alt="Better Inabanga"
-              width="960"
-              height="199"
+              width="450"
+              height="200"
               className="h-9 w-auto shrink-0 sm:h-10"
             />
           </Link>

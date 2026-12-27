@@ -352,12 +352,12 @@ export function BarangaysPage() {
 
           <div className="mt-10">
             <SourceNote
-              href="https://psa.gov.ph/classification/psgc/barangays/0103314000"
+              href="https://psa.gov.ph/classification/psgc/barangays/0701224000"
               linkLabel={translate('PSA barangay list and 2024 population')}
               links={[
-                { href: 'https://www.inabanga.gov.ph/vision-and-mission-2-3/', label: translate('city barangay directory') },
+                { href: 'https://bohol.gov.ph/', label: translate('city barangay directory') },
                 { href: barangayDilgSourceUrl, label: translate('DILG barangay officials directory') },
-                { href: 'https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/103013', label: translate('Republic Act No. 12326') },
+                { href: 'https://lawphil.net/statutes/repacts/ra2026/ra_12326_2026.html', label: translate('Republic Act No. 12326') },
               ]}
             >
               {translate('Barangay names and populations follow the PSA 2024 Census. Shares, changes, and ranks are calculated from those counts. Official names follow the PSA spelling. Barangay officials follow the city roster. SK chairperson entries should be confirmed with DILG. The next regular barangay and SK elections are scheduled for November 2028 under Republic Act No. 12326. Boundaries use the 2023 release.')}

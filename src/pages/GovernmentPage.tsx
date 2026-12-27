@@ -247,7 +247,7 @@ export function GovernmentPage() {
           </div>
 
           <div className="mt-8">
-            <SourceNote href={city.website} linkLabel="Visit the official city website">
+            <SourceNote href={city.website} linkLabel="Visit Shine Inabanga on Facebook">
               <LocalizedText text={"Official profiles, office contacts, and barangay records are published by the Municipal Government of Inabanga. Office and hotline details can change; use the linked government directories for the latest official information."} /></SourceNote>
           </div>
         </div>

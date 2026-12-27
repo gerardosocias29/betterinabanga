@@ -41,3 +41,4 @@ If you find a broken link, outdated hotline, incorrect official information, or 
 - Ensure all municipality references reflect **Inabanga, Bohol** (not other LGUs).
 
 Thank you for helping build a more transparent and connected Inabanga!
+

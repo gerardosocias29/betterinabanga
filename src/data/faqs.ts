@@ -44,8 +44,8 @@ export const faqs: Faq[] = [
     "source": "Municipal Government / 911"
   },
   {
-    "q": "Is this the official city website?",
-    "a": "No. Better Inabanga is an independent civic project. The official website is inabanga.gov.ph. We link to official sources for every dataset and do not speak for the city government.",
+    "q": "Is this the official municipal website?",
+    "a": "No. Better Inabanga is an independent civic project. We link to official primary sources (such as the Municipality of Inabanga Facebook page, Bohol Provincial Government, PSA, DILG, and PhilGEPS) for every dataset and do not speak for the municipal government.",
     "link": "/about",
     "source": "Project disclosure"
   }

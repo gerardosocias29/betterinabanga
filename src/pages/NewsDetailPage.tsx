@@ -58,21 +58,37 @@ export function NewsDetailPage() {
         <div className="container-page py-10 sm:py-14">
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start">
             <article className="min-w-0">
-              <img
-                src={item.image}
-                alt=""
-                className="aspect-[16/9] w-full rounded-2xl border border-line object-cover shadow-card"
-              />
-              <p className="mt-6 text-[15px] leading-7 text-ink-700">{item.excerpt}</p>
+              {!item.image.startsWith('/news/') ? (
+                <img
+                  src={item.image}
+                  alt=""
+                  className="mb-6 aspect-[16/9] w-full rounded-2xl border border-line object-cover shadow-card"
+                />
+              ) : null}
+              <p className="text-[15px] leading-7 text-ink-700">{item.excerpt}</p>
               <p className="mt-4 text-sm leading-6 text-ink-500">
-                <LocalizedText text={"This is a summary. Read the complete article, including the full text and photos, on the official city website."} /></p>
+                <LocalizedText
+                  text={
+                    item.sourceUrl.includes('profile.php?id=')
+                      ? 'This is a summary entry. A direct post permalink is not available automatically from Facebook — visit the Shine Inabanga Facebook page for the latest official posts and photos.'
+                      : 'This is a summary. Read the complete post on the official source page.'
+                  }
+                />
+              </p>
               <a
                 href={item.sourceUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="mt-6 inline-flex items-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-brand-800"
               >
-                <LocalizedText text={"Read on the official city website"} /><ArrowUpRight aria-hidden="true" className="size-4" />
+                <LocalizedText
+                  text={
+                    item.sourceUrl.includes('profile.php?id=')
+                      ? 'Visit Shine Inabanga on Facebook'
+                      : 'Open original post'
+                  }
+                />
+                <ArrowUpRight aria-hidden="true" className="size-4" />
               </a>
               <div className="mt-8">
                 <Link
@@ -109,8 +125,8 @@ export function NewsDetailPage() {
                 </dl>
               </div>
 
-              <SourceNote href={item.sourceUrl} linkLabel="Open the official story">
-                <LocalizedText text={"Text and images belong to the Municipal Government of Inabanga. This page summarizes the published story and links to the original. News last verified on"} trailingSpace />{formatDate(newsLastVerified)}.
+              <SourceNote href={item.sourceUrl} linkLabel="Shine Inabanga on Facebook">
+                <LocalizedText text={"Official updates are published on the Shine Inabanga Facebook page. Direct post links and photos must be added manually from verified posts. Snapshot date:"} trailingSpace />{formatDate(newsLastVerified)}.
               </SourceNote>
             </aside>
           </div>

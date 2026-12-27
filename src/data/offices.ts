@@ -13,8 +13,8 @@ export const offices: Office[] = [
     "address": "Municipality of Inabanga, Bohol",
     "locals": "131",
     "serviceCount": 3,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "city-information-and-communications-technology-office",
@@ -28,8 +28,8 @@ export const offices: Office[] = [
     "address": "3rd Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "164 / 113 / 139",
     "serviceCount": 10,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "civil-registrar-s-office",
@@ -43,8 +43,8 @@ export const offices: Office[] = [
     "address": "Ground Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "146",
     "serviceCount": 10,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "general-services-office",
@@ -58,8 +58,8 @@ export const offices: Office[] = [
     "address": "Municipal Hall Annex Building, Municipality of Inabanga, Bohol",
     "locals": "154 / 114",
     "serviceCount": 10,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "human-resource-management-office",
@@ -73,8 +73,8 @@ export const offices: Office[] = [
     "address": "2nd Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "134 / 158",
     "serviceCount": 10,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "internal-audit-office",
@@ -88,8 +88,8 @@ export const offices: Office[] = [
     "address": "*",
     "locals": "",
     "serviceCount": 1,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-administrator",
@@ -103,8 +103,8 @@ export const offices: Office[] = [
     "address": "2nd Floor Annex, Municipal Hall, Municipality of Inabanga, Bohol",
     "locals": "687-81-00 / 107 / 105 / 128/ 103",
     "serviceCount": 7,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-legal-officer",
@@ -118,8 +118,8 @@ export const offices: Office[] = [
     "address": "Municipal Hall Annex Building, Municipality of Inabanga, Bohol",
     "locals": "137 / 132",
     "serviceCount": 6,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-mayor",
@@ -133,8 +133,8 @@ export const offices: Office[] = [
     "address": "2nd Floor, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "109 / 104",
     "serviceCount": 5,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-vice-mayor",
@@ -148,8 +148,8 @@ export const offices: Office[] = [
     "address": "2nd Floor, Legislative Wing, Inabanga Municipal Hall, Poblacion, Inabanga, Bohol",
     "locals": "145",
     "serviceCount": 3,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-sangguniang-panlungsod",
@@ -164,7 +164,7 @@ export const offices: Office[] = [
     "locals": "",
     "serviceCount": 0,
     "ccUrl": "",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-secretary-to-the-sangguniang-panlungsod",
@@ -178,8 +178,8 @@ export const offices: Office[] = [
     "address": "Legislative Wing, Inabanga Municipal Hall, Poblacion, Inabanga, Bohol",
     "locals": "111",
     "serviceCount": 3,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "city-planning-and-development-office",
@@ -193,8 +193,8 @@ export const offices: Office[] = [
     "address": "2nd Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "120",
     "serviceCount": 4,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-for-strategy-management",
@@ -208,8 +208,8 @@ export const offices: Office[] = [
     "address": "*",
     "locals": "106 / 152",
     "serviceCount": 2,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-accountant",
@@ -223,8 +223,8 @@ export const offices: Office[] = [
     "address": "2nd Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "(038) 510-8164 / 165 / 133/ 139",
     "serviceCount": 5,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-assessor",
@@ -238,8 +238,8 @@ export const offices: Office[] = [
     "address": "Ground Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "126 / 153",
     "serviceCount": 8,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-budget-officer",
@@ -253,8 +253,8 @@ export const offices: Office[] = [
     "address": "2nd Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "130 / 131",
     "serviceCount": 6,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-treasurer",
@@ -268,8 +268,8 @@ export const offices: Office[] = [
     "address": "Ground Floor, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "119 / 125",
     "serviceCount": 7,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "city-public-information-office",
@@ -284,7 +284,7 @@ export const offices: Office[] = [
     "locals": "",
     "serviceCount": 0,
     "ccUrl": "",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "corporate-relations-office",
@@ -298,8 +298,8 @@ export const offices: Office[] = [
     "address": "Ground Floor, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "142 / 121",
     "serviceCount": 1,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "agricultural-biosystem-engineering-office",
@@ -314,7 +314,7 @@ export const offices: Office[] = [
     "locals": "",
     "serviceCount": 0,
     "ccUrl": "",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "cooperative-development-office",
@@ -329,7 +329,7 @@ export const offices: Office[] = [
     "locals": "",
     "serviceCount": 0,
     "ccUrl": "",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-agriculturist",
@@ -343,8 +343,8 @@ export const offices: Office[] = [
     "address": "Inabanga Municipal Hall Compound, Poblacion, Inabanga, Bohol",
     "locals": "116",
     "serviceCount": 15,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-veterinarian",
@@ -358,8 +358,8 @@ export const offices: Office[] = [
     "address": "Tanqui, Municipality of Inabanga, Bohol",
     "locals": "607-8949",
     "serviceCount": 10,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "economic-enterprise-management",
@@ -374,7 +374,7 @@ export const offices: Office[] = [
     "locals": "",
     "serviceCount": 0,
     "ccUrl": "",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "local-economic-and-business-development-office",
@@ -388,8 +388,8 @@ export const offices: Office[] = [
     "address": "Ground Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "115 / 150",
     "serviceCount": 13,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "public-employment-service-office",
@@ -403,8 +403,8 @@ export const offices: Office[] = [
     "address": "*",
     "locals": "",
     "serviceCount": 4,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-of-the-city-engineer",
@@ -418,8 +418,8 @@ export const offices: Office[] = [
     "address": "Tanqui, Municipality of Inabanga, Bohol",
     "locals": "687-1914",
     "serviceCount": 11,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "city-health-office",
@@ -433,8 +433,8 @@ export const offices: Office[] = [
     "address": "Inabanga Municipal Health Complex, Poblacion, Inabanga, Bohol",
     "locals": "123 / 163 / 072-888-6914",
     "serviceCount": 29,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "city-library",
@@ -448,8 +448,8 @@ export const offices: Office[] = [
     "address": "Inabanga Community Center, Poblacion, Inabanga, Bohol",
     "locals": "147",
     "serviceCount": 4,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "city-social-welfare-and-development-office",
@@ -463,8 +463,8 @@ export const offices: Office[] = [
     "address": "2nd Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "117 / 160",
     "serviceCount": 28,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "gender-and-development-office",
@@ -478,8 +478,8 @@ export const offices: Office[] = [
     "address": "Ground Floor, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "142 / 121",
     "serviceCount": 3,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "inabanga-raffia-weaving-and-heritage-museum",
@@ -493,8 +493,8 @@ export const offices: Office[] = [
     "address": "Cadaclan, Municipality of Inabanga, Bohol",
     "locals": "",
     "serviceCount": 1,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "local-youth-development-office",
@@ -508,8 +508,8 @@ export const offices: Office[] = [
     "address": "Inabanga Municipal Hall Compound, Poblacion, Inabanga, Bohol",
     "locals": "160",
     "serviceCount": 4,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "persons-with-disability-affairs-office",
@@ -524,7 +524,7 @@ export const offices: Office[] = [
     "locals": "",
     "serviceCount": 0,
     "ccUrl": "",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "city-disaster-risk-reduction-and-management-office",
@@ -538,8 +538,8 @@ export const offices: Office[] = [
     "address": "Municipal Hall Annex Building, Municipality of Inabanga, Bohol",
     "locals": "7005100",
     "serviceCount": 8,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "office-for-public-safety",
@@ -553,8 +553,8 @@ export const offices: Office[] = [
     "address": "Municipal Hall Annex Building, Municipality of Inabanga, Bohol",
     "locals": "151 / 159",
     "serviceCount": 6,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   },
   {
     "slug": "city-environment-and-natural-resources-office",
@@ -568,7 +568,7 @@ export const offices: Office[] = [
     "address": "2nd Floor Annex, Municipal Hall Building, Municipality of Inabanga, Bohol",
     "locals": "110 / 155",
     "serviceCount": 12,
-    "ccUrl": "https://inabanga.gov.ph/citizens-charter",
-    "sourceUrl": "https://www.inabanga.gov.ph/city-departments/"
+    "ccUrl": "https://e.gov.ph/",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816"
   }
 ];

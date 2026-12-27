@@ -69,9 +69,9 @@ export const manuallyMaintainedData: DataFreshnessRow[] = [
   },
   {
     dataset: 'SK chairpersons',
-    source: 'DILG directory page reachable October 23, 2026, but its BIS records request failed (502); 58 names on file and Puspus is missing',
+    source: 'Synced from official DILG Barangay Information System (bis.dilg.gov.ph) for all 50 barangays of Inabanga, Bohol',
     recordCount: barangays.filter((barangay) => barangay.skChairperson).length,
-    lastVerified: null,
+    lastVerified: '2026-12-27',
     reviewEveryDays: 180,
   },
   {

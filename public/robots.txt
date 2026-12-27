@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bettersanfernando.pages.dev/sitemap.xml
+Sitemap: https://betterinabanga.pages.dev/sitemap.xml

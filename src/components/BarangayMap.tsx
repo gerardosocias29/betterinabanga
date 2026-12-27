@@ -25,16 +25,22 @@ const populationBands = [
   { label: '> 8,000', color: colors.population[4] },
 ]
 
-export function BarangayMap() {
+interface BarangayMapProps {
+  initialSelectedSlug?: string | undefined
+  locked?: boolean | undefined
+}
+
+export function BarangayMap({ initialSelectedSlug, locked = false }: BarangayMapProps = {}) {
   const { translate } = useLanguage()
-  const [selectedSlug, setSelectedSlug] = useState<string | null>(null)
+  const [selectedSlug, setSelectedSlug] = useState<string | null>(initialSelectedSlug ?? null)
   const [hoveredSlug, setHoveredSlug] = useState<string | null>(null)
   const [resetToken, setResetToken] = useState(0)
-  const previewSlug = hoveredSlug ?? selectedSlug
+  const previewSlug = locked ? (initialSelectedSlug ?? selectedSlug) : (hoveredSlug ?? selectedSlug)
   const preview = previewSlug ? barangayBySlug.get(previewSlug) : undefined
   const previewMapFeature = barangayMap.features.find((feature) => feature.slug === previewSlug)
-  const isPinned = previewSlug !== null && previewSlug === selectedSlug
+  const isPinned = locked || (previewSlug !== null && previewSlug === selectedSlug)
   const resetMap = () => {
+    if (locked) return
     setSelectedSlug(null)
     setHoveredSlug(null)
     setResetToken((current) => current + 1)
@@ -48,7 +54,13 @@ export function BarangayMap() {
         <Suspense
           fallback={<div className="h-[27rem] animate-pulse rounded-2xl bg-surface sm:h-[32rem]" aria-label={translate('Loading map')} />}
         >
-          <BarangayMapCanvas resetToken={resetToken} onSelect={setSelectedSlug} onHover={setHoveredSlug} />
+          <BarangayMapCanvas
+            resetToken={resetToken}
+            initialSelectedSlug={initialSelectedSlug}
+            locked={locked}
+            onSelect={setSelectedSlug}
+            onHover={setHoveredSlug}
+          />
         </Suspense>
         <div className="mt-3 rounded-xl border border-line bg-white px-3 py-3">
           <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
@@ -115,29 +127,31 @@ export function BarangayMap() {
                 <dd className="mt-1 line-clamp-2 text-xs font-bold leading-5 text-ink-900">{preview.punongBarangay}</dd>
               </div>
             </dl>
-            <div className="mt-5 flex flex-wrap gap-3">
-              {isPinned ? (
-                <Link
-                  to={`/government/barangays/${preview.slug}`}
-                  viewTransition
-                  className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-brand-800"
-                >
-                  {translate('View barangay profile')}
-                  <ArrowRight aria-hidden="true" className="size-4" />
-                </Link>
-              ) : (
-                <p className="self-center text-xs font-medium text-ink-500">{translate('Click a barangay to zoom to and select it.')}</p>
-              )}
-              {selectedSlug ? (
-                <button
-                  type="button"
-                  onClick={resetMap}
-                  className="rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-semibold text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
-                >
-                  {translate('Reset map')}
-                </button>
-              ) : null}
-            </div>
+            {!locked ? (
+              <div className="mt-5 flex flex-wrap gap-3">
+                {isPinned ? (
+                  <Link
+                    to={`/government/barangays/${preview.slug}`}
+                    viewTransition
+                    className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-brand-800"
+                  >
+                    {translate('View barangay profile')}
+                    <ArrowRight aria-hidden="true" className="size-4" />
+                  </Link>
+                ) : (
+                  <p className="self-center text-xs font-medium text-ink-500">{translate('Click a barangay to zoom to and select it.')}</p>
+                )}
+                {selectedSlug ? (
+                  <button
+                    type="button"
+                    onClick={resetMap}
+                    className="rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-semibold text-ink-700 transition hover:border-brand-200 hover:text-brand-700"
+                  >
+                    {translate('Reset map')}
+                  </button>
+                ) : null}
+              </div>
+            ) : null}
           </>
         ) : (
           <>

@@ -1,100 +1,86 @@
 import type { Official } from './types.ts';
 
+const halalan2025Url = 'https://dynasties.bettergov.ph/province/bohol/inabanga';
+
 export const officials: Official[] = [
   {
-    "slug": "dexter-m-ancla",
-    "name": "Hon. Dexter M. Ancla",
-    "role": "Municipal Mayor",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/officials/mayor-dexter-ancla",
-    "note": "Municipal Chief Executive of Inabanga, Bohol. Champion of agricultural modernization, flood-resilient infrastructure, raffia craft livelihood, and digital transparency."
+    slug: 'dexter-m-ancla',
+    name: 'Hon. Dexter M. Ancla',
+    role: 'Municipal Mayor',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: 'Elected Mayor of Inabanga, Bohol (May 2025, Lakas-CMD · 16,958 votes, 100% of precincts). Term: 2025–2028.',
   },
   {
-    "slug": "hermogenes-c-cenabre-jr",
-    "name": "Hon. Hermogenes C. Cenabre, Jr.",
-    "role": "Municipal Vice Mayor",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/officials/vice-mayor-hermogenes-cenabre",
-    "note": "Presiding Officer of the Sangguniang Bayan. Leading community-driven local ordinances, youth development, and environmental protection."
+    slug: 'hermogenes-c-cenabre-jr',
+    name: 'Hon. Hermogenes C. Cenabre, Jr.',
+    role: 'Municipal Vice Mayor',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: 'Elected Vice Mayor & Presiding Officer of the Sangguniang Bayan (May 2025, Lakas-CMD · 15,911 votes). Term: 2025–2028.',
   },
   {
-    "slug": "fermin-e-divinagracia",
-    "name": "Hon. Fermin E. Divinagracia",
-    "role": "Sangguniang Bayan Member",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Chairperson, Committee on Appropriations, Budget, and Ways & Means."
+    slug: 'fermin-e-divinagracia',
+    name: 'Hon. Fermin E. Divinagracia',
+    role: 'Sangguniang Bayan Member',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: '1st placer, May 2025 Sangguniang Bayan election (Lakas-CMD · 14,852 votes).',
   },
   {
-    "slug": "louie-francis-e-abisado",
-    "name": "Hon. Louie Francis E. Abisado",
-    "role": "Sangguniang Bayan Member",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Chairperson, Committee on Rules, Laws, Privileges, and Good Government."
+    slug: 'louie-francis-e-abisado',
+    name: 'Hon. Louie Francis E. Abisado',
+    role: 'Sangguniang Bayan Member',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: '2nd placer, May 2025 Sangguniang Bayan election (Lakas-CMD · 14,347 votes).',
   },
   {
-    "slug": "francis-a-celmar",
-    "name": "Hon. Francis A. Celmar",
-    "role": "Sangguniang Bayan Member",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Chairperson, Committee on Public Works, Infrastructure, and Transportation."
+    slug: 'francis-a-celmar',
+    name: 'Hon. Francis A. Celmar',
+    role: 'Sangguniang Bayan Member',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: '3rd placer, May 2025 Sangguniang Bayan election (Lakas-CMD · 13,586 votes).',
   },
   {
-    "slug": "rodrigo-b-petecio",
-    "name": "Hon. Rodrigo B. Petecio",
-    "role": "Sangguniang Bayan Member",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Chairperson, Committee on Agriculture, Fisheries, and Aquatic Resources."
+    slug: 'romil-s-petecio',
+    name: 'Hon. Romil S. Petecio',
+    role: 'Sangguniang Bayan Member',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: '4th placer, May 2025 Sangguniang Bayan election (Lakas-CMD · 13,472 votes).',
   },
   {
-    "slug": "maria-elena-g-sanchez",
-    "name": "Hon. Maria Elena G. Sanchez",
-    "role": "Sangguniang Bayan Member",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Chairperson, Committee on Health, Sanitation, and Social Welfare Services."
+    slug: 'francis-lord-p-alesna',
+    name: 'Hon. Warren Alesna',
+    role: 'Sangguniang Bayan Member',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: '5th placer, May 2025 Sangguniang Bayan election (Lakas-CMD · 13,352 votes). Full name: Francis Lord P. Alesna.',
   },
   {
-    "slug": "jerry-m-mumar",
-    "name": "Hon. Jerry M. Mumar",
-    "role": "Sangguniang Bayan Member",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Chairperson, Committee on Education, Historical Heritage, and Cultural Arts."
+    slug: 'kitty-m-jumao-as',
+    name: 'Hon. Kitty M. Jumao-as',
+    role: 'Sangguniang Bayan Member',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: '6th placer, May 2025 Sangguniang Bayan election (Lakas-CMD · 13,308 votes).',
   },
   {
-    "slug": "jonathan-o-villamor",
-    "name": "Hon. Jonathan O. Villamor",
-    "role": "Sangguniang Bayan Member",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Chairperson, Committee on Environmental Protection, Disaster Resilience, and Natural Resources."
+    slug: 'roel-b-fortich',
+    name: 'Hon. Roel B. Fortich',
+    role: 'Sangguniang Bayan Member',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: '7th placer, May 2025 Sangguniang Bayan election (Lakas-CMD · 12,784 votes).',
   },
   {
-    "slug": "eduardo-c-bautista",
-    "name": "Hon. Eduardo C. Bautista",
-    "role": "Sangguniang Bayan Member",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Chairperson, Committee on Trade, Commerce, Industry, and Micro-Livelihood."
+    slug: 'teodoro-s-lamorin',
+    name: 'Hon. Teodoro S. Lamorin',
+    role: 'Sangguniang Bayan Member',
+    photo: null,
+    bioUrl: halalan2025Url,
+    note: '8th placer, May 2025 Sangguniang Bayan election (Lakas-CMD · 12,606 votes).',
   },
-  {
-    "slug": "mario-l-jumamoy",
-    "name": "Hon. Mario L. Jumamoy",
-    "role": "ABC / Liga ng mga Barangay President",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Ex-Officio SB Member representing the 50 barangay captains of Inabanga."
-  },
-  {
-    "slug": "kimberly-rose-s-torrefiel",
-    "name": "Hon. Kimberly Rose S. Torrefiel",
-    "role": "SK Federation President",
-    "photo": null,
-    "bioUrl": "https://inabanga.gov.ph/sangguniang-bayan",
-    "note": "Ex-Officio SB Member representing the youth and Sangguniang Kabataan councils."
-  }
 ];

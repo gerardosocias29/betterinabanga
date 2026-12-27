@@ -50,11 +50,11 @@ export function NewsArchivePage() {
             </div>
           ) : (
             <p className="rounded-2xl border border-line bg-white p-6 text-sm leading-6 text-ink-600">
-              <LocalizedText text={"No stories are currently indexed. Visit the official city website for recent announcements."} /></p>
+              <LocalizedText text={"No stories are currently indexed. Visit Shine Inabanga on Facebook for recent announcements."} /></p>
           )}
 
           <div className="mt-10">
-            <SourceNote href={city.website} linkLabel="Visit the official city website">
+            <SourceNote href={city.website} linkLabel="Visit Shine Inabanga on Facebook">
               <LocalizedText text={"This archive contains the stories currently tracked by the guide; it may not include every city announcement. Stories last verified on"} trailingSpace />{formatDate(newsLastVerified)}.
             </SourceNote>
           </div>

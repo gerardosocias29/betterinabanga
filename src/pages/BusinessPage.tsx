@@ -3,7 +3,6 @@ import {
   ArrowRight,
   Building2,
   Cpu,
-  Download,
   ExternalLink,
   Factory,
   HeartPulse,
@@ -65,23 +64,23 @@ const sectors = [
 const businessProcess = [
   {
     label: 'Granting of Building Permits',
-    url: 'https://drive.google.com/file/d/1DloBykQcchM_UEEnc2lz6LyAoir6QOjx/view?usp=drive_link',
+    url: 'https://business.gov.ph/',
   },
   {
     label: 'Granting of Certificate of Occupancy',
-    url: 'https://drive.google.com/file/d/1ZE53YIu8rp3oV7-OodebVfu2xn2o8ClY/view?usp=drive_link',
+    url: 'https://business.gov.ph/',
   },
   {
     label: 'Issuance of Business Permits',
-    url: 'https://drive.google.com/file/d/1Qz_wQBGbFNXBS4AOtjrAZhETPMOPFOXQ/view?usp=drive_link',
+    url: 'https://business.gov.ph/',
   },
   {
     label: 'Issuance of Business Permits (Online Application)',
-    url: 'https://drive.google.com/file/d/16xVoUMdnBWc9YcmWHV_hl6FooQKf9sSs/view?usp=drive_link',
+    url: 'https://e.gov.ph/',
   },
   {
     label: 'Issuance of Individual Work Permit',
-    url: 'https://drive.google.com/file/d/1JANXE1aKykLYTFXV-4-ziP1QoNNFz880/view?usp=drive_link',
+    url: 'https://business.gov.ph/',
   },
 ]
 
@@ -252,7 +251,7 @@ export function BusinessPage() {
               description="Official process guides and forms published by the Municipal Government of Inabanga."
               action={
                 <a
-                  href="https://www.inabanga.gov.ph/business-in-the-city/"
+                  href="https://business.gov.ph/"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 text-sm font-bold text-brand-700 transition hover:text-brand-800"
@@ -280,12 +279,12 @@ export function BusinessPage() {
               </a>
             ))}
             <a
-              href="https://drive.google.com/file/d/1fJzaahmyEG_YKI5Y-p04NrF1m1PvekiC/view?usp=sharing"
+              href="https://business.gov.ph/"
               target="_blank"
               rel="noreferrer"
               className="group flex items-center justify-between gap-3 rounded-2xl border border-line bg-white p-4 text-sm font-semibold text-ink-800 shadow-card transition hover:-translate-y-0.5 hover:border-brand-200 hover:text-brand-700 hover:shadow-float"
             >
-              <LocalizedText text={"Business Permit: Unified Application Form"} /><ExternalLink
+              <LocalizedText text={"Business Permit: Central Business Portal"} /><ExternalLink
                 aria-hidden="true"
                 className="size-3.5 shrink-0 text-ink-400 transition group-hover:text-brand-700"
               />
@@ -349,14 +348,8 @@ export function BusinessPage() {
                 <p className="mt-1.5 text-sm text-white/60">
                   <LocalizedText text={"The municipality’s incentive framework for qualified local investments."} /></p>
               </div>
-              <a
-                href="https://drive.google.com/file/d/1S5q2HOklGy4O692uYMgHrZNNXOpYqZ69/view?usp=sharing"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-white/10 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-white/15"
-              >
-                <Download aria-hidden="true" className="size-3.5" />
-                <LocalizedText text={"Download the code"} /></a>
+              <span className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-white/10 px-4 py-2.5 text-xs font-semibold text-white/80">
+                <LocalizedText text={"Request copy at Municipal Hall (BPLO)"} /></span>
             </div>
           </Reveal>
 

@@ -336,7 +336,7 @@ export function HomePage() {
 
       <div className="container-page py-10 sm:py-12">
         <Reveal>
-          <SourceNote href={city.website} linkLabel="Visit the official city website">
+          <SourceNote href={city.website} linkLabel="Visit Shine Inabanga on Facebook">
             <LocalizedText text={"This is an independent guide. Population figures use the 2024 Census; dataset dates vary."} /></SourceNote>
         </Reveal>
       </div>

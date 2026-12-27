@@ -110,9 +110,9 @@ export const places: PlaceRecord[] = [
     "id": "inabanga-municipal-hall",
     "name": "Inabanga Municipal Hall",
     "category": "government",
-    "address": "Poblacion, Inabanga, Bohol 6329",
+    "address": "Poblacion, Inabanga, Bohol 6332",
     "sourceLabel": "Municipal Government of Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Seat of executive and administrative government of the Municipality of Inabanga."
   },
   {
@@ -121,7 +121,7 @@ export const places: PlaceRecord[] = [
     "category": "government",
     "address": "2nd Floor, Legislative Building, Poblacion, Inabanga",
     "sourceLabel": "Sangguniang Bayan of Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph/sangguniang-bayan",
+    "sourceUrl": "https://bohol.gov.ph/",
     "note": "Legislative chambers presided by Vice Mayor Hermogenes C. Cenabre, Jr."
   },
   {
@@ -130,7 +130,7 @@ export const places: PlaceRecord[] = [
     "category": "government",
     "address": "Ground Floor, Municipal Hall, Poblacion, Inabanga",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Real property tax (amilyar), business taxes, cedula, and community tax certificates."
   },
   {
@@ -139,7 +139,7 @@ export const places: PlaceRecord[] = [
     "category": "government",
     "address": "Ground Floor, Municipal Hall, Poblacion, Inabanga",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Birth certificates (COLB), marriage licenses, death certificates, and civil registry records."
   },
   {
@@ -148,7 +148,7 @@ export const places: PlaceRecord[] = [
     "category": "government",
     "address": "Municipal Hall Building, Poblacion, Inabanga",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Tax declarations, property assessments, transfer of ownership, and cadastral maps."
   },
   {
@@ -157,7 +157,7 @@ export const places: PlaceRecord[] = [
     "category": "government",
     "address": "Municipal Hall Building, Poblacion, Inabanga",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Zoning clearances, Comprehensive Land Use Plan (CLUP), and socio-economic profiles."
   },
   {
@@ -166,7 +166,7 @@ export const places: PlaceRecord[] = [
     "category": "government",
     "address": "Agricultural Services Complex, Poblacion, Inabanga",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Fisherfolk registration (FishR/BoatR), palay seeds, organic farming, and veterinary aid."
   },
   {
@@ -175,7 +175,7 @@ export const places: PlaceRecord[] = [
     "category": "government",
     "address": "Poblacion, Inabanga, Bohol",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Assistance to Individuals in Crisis Situations (AICS), Senior Citizen IDs, and PWD support."
   },
   {
@@ -184,7 +184,7 @@ export const places: PlaceRecord[] = [
     "category": "government",
     "address": "Barangay U-og, Inabanga, Bohol",
     "sourceLabel": "LGU Inabanga / PPA",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Coastal gateway linking mainland Inabanga to Cuaming and Hambongan islands and Cebu."
   },
   {
@@ -200,7 +200,7 @@ export const places: PlaceRecord[] = [
     "id": "post-office-inabanga",
     "name": "Philippine Postal Corporation (PhilPost Inabanga)",
     "category": "government",
-    "address": "Poblacion, Inabanga, Bohol 6329",
+    "address": "Poblacion, Inabanga, Bohol 6332",
     "sourceLabel": "PhilPost",
     "sourceUrl": "https://phlpost.gov.ph",
     "note": "Postal ID issuance, package delivery, registered mail, and express services."
@@ -211,7 +211,7 @@ export const places: PlaceRecord[] = [
     "category": "government",
     "address": "Poblacion, Inabanga, Bohol",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Headquarters of the Association of Barangay Captains representing 50 barangays."
   },
   {
@@ -238,7 +238,7 @@ export const places: PlaceRecord[] = [
     "category": "safety",
     "address": "Poblacion, Inabanga, Bohol (Hotline: (038) 510-8164 / 0917-814-4117)",
     "sourceLabel": "MDRRMO Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Emergency dispatch, weather monitoring, ambulance dispatch, and flood hazard coordination."
   },
   {
@@ -274,7 +274,7 @@ export const places: PlaceRecord[] = [
     "category": "health",
     "address": "Poblacion, Inabanga, Bohol (Hotline: (038) 510-8118)",
     "sourceLabel": "Department of Health / LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "PhilHealth Konsulta, maternal birthing clinic, infant immunization, and TB-DOTS clinic."
   },
   {
@@ -283,7 +283,7 @@ export const places: PlaceRecord[] = [
     "category": "health",
     "address": "Barangay Cuaming, Inabanga",
     "sourceLabel": "RHU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Island primary care outpost staffed by resident nurses and barangay health workers."
   },
   {
@@ -292,7 +292,7 @@ export const places: PlaceRecord[] = [
     "category": "health",
     "address": "Barangay Hambongan, Inabanga",
     "sourceLabel": "RHU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Community primary clinic providing first aid and child vaccination in Hambongan."
   },
   {
@@ -301,7 +301,7 @@ export const places: PlaceRecord[] = [
     "category": "health",
     "address": "Barangay San Jose, Inabanga",
     "sourceLabel": "RHU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Health substation serving District 8 upland communities."
   },
   {
@@ -310,7 +310,7 @@ export const places: PlaceRecord[] = [
     "category": "health",
     "address": "Barangay Luyo, Inabanga",
     "sourceLabel": "RHU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Serving agricultural households in the central valley corridor."
   },
   {
@@ -364,7 +364,7 @@ export const places: PlaceRecord[] = [
     "category": "education",
     "address": "Poblacion, Inabanga, Bohol",
     "sourceLabel": "Diocese of Talibon",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Private Catholic parochial high school founded beside Saint Paul Parish."
   },
   {
@@ -373,7 +373,7 @@ export const places: PlaceRecord[] = [
     "category": "attractions",
     "address": "Poblacion, Inabanga, Bohol",
     "sourceLabel": "Diocese of Talibon / National Historical Commission",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Historic coral stone parish church founded by the Jesuits in 1744 on the riverbanks."
   },
   {
@@ -382,7 +382,7 @@ export const places: PlaceRecord[] = [
     "category": "attractions",
     "address": "Barangay Lonoy Cainsican, Inabanga",
     "sourceLabel": "Municipal Tourism Office",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Historical subterranean cavern utilized as hiding sanctuary during the Dagohoy Rebellion."
   },
   {
@@ -391,7 +391,7 @@ export const places: PlaceRecord[] = [
     "category": "attractions",
     "address": "Barangay Ilihan, Inabanga",
     "sourceLabel": "Municipal Tourism Office",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Scenic hilltop sanctuary offering breathtaking panoramic vistas of north-western Bohol."
   },
   {
@@ -409,7 +409,7 @@ export const places: PlaceRecord[] = [
     "category": "attractions",
     "address": "Barangay Hambongan, Inabanga",
     "sourceLabel": "Municipal Tourism Office",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Idyllic island known for clear waters, mangrove fringes, and traditional seaweed culture."
   },
   {
@@ -418,7 +418,7 @@ export const places: PlaceRecord[] = [
     "category": "attractions",
     "address": "Barangay San Jose / Poblacion, Inabanga",
     "sourceLabel": "DTI Bohol / LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Showcase and production center for buri palm raffia textiles, bags, hats, and mats."
   },
   {
@@ -427,7 +427,7 @@ export const places: PlaceRecord[] = [
     "category": "parks",
     "address": "Barangay Lawis / Riverside, Inabanga",
     "sourceLabel": "Municipal Government of Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Scenic riverside promenade, eco-walkway, picnic kiosks, and river boat cruise dock."
   },
   {
@@ -436,7 +436,7 @@ export const places: PlaceRecord[] = [
     "category": "parks",
     "address": "Poblacion, Inabanga, Bohol",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Public civic square, landscaped gardens, basketball court, and municipal auditorium."
   },
   {
@@ -445,7 +445,7 @@ export const places: PlaceRecord[] = [
     "category": "parks",
     "address": "Barangay Lawis, Inabanga",
     "sourceLabel": "MENRO Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Protected mangrove eco-trail supporting resident wading birds and marine nurseries."
   },
   {
@@ -454,7 +454,7 @@ export const places: PlaceRecord[] = [
     "category": "transport",
     "address": "Barangay U-og, Inabanga, Bohol",
     "sourceLabel": "PPA / LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Daily passenger motorbancas to Cuaming and Hambongan islands and coastal cargo vessels."
   },
   {
@@ -463,7 +463,7 @@ export const places: PlaceRecord[] = [
     "category": "transport",
     "address": "Poblacion, Inabanga (Highway Junction)",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Buses, passenger vans, and jeepneys connecting to Tagbilaran, Tubigon, and Talibon."
   },
   {
@@ -517,7 +517,7 @@ export const places: PlaceRecord[] = [
     "category": "faith",
     "address": "Poblacion, Inabanga, Bohol",
     "sourceLabel": "Diocese of Talibon",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Principal Roman Catholic parish church celebrating Sunday and daily Holy Masses."
   },
   {
@@ -526,7 +526,7 @@ export const places: PlaceRecord[] = [
     "category": "faith",
     "address": "Barangay Cuaming, Inabanga",
     "sourceLabel": "Parish of Saint Paul",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Island community chapel serving local fisherfolk families."
   },
   {
@@ -535,7 +535,7 @@ export const places: PlaceRecord[] = [
     "category": "faith",
     "address": "Barangay San Jose, Inabanga",
     "sourceLabel": "Parish of Saint Paul",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Barangay chapel and venue for community spiritual gatherings in District 8."
   },
   {
@@ -544,7 +544,7 @@ export const places: PlaceRecord[] = [
     "category": "everyday",
     "address": "Poblacion, Inabanga, Bohol",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Fresh seafood, agricultural produce, native delicacies, and dry goods."
   },
   {
@@ -562,7 +562,7 @@ export const places: PlaceRecord[] = [
     "category": "everyday",
     "address": "Poblacion, Inabanga, Bohol",
     "sourceLabel": "LGU Inabanga",
-    "sourceUrl": "https://inabanga.gov.ph",
+    "sourceUrl": "https://www.facebook.com/profile.php?id=61589181557816",
     "note": "Water connection applications, meter maintenance, and public water supply services."
   }
 ];

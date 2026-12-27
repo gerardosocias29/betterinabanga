@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowUpRight, MapPin, UserRound, Users } from 'lucide-react'
 import { motion } from 'motion/react'
 import { Link, useParams } from 'react-router-dom'
 import { NotFoundPage } from './NotFoundPage'
+import { BarangayMap } from '../components/BarangayMap'
 import { PageHero } from '../components/PageHero'
 import { Reveal } from '../components/Reveal'
 import { SectionHeading } from '../components/SectionHeading'
@@ -68,10 +69,23 @@ export function BarangayDetailPage() {
             <StatCard value={formatNumber(barangay.population2024)} label="Population 2024" note="2024 Census" />
             <StatCard value={formatNumber(barangay.population2020)} label="Population 2020" note="2020 Census" />
             <StatCard value={formatNumber(barangay.population2015)} label="Population 2015" note="2015 Census" />
-            <StatCard value={barangay.share} label="Share of city" note="Of 124,809 residents" />
+            <StatCard value={barangay.share} label="Share of municipality" note={`Of ${formatNumber(city.population2024)} residents`} />
             <StatCard value={barangay.change} label="Change" note="2020 to 2024" />
             <StatCard value={barangay.apgr} label="Annual growth rate" note="2020 to 2024" />
           </div>
+        </Reveal>
+
+        <Reveal delay={0.04}>
+          <section className="mt-10">
+            <SectionHeading
+              eyebrow="Location map"
+              title={`${barangay.name} on the Inabanga map`}
+              description={`3D boundary view focused on Barangay ${barangay.name} within Inabanga.`}
+            />
+            <div className="mt-6">
+              <BarangayMap key={barangay.slug} initialSelectedSlug={barangay.slug} locked />
+            </div>
+          </section>
         </Reveal>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
@@ -187,14 +201,13 @@ export function BarangayDetailPage() {
         <div className="mt-8">
           <SourceNote
             href={barangay.sourceUrl}
-            linkLabel="city barangay directory"
+            linkLabel="PSA Inabanga barangay directory"
             links={[
-              { href: 'https://psa.gov.ph/classification/psgc/barangays/0103314000', label: 'PSA barangay list and population' },
-              { href: barangayDilgSourceUrl, label: 'DILG barangay officials directory' },
-              { href: 'https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/103013', label: 'Republic Act No. 12326' },
+              { href: barangayDilgSourceUrl, label: 'DILG Barangay Information System' },
+              { href: 'https://lawphil.net/statutes/repacts/ra2026/ra_12326_2026.html', label: 'Republic Act No. 12326' },
             ]}
           >
-            <LocalizedText text={"Population figures use the 2024 Census of Population. The punong barangay and council come from the city government’s published directory. SK chairperson names were previously entered from the DILG Barangay Information System, but its records request failed with a 502 error during the October 23, 2026 review. The local roster has 58 names; Puspus has no verified entry, and the rest could not be rechecked. Confirm SK names with DILG before relying on them. The next regular barangay and SK elections are scheduled for November 2028 under Republic Act No. 12326. Facilities are not yet published in a citywide dataset."} /></SourceNote>
+            <LocalizedText text={"Population figures use the 2024 Census of Population. Punong barangay, Sangguniang Barangay (kagawad), and SK chairperson records for all 50 barangays of Inabanga, Bohol are synced from the official DILG Barangay Information System (bis.dilg.gov.ph). Personal phone numbers and email addresses are excluded for privacy. The next regular barangay and SK elections are scheduled for November 2028 under Republic Act No. 12326."} /></SourceNote>
         </div>
 
         <div className="mt-6">

@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Better Inabanga — Landing Page Preview</title>
+  <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+  <link rel="icon" type="image/png" href="./public/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* Official "SHINE INABANGA" palette from tailwind.config.ts (commit 55faa4d) */
+    :root {
+      --font-sans: "Figtree", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+      --inabanga-50: #f0fdf4;
+      --inabanga-100: #dcfce7;
+      --inabanga-200: #bbf7d0;
+      --inabanga-300: #86efac;
+      --inabanga-400: #4ade80;
+      --inabanga-500: #22c55e;
+      --inabanga-600: #16a34a;
+      --inabanga-700: #086b3c;
+      --inabanga-800: #06542f;
+      --inabanga-900: #043e23;
+      --inabanga-950: #022815;
+
+      --shine-yellow: #fde047;
+      --shine-gold: #f59e0b;
+      --shine-amber: #d97706;
+
+      --slate-950: #0f172a;
+      --slate-800: #1e293b;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-400: #94a3b8;
+      --slate-200: #e2e8f0;
+      --slate-300: #cbd5e1;
+      --surface: #f8fafc;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      color: var(--slate-950);
+      background: var(--white);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.a11y-large { font-size: 112%; }
+    body.a11y-contrast { filter: contrast(1.12); }
+    body.a11y-reduce-motion *, body.a11y-reduce-motion *::before, body.a11y-reduce-motion *::after {
+      transition: none !important;
+      animation: none !important;
+      scroll-behavior: auto !important;
+    }
+
+    ::selection { background: var(--inabanga-700); color: var(--white); }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--inabanga-700); outline-offset: 2px; }
+
+    .container {
+      width: 100%;
+      max-width: 80rem;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    @media (min-width: 640px) { .container { padding: 0 2rem; } }
+    @media (min-width: 1024px) { .container { padding: 0 2.5rem; } }
+
+    .icon { width: 1.15rem; height: 1.15rem; flex-shrink: 0; display: block; }
+    .icon-sm { width: 0.95rem; height: 0.95rem; flex-shrink: 0; display: block; }
+
+    /* ── Slim Top Utility Bar (time, weather, language) ── */
+    .utility-bar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--slate-200);
+      font-size: 0.74rem;
+      color: var(--slate-600);
+    }
+    .utility-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 2.15rem;
+      padding: 0.25rem 0;
+    }
+    .utility-left {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+    }
+    .utility-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+    .utility-item strong { color: var(--slate-800); font-weight: 600; }
+    .utility-dot { width: 3px; height: 3px; border-radius: 999px; background: var(--slate-300); }
+
+    /* ── Scroll Progress Bar ── */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      z-index: 80;
+      background: linear-gradient(90deg, var(--inabanga-700), var(--shine-gold));
+      pointer-events: none;
+      transition: width 0.08s linear;
+    }
+
+    /* ── Motion Keyframes & Scroll Reveal ── */
+    @keyframes heroFadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes menuPop {
+      from { opacity: 0; transform: translate(-50%, 8px) scale(0.985); }
+      to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+    }
+    @keyframes modalPop {
+      from { opacity: 0; transform: translateY(10px) scale(0.975); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes kenBurns {
+      from { transform: scale(1); }
+      to { transform: scale(1.07); }
+    }
+    @keyframes backdropFade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero-anim {
+      opacity: 0;
+      animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-anim.d1 { animation-delay: 0.05s; }
+    .hero-anim.d2 { animation-delay: 0.14s; }
+    .hero-anim.d3 { animation-delay: 0.22s; }
+    .hero-anim.d4 { animation-delay: 0.30s; }
+    .hero-anim.d5 { animation-delay: 0.38s; }
+    .hero-anim.d6 { animation-delay: 0.45s; }
+    .hero-anim.dcard { animation-delay: 0.26s; }
+
+    /* Respect OS reduced motion preference too */
+    @media (prefers-reduced-motion: reduce) {
+      .hero-anim, .reveal { opacity: 1 !important; transform: none !important; animation: none !important; transition: none !important; }
+      .hero-slide.active { animation: none !important; }
+    }
+
+    /* ── Header ── */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--white);
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      height: 4.5rem;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .brand-link img {
+      height: 2.5rem;
+      width: auto;
+      display: block;
+    }
+    @media (min-width: 640px) {
+      .brand-link img { height: 2.85rem; }
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      position: relative;
+    }
+    .nav-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.45rem 0.7rem;
+      border-radius: 0.45rem;
+      border: none;
+      background: transparent;
+      color: var(--slate-700);
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-trigger:hover, .nav-trigger[aria-expanded="true"], .nav-trigger.active {
+      background: var(--inabanga-50);
+      color: var(--inabanga-800);
+    }
+    .nav-trigger svg { width: 0.9rem; height: 0.9rem; transition: transform 0.15s; }
+    .nav-trigger[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+    .mega-menu {
+      position: absolute;
+      top: calc(100% + 0.65rem);
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(680px, calc(100vw - 2rem));
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 0.75rem;
+      box-shadow: 0 18px 40px -20px rgb(2 40 21 / 0.22);
+      padding: 1rem;
+      display: none;
+      z-index: 60;
+    }
+    .mega-menu.open { display: block; animation: menuPop 0.2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .mega-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.4rem;
+    }
+    .mega-item {
+      display: flex;
+      gap: 0.75rem;
+      padding: 0.7rem 0.75rem;
+      border-radius: 0.5rem;
+      transition: background 0.15s;
+    }
+    .mega-item:hover { background: var(--surface); }
+    .mega-icon {
+      width: 2.1rem; height: 2.1rem;
+      border-radius: 0.45rem;
+      background: var(--inabanga-50);
+      color: var(--inabanga-800);
+      display: grid; place-items: center;
+      flex-shrink: 0;
+    }
+    .mega-item strong { display: block; font-size: 0.875rem; color: var(--slate-950); }
+    .mega-item span { display: block; font-size: 0.75rem; color: var(--slate-500); margin-top: 0.1rem; }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+    .meta-col { display: flex; flex-direction: column; line-height: 1.2; }
+    .meta-label {
+      font-size: 0.625rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--slate-500);
+    }
+    .meta-val {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--slate-950);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .meta-sep { width: 1px; height: 1.7rem; background: var(--slate-200); }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--slate-200);
+      border-radius: 0.45rem;
+      padding: 0.12rem;
+      background: var(--surface);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--slate-600);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.28rem 0.45rem;
+      border-radius: 0.35rem;
+    }
+    .lang-btn.active {
+      background: var(--white);
+      color: var(--inabanga-800);
+      box-shadow: 0 1px 2px rgb(15 23 42 / 0.08);
+    }
+
+    .btn-header-cta {
+      background: var(--inabanga-800);
+      color: var(--white);
+      border: none;
+      border-radius: 0.45rem;
+      padding: 0.55rem 0.95rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+    .btn-header-cta:hover { background: var(--inabanga-900); }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 2.4rem; height: 2.4rem;
+      border-radius: 0.45rem;
+      border: 1px solid var(--slate-200);
+      background: var(--white);
+      color: var(--slate-800);
+      align-items: center; justify-content: center;
+    }
+
+    /* ── Announcement Bar ── */
+    .announcement {
+      background: var(--inabanga-800);
+      color: var(--white);
+    }
+    .announcement.hidden { display: none; }
+    .announcement-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 2.9rem;
+      padding: 0.45rem 0;
+    }
+    .announcement-left {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.85rem;
+    }
+    .announcement-actions { display: flex; align-items: center; gap: 0.45rem; }
+    .btn-announce {
+      background: var(--white);
+      color: var(--inabanga-950);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.36rem 0.8rem;
+      border-radius: 0.4rem;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+    .btn-announce:hover { background: var(--inabanga-50); }
+    .btn-announce-close {
+      background: transparent;
+      border: none;
+      color: rgb(255 255 255 / 0.75);
+      width: 1.85rem; height: 1.85rem;
+      border-radius: 0.4rem;
+      display: grid; place-items: center;
+    }
+    .btn-announce-close:hover { background: rgb(255 255 255 / 0.14); color: var(--white); }
+
+    /* ── Hero with subtle crossfade slideshow ── */
+    .hero {
+      position: relative;
+      background-color: var(--inabanga-950);
+      color: var(--white);
+      overflow: hidden;
+    }
+    .hero-slides {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1s ease;
+    }
+    .hero-slide.active { opacity: 1; animation: kenBurns 7.5s ease-out forwards; }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(
+        98deg,
+        rgb(2 40 21 / 0.90) 0%,
+        rgb(4 62 35 / 0.72) 55%,
+        rgb(2 40 21 / 0.48) 100%
+      );
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+      padding: 4.5rem 0 4rem;
+    }
+    .hero-slide-controls {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1.25rem;
+      font-size: 0.78rem;
+      color: rgb(255 255 255 / 0.82);
+    }
+    .slide-caption {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 600;
+    }
+    .slide-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .slide-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .slide-dot {
+      width: 1.4rem;
+      height: 0.25rem;
+      border-radius: 999px;
+      border: none;
+      background: rgb(255 255 255 / 0.35);
+      padding: 0;
+      transition: background 0.2s, width 0.2s;
+    }
+    .slide-dot.active {
+      width: 2.2rem;
+      background: var(--shine-gold);
+    }
+    .slide-arrow {
+      width: 1.8rem;
+      height: 1.8rem;
+      border-radius: 999px;
+      border: 1px solid rgb(255 255 255 / 0.35);
+      background: rgb(2 40 21 / 0.4);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .slide-arrow:hover {
+      background: rgb(255 255 255 / 0.14);
+      border-color: var(--white);
+    }
+    .hero-greeting {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--inabanga-200);
+      margin-bottom: 0.45rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 5vw, 3.85rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+    }
+    .hero-sub {
+      margin-top: 1rem;
+      max-width: 36rem;
+      font-size: 1.02rem;
+      line-height: 1.6;
+      color: rgb(255 255 255 / 0.84);
+    }
+
+    /* Search Bar */
+    .search-wrap {
+      position: relative;
+      margin-top: 1.75rem;
+      max-width: 38rem;
+      z-index: 20;
+    }
+    .search-bar {
+      display: flex;
+      background: var(--white);
+      border-radius: 0.55rem;
+      overflow: hidden;
+      box-shadow: 0 12px 30px -12px rgb(2 40 21 / 0.5);
+    }
+    .search-input-wrap {
+      display: flex; align-items: center; gap: 0.6rem;
+      flex: 1; padding: 0 0.95rem;
+    }
+    .search-input-wrap svg { color: var(--slate-400); flex-shrink: 0; }
+    .search-input-wrap input {
+      width: 100%; border: none; outline: none; background: transparent;
+      padding: 0.92rem 0; font-size: 0.94rem; color: var(--slate-950);
+    }
+    .btn-search {
+      background: var(--inabanga-900);
+      color: var(--white);
+      border: none;
+      padding: 0 1.4rem;
+      font-size: 0.9rem;
+      font-weight: 700;
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      transition: background 0.15s;
+      white-space: nowrap;
+    }
+    .btn-search:hover { background: var(--inabanga-800); }
+
+    .search-dropdown {
+      position: absolute;
+      top: calc(100% + 0.35rem);
+      left: 0; right: 0;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 0.55rem;
+      box-shadow: 0 16px 36px -14px rgb(2 40 21 / 0.28);
+      color: var(--slate-950);
+      max-height: 280px;
+      overflow-y: auto;
+      display: none;
+    }
+    .search-dropdown.open { display: block; }
+    .search-result-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
+      padding: 0.7rem 0.95rem;
+      border-bottom: 1px solid var(--slate-200);
+      transition: background 0.12s;
+    }
+    .search-result-item:last-child { border-bottom: none; }
+    .search-result-item:hover { background: var(--inabanga-50); }
+    .search-result-item strong { display: block; font-size: 0.87rem; color: var(--slate-950); }
+    .search-result-item small { display: block; font-size: 0.75rem; color: var(--slate-500); }
+    .search-badge {
+      font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+      padding: 0.18rem 0.45rem; border-radius: 0.3rem;
+      background: var(--inabanga-50); color: var(--inabanga-800);
+      flex-shrink: 0;
+    }
+
+    .quick-links {
+      margin-top: 0.95rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.8rem;
+      color: rgb(255 255 255 / 0.82);
+    }
+    .quick-links strong { color: var(--white); font-weight: 600; }
+    .quick-links button {
+      border: none;
+      background: transparent;
+      color: rgb(255 255 255 / 0.9);
+      text-decoration: underline;
+      text-decoration-color: rgb(255 255 255 / 0.35);
+      text-underline-offset: 3px;
+      font-size: 0.8rem;
+      padding: 0;
+    }
+    .quick-links button:hover { color: var(--white); text-decoration-color: var(--white); }
+
+    .hero-ctas {
+      margin-top: 1.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .btn-primary {
+      background: var(--shine-gold);
+      color: var(--inabanga-950);
+      border: none;
+      border-radius: 0.45rem;
+      padding: 0.78rem 1.25rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .btn-primary:hover {
+      background: var(--shine-yellow);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px -10px rgb(245 158 11 / 0.55);
+    }
+    .btn-primary:active { transform: translateY(0); }
+    .btn-outline-light {
+      background: rgb(2 40 21 / 0.32);
+      color: var(--white);
+      border: 1px solid rgb(255 255 255 / 0.55);
+      border-radius: 0.45rem;
+      padding: 0.75rem 1.2rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    }
+    .btn-outline-light:hover { background: rgb(255 255 255 / 0.12); border-color: var(--white); transform: translateY(-2px); }
+    .btn-outline-light:active { transform: translateY(0); }
+
+    /* Right Summary Panel — logo rendered directly with NO enclosed rounded square */
+    .glance-card {
+      border: 1px solid rgb(255 255 255 / 0.16);
+      background: rgb(2 40 21 / 0.56);
+      border-radius: 0.9rem;
+      padding: 1.5rem;
+      backdrop-filter: blur(8px);
+    }
+    .glance-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .glance-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--white);
+    }
+    .glance-sub {
+      font-size: 0.8rem;
+      color: rgb(255 255 255 / 0.7);
+      margin-top: 0.1rem;
+    }
+    /* No background box, no border-radius, no padding around logo */
+    .glance-logo {
+      width: 3.5rem;
+      height: 3.5rem;
+      object-fit: contain;
+      flex-shrink: 0;
+      display: block;
+    }
+    .stats-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-top: 1.35rem;
+    }
+    .stat-tile {
+      border: 1px solid rgb(255 255 255 / 0.12);
+      background: rgb(255 255 255 / 0.05);
+      border-radius: 0.55rem;
+      padding: 0.85rem 0.95rem;
+    }
+    .stat-tile .val { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.02em; color: var(--white); }
+    .stat-tile .lbl { font-size: 0.75rem; font-weight: 600; color: var(--inabanga-200); margin-top: 0.1rem; }
+    .stat-tile .note { font-size: 0.68rem; color: rgb(255 255 255 / 0.6); }
+    .glance-meta {
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgb(255 255 255 / 0.12);
+      display: grid;
+      gap: 0.55rem;
+      font-size: 0.83rem;
+      color: rgb(255 255 255 / 0.78);
+    }
+    .glance-meta p { display: flex; align-items: flex-start; gap: 0.55rem; }
+    .glance-meta svg { color: var(--inabanga-300); flex-shrink: 0; margin-top: 0.18rem; }
+    .glance-meta a:hover { color: var(--white); text-decoration: underline; }
+
+    /* ── Saved Services ── */
+    .saved-section {
+      border-bottom: 1px solid var(--slate-200);
+      background: var(--inabanga-50);
+      display: none;
+    }
+    .saved-section.has-items { display: block; }
+    .saved-inner { padding: 1.75rem 0; }
+    .saved-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .saved-head h2 {
+      font-size: 1.05rem; font-weight: 700; color: var(--inabanga-950);
+      display: inline-flex; align-items: center; gap: 0.45rem;
+    }
+    .saved-list {
+      margin-top: 0.9rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.65rem;
+      list-style: none;
+    }
+    .saved-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+      background: var(--white);
+      border: 1px solid var(--inabanga-200);
+      border-radius: 0.5rem;
+      padding: 0.7rem 0.85rem;
+    }
+    .saved-item strong { font-size: 0.87rem; color: var(--slate-950); display: block; }
+    .saved-item small { font-size: 0.74rem; color: var(--slate-500); }
+    .saved-remove {
+      border: 1px solid var(--slate-200);
+      background: var(--white);
+      color: var(--slate-500);
+      width: 1.9rem; height: 1.9rem;
+      border-radius: 0.4rem;
+      display: grid; place-items: center;
+    }
+    .saved-remove:hover { color: #b91c1c; border-color: #fecaca; }
+
+    /* ── Sections ── */
+    .section { padding: 3.75rem 0; }
+    .section-muted {
+      background: var(--surface);
+      border-top: 1px solid var(--slate-200);
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.75rem;
+    }
+    .section-title {
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--slate-950);
+    }
+    .section-desc {
+      margin-top: 0.35rem;
+      max-width: 40rem;
+      font-size: 0.95rem;
+      color: var(--slate-600);
+    }
+    .section-link {
+      font-size: 0.87rem;
+      font-weight: 700;
+      color: var(--inabanga-800);
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      white-space: nowrap;
+    }
+    .section-link:hover { color: var(--inabanga-950); text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Category Cards */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .cat-card {
+      display: flex; flex-direction: column;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 0.65rem;
+      padding: 1.25rem;
+      transition: border-color 0.2s ease, box-shadow 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .cat-card:hover {
+      border-color: var(--inabanga-700);
+      box-shadow: 0 14px 30px -18px rgb(4 62 35 / 0.38);
+      transform: translateY(-4px);
+    }
+    .cat-card:hover .cat-icon {
+      background: var(--inabanga-800);
+      color: var(--white);
+      transform: scale(1.06);
+    }
+    .cat-top { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+    .cat-icon {
+      width: 2.35rem; height: 2.35rem;
+      border-radius: 0.5rem;
+      background: var(--inabanga-50);
+      color: var(--inabanga-800);
+      display: grid; place-items: center;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+    .bookmark-btn {
+      border: 1px solid var(--slate-200);
+      background: var(--white);
+      color: var(--slate-400);
+      width: 2rem; height: 2rem;
+      border-radius: 0.4rem;
+      display: grid; place-items: center;
+      transition: color 0.15s, border-color 0.15s, background 0.15s;
+    }
+    .bookmark-btn:hover { color: var(--inabanga-800); border-color: var(--inabanga-300); }
+    .bookmark-btn.saved {
+      background: var(--inabanga-50);
+      border-color: var(--inabanga-500);
+      color: var(--inabanga-800);
+    }
+    .cat-card h3 { margin-top: 0.9rem; font-size: 1rem; font-weight: 700; color: var(--slate-950); }
+    .cat-card p { margin-top: 0.35rem; font-size: 0.86rem; color: var(--slate-600); flex: 1; }
+    .cat-foot {
+      margin-top: 0.95rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--slate-200);
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--inabanga-800);
+    }
+    .cat-count { color: var(--slate-500); font-weight: 600; }
+
+    /* News Cards */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.15rem;
+    }
+    .news-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 0.65rem;
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      cursor: pointer;
+      transition: border-color 0.2s ease, box-shadow 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .news-card:hover {
+      border-color: var(--inabanga-700);
+      box-shadow: 0 14px 30px -18px rgb(4 62 35 / 0.38);
+      transform: translateY(-4px);
+    }
+    .news-img-wrap { overflow: hidden; height: 180px; background: var(--slate-800); }
+    .news-card img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .news-card:hover img { transform: scale(1.05); }
+    .news-body { padding: 1.1rem; display: flex; flex-direction: column; flex: 1; }
+    .news-date { font-size: 0.74rem; font-weight: 600; color: var(--inabanga-700); }
+    .news-card h3 { margin-top: 0.35rem; font-size: 0.98rem; font-weight: 700; line-height: 1.35; color: var(--slate-950); }
+    .news-card p { margin-top: 0.4rem; font-size: 0.84rem; color: var(--slate-600); flex: 1; }
+    .news-read { margin-top: 0.85rem; font-size: 0.8rem; font-weight: 700; color: var(--inabanga-800); }
+
+    /* Explore Grid */
+    .explore-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .explore-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 0.65rem;
+      padding: 1.2rem;
+      display: flex; flex-direction: column;
+      transition: border-color 0.2s ease, box-shadow 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .explore-card:hover {
+      border-color: var(--inabanga-700);
+      box-shadow: 0 14px 30px -18px rgb(4 62 35 / 0.38);
+      transform: translateY(-4px);
+    }
+    .explore-card:hover .cat-icon {
+      background: var(--inabanga-800);
+      color: var(--white);
+      transform: scale(1.06);
+    }
+    .explore-card h3 { margin-top: 0.85rem; font-size: 0.98rem; font-weight: 700; color: var(--slate-950); }
+    .explore-card p { margin-top: 0.3rem; font-size: 0.84rem; color: var(--slate-600); flex: 1; }
+    .explore-cta { margin-top: 0.85rem; font-size: 0.82rem; font-weight: 700; color: var(--inabanga-800); transition: transform 0.18s ease; display: inline-block; }
+    .explore-card:hover .explore-cta { transform: translateX(4px); }
+
+    .source-note {
+      margin-top: 2.25rem;
+      border: 1px solid var(--slate-200);
+      border-left: 3px solid var(--inabanga-700);
+      background: var(--surface);
+      border-radius: 0.45rem;
+      padding: 0.9rem 1.15rem;
+      font-size: 0.84rem;
+      color: var(--slate-600);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;
+    }
+    .source-note a { color: var(--inabanga-800); font-weight: 700; }
+
+    /* ── Footer ── */
+    .site-footer {
+      background: var(--inabanga-950);
+      color: var(--white);
+      padding: 3.25rem 0 1.75rem;
+      border-top: 1px solid var(--inabanga-900);
+    }
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 2.25rem;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid rgb(255 255 255 / 0.1);
+    }
+    .footer-logo { height: 2.85rem; width: auto; display: block; }
+    .footer-desc {
+      margin-top: 0.85rem;
+      font-size: 0.86rem;
+      color: rgb(255 255 255 / 0.68);
+      max-width: 22rem;
+      line-height: 1.6;
+    }
+    .footer-col h4 {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--inabanga-200);
+      margin-bottom: 0.8rem;
+    }
+    .footer-col ul { list-style: none; display: grid; gap: 0.45rem; }
+    .footer-col a { font-size: 0.85rem; color: rgb(255 255 255 / 0.78); }
+    .footer-col a:hover { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
+    .footer-civic {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+      padding: 1.35rem 0;
+      border-bottom: 1px solid rgb(255 255 255 / 0.1);
+    }
+    .cost-badge { font-size: 0.86rem; font-weight: 600; color: rgb(255 255 255 / 0.8); }
+    .cost-badge strong { color: var(--shine-yellow); font-weight: 800; margin-left: 0.25rem; }
+    .footer-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .footer-pill {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      background: rgb(255 255 255 / 0.08);
+      border: 1px solid rgb(255 255 255 / 0.14);
+      color: rgb(255 255 255 / 0.9);
+      padding: 0.45rem 0.85rem;
+      border-radius: 0.4rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .footer-pill:hover { background: rgb(255 255 255 / 0.16); }
+    .footer-bottom {
+      padding-top: 1.2rem;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;
+      font-size: 0.76rem;
+      color: rgb(255 255 255 / 0.55);
+    }
+
+    /* ── Single subtle Accessibility button ── */
+    .fab-a11y {
+      position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 70;
+      width: 2.75rem; height: 2.75rem;
+      border-radius: 999px;
+      border: 1px solid rgb(255 255 255 / 0.2);
+      background: var(--inabanga-900);
+      color: var(--white);
+      display: grid; place-items: center;
+      box-shadow: 0 8px 20px -6px rgb(2 40 21 / 0.5);
+    }
+    .fab-a11y:hover { background: var(--inabanga-800); }
+
+    .a11y-panel {
+      position: fixed; right: 1.25rem; bottom: 4.5rem; z-index: 75;
+      width: 250px;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 0.65rem;
+      padding: 0.9rem;
+      box-shadow: 0 16px 36px -14px rgb(15 23 42 / 0.25);
+      display: none;
+    }
+    .a11y-panel.open { display: block; }
+    .a11y-panel h4 { font-size: 0.84rem; font-weight: 700; color: var(--slate-950); margin-bottom: 0.55rem; }
+    .a11y-toggle {
+      width: 100%; display: flex; align-items: center; justify-content: space-between;
+      padding: 0.5rem 0.6rem; border-radius: 0.4rem; border: 1px solid var(--slate-200);
+      background: var(--white); color: var(--slate-800); font-size: 0.8rem; font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+    .a11y-toggle.active { background: var(--inabanga-50); border-color: var(--inabanga-600); color: var(--inabanga-900); }
+
+    /* ── Modals ── */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 90;
+      background: rgb(2 40 21 / 0.62);
+      backdrop-filter: blur(3px);
+      display: none; align-items: center; justify-content: center;
+      padding: 1rem;
+    }
+    .modal-backdrop.open { display: flex; animation: backdropFade 0.18s ease forwards; }
+    .modal-backdrop.open .modal-card { animation: modalPop 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .modal-card {
+      width: 100%; max-width: 520px;
+      background: var(--white);
+      border-radius: 0.75rem;
+      padding: 1.4rem;
+      box-shadow: 0 24px 48px -18px rgb(2 40 21 / 0.35);
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+    .modal-head {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .modal-head h3 { font-size: 1.15rem; font-weight: 800; color: var(--slate-950); }
+    .modal-close {
+      border: 1px solid var(--slate-200); background: var(--white); color: var(--slate-500);
+      width: 2rem; height: 2rem; border-radius: 0.4rem; display: grid; place-items: center; flex-shrink: 0;
+    }
+    .modal-close:hover { background: var(--surface); color: var(--slate-950); }
+    .field { margin-bottom: 0.85rem; }
+    .field label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--slate-800); margin-bottom: 0.25rem; }
+    .field input, .field select, .field textarea {
+      width: 100%; border: 1px solid var(--slate-300); border-radius: 0.45rem;
+      padding: 0.6rem 0.75rem; font-size: 0.9rem; color: var(--slate-950);
+    }
+    .field textarea { min-height: 92px; resize: vertical; }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      display: none;
+      position: fixed; inset: 0; top: 4.5rem; z-index: 49;
+      background: var(--white);
+      padding: 1.1rem;
+      overflow-y: auto;
+      border-top: 1px solid var(--slate-200);
+    }
+    .mobile-drawer.open { display: block; }
+    .mobile-drawer a {
+      display: block; padding: 0.8rem 0.4rem; font-size: 0.95rem; font-weight: 600;
+      color: var(--slate-950); border-bottom: 1px solid var(--slate-200);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed; left: 50%; bottom: 1.25rem; transform: translateX(-50%) translateY(16px);
+      background: var(--inabanga-950); color: var(--white);
+      padding: 0.6rem 1.05rem; border-radius: 0.45rem;
+      font-size: 0.82rem; font-weight: 600;
+      box-shadow: 0 10px 24px -8px rgb(2 40 21 / 0.45);
+      opacity: 0; pointer-events: none; z-index: 100;
+      transition: opacity 0.18s, transform 0.18s;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 1180px) { .header-meta { display: none; } }
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr; padding: 3.25rem 0; }
+      .cat-grid, .news-grid, .explore-grid, .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 780px) {
+      .desktop-nav { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+      .announcement-inner { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 580px) {
+      .cat-grid, .news-grid, .explore-grid, .footer-top { grid-template-columns: 1fr; }
+      .search-bar { flex-direction: column; }
+      .btn-search { padding: 0.85rem; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <!-- Slim Utility Bar: weather, PST clock, language -->
+  <div class="utility-bar" aria-label="Local status and language">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="utility-item">
+          <svg class="icon-sm" style="color:var(--inabanga-700);width:0.85rem;height:0.85rem;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+          <strong>Inabanga, Bohol</strong>
+          <span id="weather-readout">Loading…</span>
+        </span>
+        <span class="utility-dot" aria-hidden="true"></span>
+        <span class="utility-item">
+          <span>PST</span>
+          <strong id="pst-clock">Loading…</strong>
+        </span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="ceb">CEB</button>
+        <button type="button" class="lang-btn" data-lang="fil">FIL</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Better Inabanga home">
+        <img src="./src/assets/logo.png" alt="Better Inabanga" width="450" height="200" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation" id="desktop-nav">
+        <a href="#top" class="nav-trigger active" data-i18n="navHome">Home</a>
+        <button type="button" class="nav-trigger" data-menu="services" aria-expanded="false">
+          <span data-i18n="navServices">Services</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <button type="button" class="nav-trigger" data-menu="discover" aria-expanded="false">
+          <span data-i18n="navDiscover">Discover</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <button type="button" class="nav-trigger" data-menu="municipality" aria-expanded="false">
+          <span data-i18n="navMunicipality">Municipality</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <button type="button" class="nav-trigger" data-menu="transparency" aria-expanded="false">
+          <span data-i18n="navTransparency">Transparency</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <a href="#news" class="nav-trigger" data-i18n="navNews">News</a>
+        <div class="mega-menu" id="mega-menu" role="menu"></div>
+      </nav>
+
+      <div class="header-right">
+        <a href="https://github.com/gerardosocias29/betterinabanga" target="_blank" rel="noreferrer" class="btn-header-cta" data-i18n="contribute">
+          Contribute
+        </a>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#top" onclick="closeMobileMenu()">Home</a>
+    <a href="#services" onclick="closeMobileMenu()">Services</a>
+    <a href="#news" onclick="closeMobileMenu()">News &amp; Updates</a>
+    <a href="#explore" onclick="closeMobileMenu()">Explore Inabanga</a>
+    <a href="javascript:void(0)" onclick="closeMobileMenu(); openModal('concern-modal')">Report a Concern</a>
+    <a href="https://github.com/gerardosocias29/betterinabanga" target="_blank" rel="noreferrer">Contribute on GitHub</a>
+  </div>
+
+  <!-- Announcement Banner -->
+  <div class="announcement" id="announcement-bar">
+    <div class="container announcement-inner">
+      <div class="announcement-left">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <p>
+          <strong data-i18n="bannerTitle">Join the Inabanga CivicTech Community</strong>
+          <span style="opacity:0.9" data-i18n="bannerSub"> — Help improve local services through open data and technology.</span>
+        </p>
+      </div>
+      <div class="announcement-actions">
+        <a href="https://github.com/gerardosocias29/betterinabanga" target="_blank" rel="noreferrer" class="btn-announce" data-i18n="learnMore">Learn more →</a>
+        <button type="button" class="btn-announce-close" id="dismiss-banner" aria-label="Dismiss announcement">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Slideshow -->
+    <section class="hero" id="hero-section">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image: url('./public/images/hero/inabanga-river.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('./public/images/hero/inabanga-hanging-bridge.jpg'), url('./public/images/hero/inabanga-bohol-2.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('./public/images/hero/inabanga-municipal-hall.jpg'); background-position: center 42%;"></div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-greeting hero-anim d1" id="hero-greeting">Maayong hapon! Good afternoon.</p>
+          <h1 class="hero-anim d2" data-i18n="heroTitle">Welcome to Inabanga</h1>
+          <p class="hero-sub hero-anim d3" data-i18n="heroSub">
+            Find municipal services, meet your officials, explore all 50 barangays, and follow public money — with links back to official sources.
+          </p>
+
+          <div class="search-wrap hero-anim d4" id="hero-search-wrap">
+            <form class="search-bar" id="hero-search-form" autocomplete="off">
+              <div class="search-input-wrap">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="search" id="hero-search-input" placeholder="Search services, offices, barangays, and news" aria-label="Search services, offices, barangays, and news" />
+              </div>
+              <button type="submit" class="btn-search">
+                <span data-i18n="searchBtn">Search</span> →
+              </button>
+            </form>
+            <div class="search-dropdown" id="search-dropdown" role="listbox"></div>
+          </div>
+
+          <div class="quick-links hero-anim d5">
+            <strong data-i18n="quickLinks">Quick links:</strong>
+            <button type="button" data-search="Business permit">Business permit</button>
+            <span aria-hidden="true">·</span>
+            <button type="button" data-search="Birth certificate">Birth certificate</button>
+            <span aria-hidden="true">·</span>
+            <button type="button" data-search="Real property tax">Real property tax</button>
+            <span aria-hidden="true">·</span>
+            <button type="button" data-search="Senior citizen ID">Senior citizen ID</button>
+          </div>
+
+          <div class="hero-ctas hero-anim d6">
+            <a href="#services" class="btn-primary">
+              <span data-i18n="browseServices">Browse services</span> →
+            </a>
+            <button type="button" class="btn-outline-light" onclick="openModal('concern-modal')">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+              <span data-i18n="reportConcern">Report a Concern</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Town at a Glance (logo sits directly on dark panel, no rounded square box) -->
+        <aside class="glance-card hero-anim dcard" aria-label="Inabanga at a glance">
+          <div class="glance-head">
+            <div>
+              <p class="glance-title" data-i18n="atGlance">Town at a glance</p>
+              <p class="glance-sub">Municipality of Inabanga, Bohol</p>
+            </div>
+            <img src="./src/assets/logo-1x1.png" alt="Better Inabanga" width="512" height="512" class="glance-logo" />
+          </div>
+
+          <div class="stats-grid-2">
+            <div class="stat-tile">
+              <div class="val">50</div>
+              <div class="lbl">Barangays</div>
+              <div class="note">coastal, inland &amp; island</div>
+            </div>
+            <div class="stat-tile">
+              <div class="val">42+</div>
+              <div class="lbl">Services</div>
+              <div class="note">from Citizens' Charter</div>
+            </div>
+            <div class="stat-tile">
+              <div class="val">48,536</div>
+              <div class="lbl">Population</div>
+              <div class="note">2024 PSA Census</div>
+            </div>
+            <div class="stat-tile">
+              <div class="val">₱248.6M</div>
+              <div class="lbl">Annual budget</div>
+              <div class="note">municipal government</div>
+            </div>
+          </div>
+
+          <div class="glance-meta">
+            <p>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Municipal Hall, Poblacion, Inabanga, Bohol 6329</span>
+            </p>
+            <p>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+63385108164">(038) 510-8164</a>
+            </p>
+            <p>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Monday to Friday, 8:00 AM–5:00 PM (except holidays)</span>
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container hero-slide-controls" aria-label="Hero slideshow controls">
+        <span class="slide-caption" id="slide-caption">Inabanga River · Inabanga, Bohol</span>
+        <div class="slide-nav">
+          <button type="button" class="slide-arrow" id="slide-prev" aria-label="Previous photo">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <div class="slide-dots" role="tablist" aria-label="Choose hero photo">
+            <button type="button" class="slide-dot active" data-slide="0" role="tab" aria-selected="true" aria-label="Inabanga River"></button>
+            <button type="button" class="slide-dot" data-slide="1" role="tab" aria-selected="false" aria-label="Inabanga Hanging Bridge"></button>
+            <button type="button" class="slide-dot" data-slide="2" role="tab" aria-selected="false" aria-label="Inabanga Municipal Hall"></button>
+          </div>
+          <button type="button" class="slide-arrow" id="slide-next" aria-label="Next photo">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Saved Services Strip -->
+    <section class="saved-section" id="saved-section">
+      <div class="container saved-inner">
+        <div class="saved-head">
+          <h2>
+            <svg class="icon-sm" style="color:var(--inabanga-800)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+            <span data-i18n="savedTitle">Your saved services</span>
+          </h2>
+          <button type="button" class="section-link" style="background:none;border:none;" id="clear-saved-btn">Clear all</button>
+        </div>
+        <ul class="saved-list" id="saved-list"></ul>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="servicesTitle">What do you need today?</h2>
+            <p class="section-desc">Services residents and businesses use most, grouped by office. Bookmark any category to keep it handy in your browser.</p>
+          </div>
+          <a href="#services" class="section-link">All services →</a>
+        </div>
+        <div class="cat-grid" id="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section section-muted" id="news">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="newsTitle">Latest updates</h2>
+            <p class="section-desc">Recent announcements from the Municipality of Inabanga, linked to the official source.</p>
+          </div>
+          <a href="https://www.facebook.com/profile.php?id=61589181557816" target="_blank" rel="noreferrer" class="section-link">Official page →</a>
+        </div>
+        <div class="news-grid" id="news-grid"></div>
+      </div>
+    </section>
+
+    <!-- Explore -->
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" data-i18n="exploreTitle">Explore Inabanga</h2>
+            <p class="section-desc">Town profile, tourism, doing business in Inabanga, and verified government portals.</p>
+          </div>
+        </div>
+
+        <div class="explore-grid">
+          <a href="#services" class="explore-card">
+            <span class="cat-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
+            </span>
+            <h3>Town profile</h3>
+            <p>Facts, history, maps, and census figures about Inabanga.</p>
+            <span class="explore-cta">Explore →</span>
+          </a>
+          <a href="#news" class="explore-card">
+            <span class="cat-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            </span>
+            <h3>Life and tourism</h3>
+            <p>Inabanga River, raffia weaving, Danajon Bank, and fiestas.</p>
+            <span class="explore-cta">Explore →</span>
+          </a>
+          <a href="https://business.gov.ph" target="_blank" rel="noreferrer" class="explore-card">
+            <span class="cat-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </span>
+            <h3>Business and investment</h3>
+            <p>BOHECO I power rates, wage orders, permits, and incentives.</p>
+            <span class="explore-cta">Explore →</span>
+          </a>
+          <a href="https://e.gov.ph" target="_blank" rel="noreferrer" class="explore-card">
+            <span class="cat-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg>
+            </span>
+            <h3>Online services</h3>
+            <p>Official portals for permits, jobs, PhilGEPS, and eGov PH.</p>
+            <span class="explore-cta">Explore →</span>
+          </a>
+        </div>
+
+        <div class="source-note">
+          <span>Independent civic guide. Population figures use the 2024 PSA Census; dataset dates vary by source.</span>
+          <a href="https://www.facebook.com/profile.php?id=61589181557816" target="_blank" rel="noreferrer">Official municipal page →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <img src="./src/assets/logo-light.png" alt="Better Inabanga" width="450" height="200" class="footer-logo" />
+          <p class="footer-desc">
+            An independent guide to the Municipality of Inabanga, Bohol — services, officials, all 50 barangays, budgets, and public records.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Business &amp; permits</a></li>
+            <li><a href="#services">Taxes &amp; property</a></li>
+            <li><a href="#services">Certificates &amp; records</a></li>
+            <li><a href="#services">Health &amp; wellness</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Municipality</h4>
+          <ul>
+            <li><a href="#explore">Officials &amp; SB Council</a></li>
+            <li><a href="#explore">50 Barangays</a></li>
+            <li><a href="#explore">Transparency &amp; Budget</a></li>
+            <li><a href="#news">Latest Updates</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Project</h4>
+          <ul>
+            <li><a href="https://github.com/gerardosocias29/betterinabanga" target="_blank" rel="noreferrer">GitHub Repository</a></li>
+            <li><a href="https://github.com/gerardosocias29/betterinabanga/issues/new" target="_blank" rel="noreferrer">Report a Data Issue</a></li>
+            <li><a href="https://github.com/gerardosocias29/betterinabanga/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer">Contributing Guide</a></li>
+            <li><a href="https://lgu.bettergov.ph/GUIDE" target="_blank" rel="noreferrer">BetterGov.ph Initiative</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-civic">
+        <p class="cost-badge">Cost to the people of Inabanga <strong>₱0</strong></p>
+        <div class="footer-pills">
+          <a href="https://github.com/gerardosocias29/betterinabanga/issues/new" target="_blank" rel="noreferrer" class="footer-pill">Volunteer with us</a>
+          <a href="https://github.com/gerardosocias29/betterinabanga" target="_blank" rel="noreferrer" class="footer-pill">Open-source on GitHub ↗</a>
+          <a href="https://github.com/gerardosocias29/betterinabanga/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer" class="footer-pill">Contribute code →</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Better Inabanga. Independent civic project, not the official Municipal Government website.</p>
+        <p>Source dates vary by dataset; see page citations.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessibility Button -->
+  <button type="button" class="fab-a11y" id="a11y-btn" aria-label="Accessibility options" aria-expanded="false">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="4" r="1"/><path d="m18 19 1-7-6 1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/></svg>
+  </button>
+
+  <div class="a11y-panel" id="a11y-panel" role="dialog" aria-label="Accessibility settings">
+    <h4>Accessibility</h4>
+    <button type="button" class="a11y-toggle" id="toggle-large">Larger text <span>Off</span></button>
+    <button type="button" class="a11y-toggle" id="toggle-contrast">High contrast <span>Off</span></button>
+    <button type="button" class="a11y-toggle" id="toggle-motion">Reduce motion <span>Off</span></button>
+    <button type="button" class="a11y-toggle" id="reset-a11y" style="justify-content:center;color:var(--inabanga-800);margin-bottom:0;">Reset all</button>
+  </div>
+
+  <!-- Modal: Report a Concern -->
+  <div class="modal-backdrop" id="concern-modal" role="dialog" aria-modal="true" aria-labelledby="concern-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="concern-title">Report a Concern</h3>
+          <p style="font-size:0.82rem;color:var(--slate-500);margin-top:0.15rem;">Preview form — routes to GitHub Issues or Municipal Hall in production.</p>
+        </div>
+        <button type="button" class="modal-close" onclick="closeModal('concern-modal')" aria-label="Close">✕</button>
+      </div>
+      <form id="concern-form">
+        <div class="field">
+          <label for="c-cat">Category</label>
+          <select id="c-cat">
+            <option>Incorrect data or broken link</option>
+            <option>Road / drainage / public safety</option>
+            <option>Service requirement update</option>
+            <option>General feedback</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-brgy">Barangay (optional)</label>
+          <input id="c-brgy" type="text" placeholder="e.g., Poblacion, San Jose, Cuaming" />
+        </div>
+        <div class="field">
+          <label for="c-msg">Details</label>
+          <textarea id="c-msg" required placeholder="Describe what needs attention"></textarea>
+        </div>
+        <button type="submit" class="btn-header-cta" style="width:100%;padding:0.72rem;">Submit preview report</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: News Reader -->
+  <div class="modal-backdrop" id="news-modal" role="dialog" aria-modal="true" aria-labelledby="news-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="news-date" id="news-modal-date"></p>
+          <h3 id="news-modal-title" style="margin-top:0.2rem;"></h3>
+        </div>
+        <button type="button" class="modal-close" onclick="closeModal('news-modal')" aria-label="Close">✕</button>
+      </div>
+      <img id="news-modal-img" src="" alt="" style="width:100%;height:200px;object-fit:cover;border-radius:0.5rem;margin-bottom:0.85rem;" />
+      <p id="news-modal-excerpt" style="font-size:0.92rem;color:var(--slate-700);line-height:1.65;"></p>
+      <a href="https://www.facebook.com/profile.php?id=61589181557816" target="_blank" rel="noreferrer" class="btn-header-cta" style="display:inline-flex;margin-top:1.1rem;">Open official post →</a>
+    </div>
+  </div>
+
+  <!-- Modal: Ctrl+K Quick Jump -->
+  <div class="modal-backdrop" id="palette-modal" role="dialog" aria-modal="true" aria-label="Quick search">
+    <div class="modal-card" style="padding:1rem;">
+      <div class="field" style="margin-bottom:0.65rem;">
+        <input id="palette-input" type="search" placeholder="Search services, offices, barangays, or news (Esc to close)" />
+      </div>
+      <div id="palette-results" style="display:grid;gap:0.35rem;max-height:300px;overflow-y:auto;"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const ICONS = {
+      briefcase: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>',
+      receipt: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg>',
+      file: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>',
+      heart: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
+      users: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+      sprout: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>',
+      landmark: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>',
+      map: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" x2="9" y1="3" y2="18"/><line x1="15" x2="15" y1="6" y2="21"/></svg>',
+      shield: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>',
+      globe: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>',
+      phone: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
+      scale: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>',
+    };
+
+    const CATEGORIES = [
+      { slug: 'business', name: 'Business & permits', count: 18, desc: 'Start, renew, or close a business, and secure the clearances you need to operate.', icon: 'briefcase' },
+      { slug: 'taxes', name: 'Taxes & property', count: 16, desc: 'Pay taxes, secure a community tax certificate, and manage property records.', icon: 'receipt' },
+      { slug: 'certificates', name: 'Certificates & records', count: 11, desc: 'Birth, marriage, death, and other civil registry records for residents and families.', icon: 'file' },
+      { slug: 'health', name: 'Health & wellness', count: 32, desc: 'Municipal health programs, Rural Health Unit, sanitation, and medical support.', icon: 'heart' },
+      { slug: 'social', name: 'Social services', count: 24, desc: 'Senior citizen, PWD, solo parent IDs, AICS assistance, and MSWDO welfare.', icon: 'users' },
+      { slug: 'agriculture', name: 'Agriculture & fisheries', count: 15, desc: 'Seeds, BoatR/FishR registration, veterinary care, and fisherfolk support.', icon: 'sprout' },
+    ];
+
+    const NEWS = [
+      {
+        title: 'Inabanga Raffia Handloom Modernization Project Unveiled for Local Weavers',
+        date: 'October 25, 2026',
+        excerpt: 'Mayor Dexter M. Ancla and the Municipal Government turned over modern handloom equipment and buri processing kits to 150 women weavers in Barangay San Jose, cementing Inabanga’s reputation as the Raffia Capital of Bohol.',
+        image: './public/news/news-1.jpg',
+      },
+      {
+        title: 'Mayor Ancla Inspects Inabanga River Flood Mitigation Dike at Poblacion and Ilaud',
+        date: 'October 24, 2026',
+        excerpt: 'Municipal officials and DPWH engineers conducted on-site structural inspections of the reinforced river protection walls designed to safeguard low-lying communities from seasonal monsoon flooding.',
+        image: './public/news/news-2.jpg',
+      },
+      {
+        title: 'Port of U-og Fisherfolk Receive Motorized Bancas and Life Safety Equipment',
+        date: 'October 23, 2026',
+        excerpt: 'Over 80 registered municipal fisherfolk operating out of the Port of U-og received marine safety vests, GPS locators, and fiberglass boat kits through the Municipal Agriculture Office.',
+        image: './public/news/news-3.jpg',
+      },
+    ];
+
+    const SEARCH_INDEX = [
+      { title: 'Business permit & Mayor’s clearance', sub: 'Business & permits · BPLO / CBP', type: 'Service', href: '#services' },
+      { title: 'Real property tax (Amilyar)', sub: 'Taxes & property · Municipal Treasurer', type: 'Service', href: '#services' },
+      { title: 'Community tax certificate (Cedula)', sub: 'Taxes & property · Municipal Treasurer', type: 'Service', href: '#services' },
+      { title: 'Birth, marriage, and death certificates', sub: 'Certificates & records · Civil Registrar', type: 'Service', href: '#services' },
+      { title: 'Senior citizen & PWD ID', sub: 'Social services · MSWDO', type: 'Service', href: '#services' },
+      { title: 'Health certificate & Sanitary permit', sub: 'Health & wellness · RHU Inabanga', type: 'Service', href: '#services' },
+      { title: 'BoatR & FishR registration', sub: 'Agriculture & fisheries · MAO', type: 'Service', href: '#services' },
+      { title: '50 Barangays directory', sub: 'Poblacion, San Jose, Cuaming, Hambongan, Lawis', type: 'Directory', href: '#explore' },
+      { title: 'Emergency hotlines', sub: '911 · Bohol Tarsier 117 · MDRRMO · (038) 510-8164', type: 'Hotline', href: '#footer' },
+      { title: 'Population (2024 PSA Census)', sub: '48,536 residents across 50 barangays', type: 'Data', href: '#top' },
+      ...NEWS.map((n) => ({ title: n.title, sub: n.date, type: 'News', href: '#news' })),
+    ];
+
+    const MEGA_MENUS = {
+      services: [
+        { title: 'Business & permits', desc: 'Mayor’s permit, renewals & zoning', icon: 'briefcase', href: '#services' },
+        { title: 'Taxes & property', desc: 'Cedula & real property tax', icon: 'receipt', href: '#services' },
+        { title: 'Certificates & records', desc: 'Birth, marriage & death records', icon: 'file', href: '#services' },
+        { title: 'Online portals', desc: 'eGov PH, CBP & PhilJobNet', icon: 'globe', href: 'https://e.gov.ph' },
+      ],
+      discover: [
+        { title: 'Town profile', desc: 'History, geography & census', icon: 'landmark', href: '#explore' },
+        { title: 'Life & tourism', desc: 'Inabanga River & Danajon Bank', icon: 'map', href: '#explore' },
+        { title: 'Raffia weaving heritage', desc: 'Raffia Capital of Bohol', icon: 'sprout', href: '#news' },
+        { title: 'Business & investment', desc: 'BOHECO I rates & incentives', icon: 'briefcase', href: 'https://business.gov.ph' },
+      ],
+      municipality: [
+        { title: 'Elected officials', desc: 'Mayor, Vice Mayor & SB Council', icon: 'users', href: '#explore' },
+        { title: 'Municipal offices', desc: 'Departments & trunklines', icon: 'landmark', href: '#explore' },
+        { title: '50 Barangays', desc: 'Maps, rosters & PSGC data', icon: 'map', href: '#explore' },
+        { title: 'Emergency hotlines', desc: '911, MDRRMO & Tarsier 117', icon: 'phone', href: '#footer' },
+      ],
+      transparency: [
+        { title: 'Budget & SRE', desc: '₱248.6M annual municipal budget', icon: 'receipt', href: '#top' },
+        { title: 'Procurement (PhilGEPS)', desc: 'Bid bulletins & contract awards', icon: 'file', href: 'https://www.philgeps.gov.ph' },
+        { title: 'Full Disclosure Policy', desc: 'LGU fiscal data (BetterGov / BLGF)', icon: 'shield', href: 'https://data.bettergov.ph/datasets/9' },
+        { title: 'Ordinances & resolutions', desc: 'Sangguniang Bayan records', icon: 'scale', href: '#footer' },
+      ],
+    };
+
+    const I18N = {
+      en: {
+        navHome: 'Home', navServices: 'Services', navDiscover: 'Discover', navMunicipality: 'Municipality',
+        navTransparency: 'Transparency', navNews: 'News', contribute: 'Contribute',
+        bannerTitle: 'Join the Inabanga CivicTech Community',
+        bannerSub: ' — Help improve local services through open data and technology.',
+        learnMore: 'Learn more →', heroTitle: 'Welcome to Inabanga',
+        heroSub: 'Find municipal services, meet your officials, explore all 50 barangays, and follow public money — with links back to official sources.',
+        searchBtn: 'Search', quickLinks: 'Quick links:', browseServices: 'Browse services',
+        reportConcern: 'Report a Concern', atGlance: 'Town at a glance',
+        savedTitle: 'Your saved services', servicesTitle: 'What do you need today?',
+        newsTitle: 'Latest updates', exploreTitle: 'Explore Inabanga',
+      },
+      ceb: {
+        navHome: 'Balay', navServices: 'Serbisyo', navDiscover: 'Susiha', navMunicipality: 'Lungsod',
+        navTransparency: 'Transparensiya', navNews: 'Balita', contribute: 'Tabang',
+        bannerTitle: 'Apil sa Inabanga CivicTech Community',
+        bannerSub: ' — Tabang sa pagpalambo sa serbisyo publiko pinaagi sa teknolohiya.',
+        learnMore: 'Basaha pa →', heroTitle: 'Maayong pag-abot sa Inabanga',
+        heroSub: 'Pangitaa ang mga serbisyo sa munisipyo, opisyales, 50 ka barangay, ug pondo sa publiko — nga adunay link sa opisyal nga tinubdan.',
+        searchBtn: 'Pangitaa', quickLinks: 'Dali nga link:', browseServices: 'Tan-awa ang serbisyo',
+        reportConcern: 'I-report ang Problema', atGlance: 'Kinatibuk-an sa lungsod',
+        savedTitle: 'Imong gi-save nga serbisyo', servicesTitle: 'Unsa imong kinahanglan karon?',
+        newsTitle: 'Bag-ong pahibalo', exploreTitle: 'Ilha ang Inabanga',
+      },
+      fil: {
+        navHome: 'Tahanan', navServices: 'Serbisyo', navDiscover: 'Tuklasin', navMunicipality: 'Munisipyo',
+        navTransparency: 'Transparensiya', navNews: 'Balita', contribute: 'Mag-ambag',
+        bannerTitle: 'Sumali sa Inabanga CivicTech Community',
+        bannerSub: ' — Tumulong na mapabuti ang lokal na serbisyo sa pamamagitan ng teknolohiya.',
+        learnMore: 'Alamin pa →', heroTitle: 'Maligayang pagdating sa Inabanga',
+        heroSub: 'Hanapin ang serbisyo ng munisipyo, mga opisyal, 50 barangay, at pondo ng bayan — na may link sa opisyal na sanggunian.',
+        searchBtn: 'Hanapin', quickLinks: 'Mabilisang link:', browseServices: 'Tingnan ang serbisyo',
+        reportConcern: 'Mag-ulat ng Problema', atGlance: 'Buod ng bayan',
+        savedTitle: 'Mga na-save mong serbisyo', servicesTitle: 'Ano ang kailangan mo ngayon?',
+        newsTitle: 'Pinakabagong balita', exploreTitle: 'Kilalanin ang Inabanga',
+      },
+    };
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+    }
+
+    const SAVED_KEY = 'betterinabanga_preview_saved';
+    function getSaved() { try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); } catch { return []; } }
+    function setSaved(list) {
+      localStorage.setItem(SAVED_KEY, JSON.stringify(list));
+      renderCategories();
+      renderSaved();
+    }
+    function toggleSave(slug) {
+      const saved = getSaved();
+      const idx = saved.indexOf(slug);
+      if (idx >= 0) { saved.splice(idx, 1); showToast('Removed from saved services'); }
+      else { saved.push(slug); showToast('Saved to this browser'); }
+      setSaved(saved);
+    }
+    function renderSaved() {
+      const saved = getSaved();
+      const section = document.getElementById('saved-section');
+      const list = document.getElementById('saved-list');
+      if (!saved.length) { section.classList.remove('has-items'); list.innerHTML = ''; return; }
+      section.classList.add('has-items');
+      list.innerHTML = saved.map((slug) => {
+        const c = CATEGORIES.find((x) => x.slug === slug);
+        if (!c) return '';
+        return `<li class="saved-item">
+          <div><strong>${c.name}</strong><small>${c.count} documented services</small></div>
+          <button type="button" class="saved-remove" onclick="toggleSave('${slug}')" aria-label="Remove ${c.name}">✕</button>
+        </li>`;
+      }).join('');
+    }
+    document.getElementById('clear-saved-btn').addEventListener('click', () => { setSaved([]); showToast('Cleared saved services'); });
+
+    let categoriesRenderedOnce = false;
+    function renderCategories() {
+      const saved = getSaved();
+      document.getElementById('categories-grid').innerHTML = CATEGORIES.map((c, i) => {
+        const isSaved = saved.includes(c.slug);
+        return `<article class="cat-card ${categoriesRenderedOnce ? 'reveal is-visible' : 'reveal'}" style="transition-delay:${categoriesRenderedOnce ? 0 : i * 55}ms;">
+          <div class="cat-top">
+            <span class="cat-icon" aria-hidden="true">${ICONS[c.icon]}</span>
+            <button type="button" class="bookmark-btn ${isSaved ? 'saved' : ''}" onclick="toggleSave('${c.slug}')" aria-label="${isSaved ? 'Remove bookmark' : 'Save service'}: ${c.name}" title="${isSaved ? 'Saved' : 'Save service'}">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+            </button>
+          </div>
+          <h3>${c.name}</h3>
+          <p>${c.desc}</p>
+          <div class="cat-foot">
+            <span class="cat-count">${c.count} services</span>
+            <span>Browse →</span>
+          </div>
+        </article>`;
+      }).join('');
+      categoriesRenderedOnce = true;
+    }
+
+    function renderNews() {
+      document.getElementById('news-grid').innerHTML = NEWS.map((n, i) => `
+        <article class="news-card reveal" style="transition-delay:${i * 70}ms;" onclick="openNewsModal(${i})" tabindex="0" role="button">
+          <div class="news-img-wrap"><img src="${n.image}" alt="${n.title}" loading="lazy" /></div>
+          <div class="news-body">
+            <span class="news-date">${n.date}</span>
+            <h3>${n.title}</h3>
+            <p>${n.excerpt}</p>
+            <span class="news-read">Read update →</span>
+          </div>
+        </article>
+      `).join('');
+      observeReveals();
+    }
+    function openNewsModal(i) {
+      const n = NEWS[i];
+      document.getElementById('news-modal-date').textContent = n.date;
+      document.getElementById('news-modal-title').textContent = n.title;
+      document.getElementById('news-modal-img').src = n.image;
+      document.getElementById('news-modal-img').alt = n.title;
+      document.getElementById('news-modal-excerpt').textContent = n.excerpt;
+      openModal('news-modal');
+    }
+
+    const megaEl = document.getElementById('mega-menu');
+    let activeMenu = null;
+    function closeMega() {
+      activeMenu = null;
+      megaEl.classList.remove('open');
+      document.querySelectorAll('.nav-trigger[data-menu]').forEach((b) => b.setAttribute('aria-expanded', 'false'));
+    }
+    document.querySelectorAll('.nav-trigger[data-menu]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const key = btn.dataset.menu;
+        if (activeMenu === key) { closeMega(); return; }
+        activeMenu = key;
+        document.querySelectorAll('.nav-trigger[data-menu]').forEach((b) => b.setAttribute('aria-expanded', b === btn ? 'true' : 'false'));
+        megaEl.innerHTML = `<div class="mega-grid">${(MEGA_MENUS[key] || []).map((item) => `
+          <a href="${item.href}" ${item.href.startsWith('http') ? 'target="_blank" rel="noreferrer"' : ''} class="mega-item" onclick="closeMega()">
+            <span class="mega-icon">${ICONS[item.icon]}</span>
+            <div><strong>${item.title}</strong><span>${item.desc}</span></div>
+          </a>
+        `).join('')}</div>`;
+        megaEl.classList.add('open');
+      });
+    });
+    document.addEventListener('click', (e) => {
+      if (!document.getElementById('desktop-nav').contains(e.target)) closeMega();
+    });
+
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    function closeMobileMenu() { mobileDrawer.classList.remove('open'); mobileBtn.setAttribute('aria-expanded', 'false'); }
+    mobileBtn.addEventListener('click', () => {
+      const open = mobileDrawer.classList.toggle('open');
+      mobileBtn.setAttribute('aria-expanded', String(open));
+    });
+
+    function updateClock() {
+      const now = new Date();
+      const clock = new Intl.DateTimeFormat('en-PH', {
+        timeZone: 'Asia/Manila', weekday: 'short', hour: 'numeric', minute: '2-digit', second: '2-digit', hour12: true,
+      }).format(now).replace(',', '');
+      document.getElementById('pst-clock').textContent = clock;
+
+      const hour = Number(new Intl.DateTimeFormat('en-PH', { timeZone: 'Asia/Manila', hour: 'numeric', hour12: false }).format(now));
+      let g = 'Maayong gabii! Good evening.';
+      if (hour >= 5 && hour < 12) g = 'Maayong buntag! Good morning.';
+      else if (hour === 12) g = 'Maayong udto! Good noon.';
+      else if (hour >= 13 && hour < 18) g = 'Maayong hapon! Good afternoon.';
+      document.getElementById('hero-greeting').textContent = g;
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    fetch('https://api.open-meteo.com/v1/forecast?latitude=10.0314&longitude=124.0722&current=temperature_2m&hourly=precipitation_probability&forecast_days=1')
+      .then((r) => r.json())
+      .then((data) => {
+        const temp = Math.round(data.current?.temperature_2m ?? 29);
+        const rain = data.hourly?.precipitation_probability?.[0] ?? 10;
+        document.getElementById('weather-readout').textContent = `${temp}°C · ${rain}% rain`;
+      })
+      .catch(() => { document.getElementById('weather-readout').textContent = '29°C · Bohol'; });
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        const dict = I18N[lang];
+        document.querySelectorAll('[data-i18n]').forEach((el) => { if (dict[el.dataset.i18n]) el.textContent = dict[el.dataset.i18n]; });
+        showToast('Language: ' + lang.toUpperCase());
+      });
+    });
+
+    document.getElementById('dismiss-banner').addEventListener('click', () => {
+      document.getElementById('announcement-bar').classList.add('hidden');
+    });
+
+    const searchInput = document.getElementById('hero-search-input');
+    const searchDrop = document.getElementById('search-dropdown');
+    function renderDropdown(query) {
+      const q = query.trim().toLowerCase();
+      const matches = q ? SEARCH_INDEX.filter((i) => i.title.toLowerCase().includes(q) || i.sub.toLowerCase().includes(q)) : SEARCH_INDEX.slice(0, 6);
+      searchDrop.innerHTML = matches.length
+        ? matches.map((m) => `<a href="${m.href}" class="search-result-item" onclick="searchDrop.classList.remove('open')"><div><strong>${m.title}</strong><small>${m.sub}</small></div><span class="search-badge">${m.type}</span></a>`).join('')
+        : `<div class="search-result-item"><div><strong>No matches for "${query}"</strong><small>Try "business", "cedula", "birth", or "hotline".</small></div></div>`;
+      searchDrop.classList.add('open');
+    }
+    searchInput.addEventListener('focus', () => renderDropdown(searchInput.value));
+    searchInput.addEventListener('input', () => renderDropdown(searchInput.value));
+    document.addEventListener('click', (e) => { if (!document.getElementById('hero-search-wrap').contains(e.target)) searchDrop.classList.remove('open'); });
+    document.getElementById('hero-search-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      renderDropdown(searchInput.value);
+    });
+    document.querySelectorAll('.quick-links button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        searchInput.value = btn.dataset.search;
+        searchInput.focus();
+        renderDropdown(searchInput.value);
+      });
+    });
+
+    function openModal(id) {
+      document.getElementById(id).classList.add('open');
+      if (id === 'palette-modal') {
+        renderPalette('');
+        setTimeout(() => document.getElementById('palette-input').focus(), 50);
+      }
+    }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+    document.querySelectorAll('.modal-backdrop').forEach((m) => m.addEventListener('click', (e) => { if (e.target === m) m.classList.remove('open'); }));
+    function renderPalette(query) {
+      const q = query.trim().toLowerCase();
+      const hits = q ? SEARCH_INDEX.filter((i) => i.title.toLowerCase().includes(q) || i.sub.toLowerCase().includes(q)) : SEARCH_INDEX.slice(0, 6);
+      document.getElementById('palette-results').innerHTML = hits.length
+        ? hits.map((m) => `<a href="${m.href}" onclick="closeModal('palette-modal')" style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;padding:0.65rem 0.75rem;border:1px solid var(--slate-200);border-radius:0.45rem;background:var(--surface);"><div><strong style="font-size:0.86rem;display:block;color:var(--slate-950);">${m.title}</strong><small style="font-size:0.74rem;color:var(--slate-500);">${m.sub}</small></div><span class="search-badge">${m.type}</span></a>`).join('')
+        : `<p style="font-size:0.85rem;color:var(--slate-500);padding:0.5rem;">No matching records found.</p>`;
+    }
+    document.getElementById('palette-input').addEventListener('input', (e) => renderPalette(e.target.value));
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openModal('palette-modal'); }
+      if (e.key === 'Escape') {
+        closeMega(); closeMobileMenu();
+        document.querySelectorAll('.modal-backdrop.open').forEach((m) => m.classList.remove('open'));
+        document.getElementById('a11y-panel').classList.remove('open');
+      }
+    });
+
+    document.getElementById('concern-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      e.target.reset();
+      closeModal('concern-modal');
+      showToast('Preview report submitted');
+    });
+
+    const a11yBtn = document.getElementById('a11y-btn');
+    const a11yPanel = document.getElementById('a11y-panel');
+    a11yBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = a11yPanel.classList.toggle('open');
+      a11yBtn.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', (e) => { if (!a11yPanel.contains(e.target) && e.target !== a11yBtn) a11yPanel.classList.remove('open'); });
+    function bindToggle(btnId, cls) {
+      const btn = document.getElementById(btnId);
+      btn.addEventListener('click', () => {
+        const on = document.body.classList.toggle(cls);
+        btn.classList.toggle('active', on);
+        btn.querySelector('span').textContent = on ? 'On' : 'Off';
+        if (cls === 'a11y-reduce-motion') startSlideshow();
+      });
+    }
+    bindToggle('toggle-large', 'a11y-large');
+    bindToggle('toggle-contrast', 'a11y-contrast');
+    bindToggle('toggle-motion', 'a11y-reduce-motion');
+    document.getElementById('reset-a11y').addEventListener('click', () => {
+      ['a11y-large', 'a11y-contrast', 'a11y-reduce-motion'].forEach((c) => document.body.classList.remove(c));
+      ['toggle-large', 'toggle-contrast', 'toggle-motion'].forEach((id) => {
+        const b = document.getElementById(id);
+        b.classList.remove('active');
+        b.querySelector('span').textContent = 'Off';
+      });
+      showToast('Accessibility settings reset');
+    });
+
+    // ── Hero Slideshow ──
+    const SLIDE_CAPTIONS = [
+      'Inabanga River · Bohol',
+      'Inabanga Town Center · Napo Hanging Bridge slot (Wikimedia Commons)',
+      'Inabanga Municipal Hall · Poblacion, Inabanga',
+    ];
+    const slideEls = Array.from(document.querySelectorAll('.hero-slide'));
+    const dotEls = Array.from(document.querySelectorAll('.slide-dot'));
+    const captionEl = document.getElementById('slide-caption');
+    let slideIdx = 0;
+    let slideTimer;
+
+    function goToSlide(index) {
+      slideIdx = (index + slideEls.length) % slideEls.length;
+      slideEls.forEach((el, i) => el.classList.toggle('active', i === slideIdx));
+      dotEls.forEach((el, i) => {
+        el.classList.toggle('active', i === slideIdx);
+        el.setAttribute('aria-selected', String(i === slideIdx));
+      });
+      if (captionEl) captionEl.textContent = SLIDE_CAPTIONS[slideIdx];
+    }
+
+    function startSlideshow() {
+      clearInterval(slideTimer);
+      if (document.body.classList.contains('a11y-reduce-motion')) return;
+      slideTimer = setInterval(() => goToSlide(slideIdx + 1), 6000);
+    }
+
+    dotEls.forEach((dot) => dot.addEventListener('click', () => { goToSlide(Number(dot.dataset.slide)); startSlideshow(); }));
+    document.getElementById('slide-prev').addEventListener('click', () => { goToSlide(slideIdx - 1); startSlideshow(); });
+    document.getElementById('slide-next').addEventListener('click', () => { goToSlide(slideIdx + 1); startSlideshow(); });
+    const heroSection = document.getElementById('hero-section');
+    heroSection.addEventListener('mouseenter', () => clearInterval(slideTimer));
+    heroSection.addEventListener('mouseleave', startSlideshow);
+    startSlideshow();
+
+    // ── Scroll Progress Bar & IntersectionObserver Reveal ──
+    const progressEl = document.getElementById('scroll-progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      progressEl.style.width = max > 0 ? `${Math.min(100, (h.scrollTop / max) * 100)}%` : '0%';
+    }, { passive: true });
+
+    let revealObserver;
+    function observeReveals() {
+      document.querySelectorAll('.section-head, .explore-card, .source-note').forEach((el, idx) => {
+        if (!el.classList.contains('reveal')) {
+          el.classList.add('reveal');
+          if (el.classList.contains('explore-card')) {
+            el.style.transitionDelay = `${(idx % 4) * 65}ms`;
+          }
+        }
+      });
+      if (!revealObserver) {
+        revealObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+      }
+      document.querySelectorAll('.reveal:not(.is-visible)').forEach((el) => revealObserver.observe(el));
+    }
+
+    renderCategories();
+    renderNews();
+    renderSaved();
+    observeReveals();
+  </script>
+</body>
+</html>

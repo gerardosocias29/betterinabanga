@@ -118,11 +118,13 @@ const mapColors = {
 
 interface BarangayMapCanvasProps {
   resetToken: number
+  initialSelectedSlug?: string | undefined
+  locked?: boolean | undefined
   onSelect: (slug: string | null) => void
   onHover: (slug: string | null) => void
 }
 
-export function BarangayMapCanvas({ resetToken, onSelect, onHover }: BarangayMapCanvasProps) {
+export function BarangayMapCanvas({ resetToken, initialSelectedSlug, locked = false, onSelect, onHover }: BarangayMapCanvasProps) {
   const { translate } = useLanguage()
   const containerRef = useRef<HTMLDivElement | null>(null)
   const mapRef = useRef<MapLibreMap | null>(null)
@@ -133,6 +135,7 @@ export function BarangayMapCanvas({ resetToken, onSelect, onHover }: BarangayMap
   const mapDataReadyRef = useRef(false)
 
   const clearSelection = useCallback(() => {
+    if (locked) return
     const map = mapRef.current
     const cityBounds = cityBoundsRef.current
     if (!map || !map.isStyleLoaded() || !mapDataReadyRef.current || !cityBounds) return
@@ -147,7 +150,7 @@ export function BarangayMapCanvas({ resetToken, onSelect, onHover }: BarangayMap
     onSelect(null)
     onHover(null)
     map.fitBounds(cityBounds, { padding: overviewPadding, pitch: 0, bearing: 0, duration: 650 })
-  }, [onHover, onSelect])
+  }, [locked, onHover, onSelect])
 
   useEffect(() => {
     const container = containerRef.current
@@ -173,15 +176,22 @@ export function BarangayMapCanvas({ resetToken, onSelect, onHover }: BarangayMap
       maxZoom: 17,
       maxPitch: 60,
       renderWorldCopies: false,
-      dragPan: true,
+      interactive: !locked,
+      dragPan: !locked,
       dragRotate: false,
       pitchWithRotate: false,
-      scrollZoom: true,
-      touchZoomRotate: true,
+      scrollZoom: !locked,
+      boxZoom: !locked,
+      doubleClickZoom: !locked,
+      keyboard: !locked,
+      touchZoomRotate: !locked,
+      touchPitch: false,
       attributionControl: false,
     })
     mapRef.current = map
-    map.addControl(new NavigationControl({ showCompass: false }), 'top-right')
+    if (!locked) {
+      map.addControl(new NavigationControl({ showCompass: false }), 'top-right')
+    }
 
     const label = document.createElement('div')
     label.className = 'rounded-full bg-[#0284c7] px-3 py-1 text-xs font-bold text-white shadow-lg ring-2 ring-white/90'
@@ -298,15 +308,7 @@ export function BarangayMapCanvas({ resetToken, onSelect, onHover }: BarangayMap
           map.fitBounds(cityBounds, { padding: overviewPadding, pitch: 0, bearing: 0, duration: 0 })
           mapDataReadyRef.current = true
 
-          map.on('click', 'barangay-fills', (event) => {
-            const feature = event.features?.[0]
-            const slug = String(feature?.properties?.slug ?? '')
-            if (!slug || !feature) return
-            if (selectedSlugRef.current === slug) {
-              clearSelection()
-              return
-            }
-
+          const applySelection = (slug: string, feature: GeoJSON.Feature<Geometry, GeoJsonProperties>, duration = 1250) => {
             selectedSlugRef.current = slug
             hoveredSlugRef.current = null
             map.setFilter('barangay-selected-fill', filterForSlug(slug))
@@ -327,29 +329,51 @@ export function BarangayMapCanvas({ resetToken, onSelect, onHover }: BarangayMap
               maxZoom: 14.7,
               pitch: 50,
               bearing: -22,
-              duration: 1250,
+              duration,
             })
-          })
+          }
 
-          map.on('mousemove', 'barangay-fills', (event) => {
-            const feature = event.features?.[0]
-            const rawSlug = feature?.properties?.slug
-            const nextSlug = rawSlug ? String(rawSlug) : null
-            if (hoveredSlugRef.current !== nextSlug) {
-              hoveredSlugRef.current = nextSlug
-              map.setFilter(
-                'barangay-hover-fill',
-                nextSlug && nextSlug !== selectedSlugRef.current ? filterForSlug(nextSlug) : emptyFilter,
-              )
-              onHover(nextSlug)
+          if (initialSelectedSlug) {
+            const initialFeature = boundaryData.features.find(
+              (feature) => String(feature.properties?.slug ?? '') === initialSelectedSlug,
+            )
+            if (initialFeature) {
+              applySelection(initialSelectedSlug, initialFeature, 0)
             }
-            map.getCanvas().style.cursor = 'pointer'
-          })
+          }
 
-          map.on('mouseleave', 'barangay-fills', () => {
-            map.getCanvas().style.cursor = ''
-            clearHover()
-          })
+          if (!locked) {
+            map.on('click', 'barangay-fills', (event) => {
+              const feature = event.features?.[0]
+              const slug = String(feature?.properties?.slug ?? '')
+              if (!slug || !feature) return
+              if (selectedSlugRef.current === slug) {
+                clearSelection()
+                return
+              }
+              applySelection(slug, feature)
+            })
+
+            map.on('mousemove', 'barangay-fills', (event) => {
+              const feature = event.features?.[0]
+              const rawSlug = feature?.properties?.slug
+              const nextSlug = rawSlug ? String(rawSlug) : null
+              if (hoveredSlugRef.current !== nextSlug) {
+                hoveredSlugRef.current = nextSlug
+                map.setFilter(
+                  'barangay-hover-fill',
+                  nextSlug && nextSlug !== selectedSlugRef.current ? filterForSlug(nextSlug) : emptyFilter,
+                )
+                onHover(nextSlug)
+              }
+              map.getCanvas().style.cursor = 'pointer'
+            })
+
+            map.on('mouseleave', 'barangay-fills', () => {
+              map.getCanvas().style.cursor = ''
+              clearHover()
+            })
+          }
         })
         .catch((error: unknown) => {
           if (!disposed) console.error('Unable to load barangay map data.', error)
@@ -367,7 +391,7 @@ export function BarangayMapCanvas({ resetToken, onSelect, onHover }: BarangayMap
       cityBoundsRef.current = null
       mapDataReadyRef.current = false
     }
-  }, [clearSelection, onHover, onSelect])
+  }, [clearSelection, initialSelectedSlug, locked, onHover, onSelect])
 
   useEffect(() => {
     if (resetToken > 0) clearSelection()
@@ -379,25 +403,33 @@ export function BarangayMapCanvas({ resetToken, onSelect, onHover }: BarangayMap
         <div
           ref={containerRef}
           className="h-full w-full"
-          data-lenis-prevent-wheel
-          role="application"
-          aria-label={translate('Interactive 3D map of Inabanga barangays. Scroll to zoom, drag to pan, click a barangay to select it.')}
+          {...(locked ? {} : { 'data-lenis-prevent-wheel': true })}
+          role={locked ? 'img' : 'application'}
+          aria-label={translate(
+            locked
+              ? '3D boundary map focused on the selected Inabanga barangay.'
+              : 'Interactive 3D map of Inabanga barangays. Scroll to zoom, drag to pan, click a barangay to select it.',
+          )}
         />
       </div>
-      <div className="pointer-events-none absolute bottom-3 left-3 z-10 rounded-lg bg-white/90 px-2.5 py-1.5 text-[10px] font-semibold text-ink-600 shadow-sm backdrop-blur-sm">
-        {translate('Scroll to zoom · drag to pan')}
-      </div>
-      <button
-        type="button"
-        onClick={clearSelection}
-        title={translate('Reset map view')}
-        aria-label={translate('Reset map view')}
-        className="group absolute right-[2.5px] top-[5.5rem] z-10 inline-flex size-11 cursor-pointer items-center justify-center rounded-md text-ink-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
-      >
-        <span className="inline-flex size-[29px] items-center justify-center rounded-[4px] bg-white shadow-[0_0_0_2px_rgba(0,0,0,0.1)] transition-colors group-hover:bg-black/5">
-          <RotateCcw aria-hidden="true" className="size-3.5" />
-        </span>
-      </button>
+      {!locked ? (
+        <>
+          <div className="pointer-events-none absolute bottom-3 left-3 z-10 rounded-lg bg-white/90 px-2.5 py-1.5 text-[10px] font-semibold text-ink-600 shadow-sm backdrop-blur-sm">
+            {translate('Scroll to zoom · drag to pan')}
+          </div>
+          <button
+            type="button"
+            onClick={clearSelection}
+            title={translate('Reset map view')}
+            aria-label={translate('Reset map view')}
+            className="group absolute right-[2.5px] top-[5.5rem] z-10 inline-flex size-11 cursor-pointer items-center justify-center rounded-md text-ink-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
+          >
+            <span className="inline-flex size-[29px] items-center justify-center rounded-[4px] bg-white shadow-[0_0_0_2px_rgba(0,0,0,0.1)] transition-colors group-hover:bg-black/5">
+              <RotateCcw aria-hidden="true" className="size-3.5" />
+            </span>
+          </button>
+        </>
+      ) : null}
     </div>
   )
 }

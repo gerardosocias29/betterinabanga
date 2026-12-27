@@ -1,5 +1,5 @@
 import { LocalizedText } from '../i18n/LocalizedText'
-import { ArrowLeft, ArrowUpRight, Bookmark, BookmarkCheck, Download, ExternalLink, MonitorSmartphone } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, Bookmark, BookmarkCheck, ExternalLink, MonitorSmartphone } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { NotFoundPage } from './NotFoundPage'
 import { PageHero } from '../components/PageHero'
@@ -14,24 +14,6 @@ import { useSavedServices, toggleSavedService } from '../lib/savedServices'
 import { useLanguage } from '../i18n/language'
 import { formatDate } from '../lib/utils'
 import { usePageMeta } from '../lib/usePageMeta'
-
-function pdfLabel(url: string) {
-  const file = decodeURIComponent(url.split('/').pop() ?? 'Form')
-  return file
-    .replace(/\.pdf$/i, '')
-    .replace(/-(LEBDO|OPS|VET|AGR|LYDO|CHO|CICTO|OCA|CSWDO|CBO|CTO|CRO|CENRO|CPDO|HRMO|OSSP|OCM|OCVM)$/i, '')
-    .replace(/[-_]+/g, ' ')
-    .trim()
-}
-
-function resolvePdfUrl(url: string) {
-  if (url.startsWith('/')) return url
-  if (url.includes('cc.inabanga.gov.ph') || url.includes('cc.sanfernandocity.gov.ph')) {
-    const filename = url.split('/').pop()
-    return `/forms/${filename}`
-  }
-  return url
-}
 
 export function ServiceDetailPage() {
   const { translate } = useLanguage()
@@ -174,47 +156,36 @@ export function ServiceDetailPage() {
                 <p className="mt-3 whitespace-pre-line break-words text-[15px] leading-7 text-ink-700">
                   {service.fees || translate('No fees are listed for this service.')}
                 </p>
+                <p className="mt-4 border-t border-line pt-3 text-xs leading-5 text-ink-500">
+                  {translate('Confirm exact current municipal rates and regulatory fees with the Municipal Treasurer’s Office or issuing office before paying.')}
+                </p>
               </section>
             </Reveal>
 
             <Reveal>
               <section className="rounded-2xl border border-line bg-white p-5 shadow-card sm:p-7">
-                <h2 className="text-xl font-extrabold tracking-tight text-ink-950">{translate('Downloadable forms')}</h2>
-                {service.pdfs.length ? (
-                  <ul className="mt-4 space-y-2">
-                    {service.pdfs.map((file) => {
-                      const href = resolvePdfUrl(file)
-                      const label = pdfLabel(file)
-                      return (
-                        <li key={file}>
-                          <a
-                            href={href}
-                            target="_blank"
-                            rel="noreferrer"
-                            download={`${label}.pdf`}
-                            className="group flex items-start gap-3 rounded-xl border border-line bg-surface p-3 text-sm transition hover:border-brand-200 hover:bg-white"
-                          >
-                            <span className="mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-white text-brand-700 shadow-sm">
-                              <Download aria-hidden="true" className="size-4" />
-                            </span>
-                            <span className="min-w-0">
-                              <span className="block break-words font-semibold leading-6 text-ink-800 group-hover:text-brand-700">
-                                {label}
-                              </span>
-                            <span className="mt-0.5 block text-[11px] font-bold uppercase tracking-[0.12em] text-ink-400">
-                              {translate('PDF · Official charter form')}
-                            </span>
-                          </span>
-                          </a>
-                        </li>
-                      )
-                    })}
-                  </ul>
-                ) : (
-                  <p className="mt-3 text-sm leading-6 text-ink-500">
-                    {translate('No downloadable forms are listed for this service.')}
-                  </p>
-                )}
+                <h2 className="text-xl font-extrabold tracking-tight text-ink-950">{translate('Official forms & requirements')}</h2>
+                <p className="mt-3 text-sm leading-6 text-ink-600">
+                  {translate('Official Municipality of Inabanga Citizens’ Charter PDF forms are not yet published online. Please confirm the latest checklist, forms, and fees directly at the issuing office in Inabanga Municipal Hall (Poblacion, Inabanga, Bohol 6332) or check online national services via eGov PH.')}
+                </p>
+                <div className="mt-4 flex flex-wrap gap-3">
+                  <a
+                    href="https://e.gov.ph/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface px-3.5 py-2 text-xs font-bold text-brand-700 transition hover:border-brand-700 hover:bg-white"
+                  >
+                    {translate('Open eGov PH')}
+                  </a>
+                  <a
+                    href="https://www.facebook.com/profile.php?id=61589181557816"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-line bg-surface px-3.5 py-2 text-xs font-bold text-ink-700 transition hover:border-brand-700 hover:bg-white"
+                  >
+                    {translate('Municipality of Inabanga updates')}
+                  </a>
+                </div>
               </section>
             </Reveal>
 

@@ -78,7 +78,7 @@ export default defineConfig({
         description:
           'A clearer, independent guide to Municipality of Inabanga, Bohol services, officials, barangays, budgets, and public records.',
         lang: 'en',
-        theme_color: '#0284c7',
+        theme_color: '#086b3c',
         background_color: '#ffffff',
         display: 'standalone',
         start_url: '/',
